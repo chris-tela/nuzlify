@@ -1,6 +1,6 @@
 # Nuzlify
 
-**A free tracker for Pokémon Nuzlocke runs.** Log every encounter, keep your
+**A tracker for Pokémon Nuzlocke runs.** Log every encounter, keep your
 team and fainted Pokémon in order, scout trainers before you fight them, and
 import your progress straight from a save file. It runs at
 **[nuzlify.com](https://nuzlify.com)** and installs on your phone as an app.
