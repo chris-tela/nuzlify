@@ -67,8 +67,23 @@ That means:
 5. Commit with a sign-off (`git commit -s`, see below) and open a pull request.
    The template asks what you changed and how you tested it.
 
-CI runs the backend tests, the frontend tests and build, and the private data
-check on every pull request. The maintainer reviews every change.
+### Branches
+
+There is one long-lived branch, `main`, and it is kept releasable. Everything
+else is a short-lived branch for one pull request:
+
+- Branch from the latest `main` and name it after the change, for example
+  `fix-hgss-route-32` or `guide-emerald-kaizo`. The name doesn't need a prefix.
+- Keep it up to date by merging or rebasing `main` into it. Either is fine.
+- Nobody pushes to `main` directly. It only changes through pull requests, and
+  it can't be force-pushed or deleted.
+- A pull request is merged by the maintainer once its checks pass. The branch
+  is deleted after it merges.
+
+There are no `develop` or release branches.
+
+CI runs the backend tests, the frontend lint, tests and build, and the private
+data check on every pull request. The maintainer reviews every change.
 
 A script also screens the diff against a list of patterns, such as network
 access or new dependencies, and posts the matching lines as a "data-safety
