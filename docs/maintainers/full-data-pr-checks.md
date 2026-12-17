@@ -42,7 +42,7 @@ three things happen in order:
 |---|---|---|---|---|---|
 | `pr-screen.yml` | nuzlify | `pull_request` | `contents: read` | none | No. Runs the **base** commit's `scripts/screen_pr.py` over `git diff` |
 | `pr-screen-comment.yml` | nuzlify | `workflow_run` (after PR screen) | job 1: `contents: read`, `actions: read`, `pull-requests: read`. Job 2: `pull-requests: write` | none | No. Runs **main's** script; job 2 has no checkout |
-| `full-data-command.yml` | nuzlify | `issue_comment` (created) | `contents: read`, `issues: write`, `pull-requests: read` | `NUZLIFY_DATA_DISPATCH_TOKEN` | No. Runs main's scripts, reads the head SHA from the API |
+| `full-data-command.yml` | nuzlify | `issue_comment` (created) | `contents: read`, `pull-requests: write` | `NUZLIFY_DATA_DISPATCH_TOKEN` | No. Runs main's scripts, reads the head SHA from the API |
 | `full-data-tests.yml` | nuzlify-data | push, pull_request, `workflow_dispatch` (`code_ref`, `pr_number`) | `contents: read` | `NUZLIFY_REPO_TOKEN` (checkout only), `NUZLIFY_PR_COMMENT_TOKEN` (`pending` and `report` jobs only) | **Yes**, in `test` and `image`, only after approval |
 
 `full-data-tests.yml` also runs for pushes and pull requests in nuzlify-data,
