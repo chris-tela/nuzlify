@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and chat
+    url: https://discord.gg/6SWTENNcaM
+    about: Ask questions and talk with other nuzlockers on Discord.
+  - name: Security problem
+    url: https://github.com/chris-tela/nuzlify/security/advisories/new
+    about: Report security problems privately, not in a public issue.

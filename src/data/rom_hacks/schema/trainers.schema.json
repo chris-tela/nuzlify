@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/trainers.schema.json",
+  "title": "Rom hack trainers (trainers/trainers.json)",
+  "description": "Every trainer battle in the hack, in the order a player meets them. Private data; the format is public so contributors can write parsers.",
+  "type": "object",
+  "required": [
+    "game",
+    "trainers"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "trainers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "trainer_name",
+          "trainer_class",
+          "location",
+          "location_key",
+          "is_double_battle",
+          "battle_order",
+          "pokemon"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stable id, unique within the hack, e.g. RNB_LEADER_BRAWLY. Gyms point at it."
+          },
+          "trainer_name": {
+            "type": "string"
+          },
+          "trainer_class": {
+            "type": "string"
+          },
+          "sprite": {
+            "type": "string"
+          },
+          "pic": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location": {
+            "type": "string",
+            "description": "Location as the source names it."
+          },
+          "location_key": {
+            "type": "string",
+            "description": "Lower-case key that matches a route name in locations/."
+          },
+          "map": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_double_battle": {
+            "type": "boolean"
+          },
+          "battle_order": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Order a player meets this trainer in a normal run."
+          },
+          "starter_filter": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Starter slug when the team depends on the player's starter, else null."
+          },
+          "fight_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trainer_items": {
+            "type": "array"
+          },
+          "is_post_game": {
+            "type": "boolean"
+          },
+          "is_boss": {
+            "type": "boolean",
+            "description": "A boss fight the hack's docs call out. Stored as important. Fights named in meta.json level_caps are bosses without this."
+          },
+          "is_rematch": {
+            "type": "boolean"
+          },
+          "pokemon": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "lookup_name",
+                "level",
+                "moves"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "Name as the source writes it."
+                },
+                "lookup_name": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                  "description": "PokeAPI-style slug used to find the Pokémon in the all_pokemon table, e.g. \"mr-mime\"."
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                "gender": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "ability": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "item": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "nature": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "tera_type": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "moves": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 4
+                },
+                "ivs": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "evs": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "shiny": {
+                  "type": "boolean"
+                },
+                "moves_default": {
+                  "type": "boolean",
+                  "description": "True when the source gave no moves and the level-up defaults were used."
+                }
+              },
+              "additionalProperties": true
+            },
+            "description": "The trainer's team. Usually 1-6; gauntlet battles in some hacks list more."
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,46 @@
+name: Guide
+description: Write a new Nuzlocke guide, or rewrite or improve an existing one. Read docs/contributing/writing-a-guide.md first.
+labels: [guide]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Improvements to existing guides are as welcome as new ones: corrections, better strategy, clearer writing or a full rewrite.
+        For a single wrong trainer team or encounter, open a Data fix issue instead; that data isn't in the guide's code.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you want to do?
+      options:
+        - Write a guide for a game that doesn't have one
+        - Rewrite an existing guide
+        - Improve part of an existing guide (a section, the strategy, the writing)
+        - Fix a mistake in a guide's text
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game or rom hack
+      description: For an existing guide, its URL.
+      placeholder: Platinum, or https://nuzlify.com/guides/platinum
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: What will change?
+      description: The sections you'll add or rewrite, and what's missing or wrong today. For a fix, what the guide says now and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Where your facts come from, such as Bulbapedia, the hack's own docs, a decomp file or your own run. For strategy, a line on your Nuzlocke experience with the game helps.
+  - type: checkboxes
+    id: who
+    attributes:
+      label: Who will write it?
+      options:
+        - label: I'd like to write it (see docs/contributing/writing-a-guide.md).

@@ -1,0 +1,8926 @@
+[
+ {
+  "id": 145658,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 1",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4131,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Oshawott",
+    "poke_id": 501,
+    "index": "500000000000",
+    "level": 5,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 20,
+     "attack": 10,
+     "defense": 9,
+     "special_attack": 11,
+     "special_defense": 8,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 145659,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 1",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4132,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Tepig",
+    "poke_id": 498,
+    "index": "500000000001",
+    "level": 5,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 21,
+     "attack": 11,
+     "defense": 9,
+     "special_attack": 8,
+     "special_defense": 9,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 145660,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 1",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4133,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Snivy",
+    "poke_id": 495,
+    "index": "500000000002",
+    "level": 5,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 19,
+     "attack": 8,
+     "defense": 11,
+     "special_attack": 9,
+     "special_defense": 10,
+     "speed": 11
+    }
+   }
+  ]
+ },
+ {
+  "id": 145661,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 1",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4134,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Oshawott",
+    "poke_id": 501,
+    "index": "500000000003",
+    "level": 5,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 20,
+     "attack": 10,
+     "defense": 9,
+     "special_attack": 12,
+     "special_defense": 9,
+     "speed": 8
+    }
+   }
+  ]
+ },
+ {
+  "id": 145662,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 1",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4135,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Tepig",
+    "poke_id": 498,
+    "index": "500000000004",
+    "level": 5,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 21,
+     "attack": 12,
+     "defense": 9,
+     "special_attack": 9,
+     "special_defense": 8,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 145663,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 1",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Nuvema Town",
+  "route_id": 4402,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4136,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Snivy",
+    "poke_id": 495,
+    "index": "500000000005",
+    "level": 5,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 19,
+     "attack": 9,
+     "defense": 10,
+     "special_attack": 9,
+     "special_defense": 10,
+     "speed": 11
+    }
+   }
+  ]
+ },
+ {
+  "id": 145664,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "N 1",
+  "trainer_image": "data/sprites/bw_n.webp",
+  "location": "Accumula Town",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4137,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000006",
+    "level": 7,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 23,
+     "attack": 10,
+     "defense": 10,
+     "special_attack": 12,
+     "special_defense": 10,
+     "speed": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": 145668,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 2",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 2",
+  "route_id": 4404,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4141,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000010",
+    "level": 6,
+    "types": [
+     "normal"
+    ],
+    "ability": "Vital Spirit",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Tackle",
+     "Odor Sleuth"
+    ],
+    "stats": {
+     "hp": 21,
+     "attack": 12,
+     "defense": 9,
+     "special_attack": 8,
+     "special_defense": 11,
+     "speed": 11
+    }
+   },
+   {
+    "name": "Oshawott",
+    "poke_id": 501,
+    "index": "500000000011",
+    "level": 7,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Water Gun"
+    ],
+    "stats": {
+     "hp": 24,
+     "attack": 12,
+     "defense": 11,
+     "special_attack": 14,
+     "special_defense": 12,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 145669,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 2",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 2",
+  "route_id": 4404,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4142,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000012",
+    "level": 6,
+    "types": [
+     "normal"
+    ],
+    "ability": "Vital Spirit",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Tackle",
+     "Odor Sleuth"
+    ],
+    "stats": {
+     "hp": 21,
+     "attack": 12,
+     "defense": 10,
+     "special_attack": 8,
+     "special_defense": 10,
+     "speed": 11
+    }
+   },
+   {
+    "name": "Snivy",
+    "poke_id": 495,
+    "index": "500000000013",
+    "level": 7,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Leer",
+     "Vine Whip"
+    ],
+    "stats": {
+     "hp": 23,
+     "attack": 12,
+     "defense": 10,
+     "special_attack": 11,
+     "special_defense": 12,
+     "speed": 14
+    }
+   }
+  ]
+ },
+ {
+  "id": 145670,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 2",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 2",
+  "route_id": 4404,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4143,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000014",
+    "level": 6,
+    "types": [
+     "normal"
+    ],
+    "ability": "Vital Spirit",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Tackle",
+     "Odor Sleuth"
+    ],
+    "stats": {
+     "hp": 21,
+     "attack": 12,
+     "defense": 11,
+     "special_attack": 8,
+     "special_defense": 10,
+     "speed": 9
+    }
+   },
+   {
+    "name": "Tepig",
+    "poke_id": 498,
+    "index": "500000000015",
+    "level": 7,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Ember"
+    ],
+    "stats": {
+     "hp": 26,
+     "attack": 14,
+     "defense": 11,
+     "special_attack": 12,
+     "special_defense": 11,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 145671,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 2",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Trainer School",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4144,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Tepig",
+    "poke_id": 498,
+    "index": "500000000016",
+    "level": 8,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": "Oran Berry",
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Ember"
+    ],
+    "stats": {
+     "hp": 28,
+     "attack": 15,
+     "defense": 12,
+     "special_attack": 12,
+     "special_defense": 13,
+     "speed": 10
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000017",
+    "level": 8,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl",
+     "Assist"
+    ],
+    "stats": {
+     "hp": 24,
+     "attack": 11,
+     "defense": 11,
+     "special_attack": 14,
+     "special_defense": 11,
+     "speed": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": 145672,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 2",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Trainer School",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4145,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Snivy",
+    "poke_id": 495,
+    "index": "500000000018",
+    "level": 8,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Oran Berry",
+    "nature": "Modest",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Vine Whip"
+    ],
+    "stats": {
+     "hp": 25,
+     "attack": 10,
+     "defense": 14,
+     "special_attack": 13,
+     "special_defense": 14,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000019",
+    "level": 8,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl",
+     "Assist"
+    ],
+    "stats": {
+     "hp": 24,
+     "attack": 13,
+     "defense": 11,
+     "special_attack": 14,
+     "special_defense": 9,
+     "speed": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": 145673,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 2",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Trainer School",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4146,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Oshawott",
+    "poke_id": 501,
+    "index": "500000000020",
+    "level": 8,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Oran Berry",
+    "nature": "Docile",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Water Gun"
+    ],
+    "stats": {
+     "hp": 27,
+     "attack": 14,
+     "defense": 12,
+     "special_attack": 15,
+     "special_defense": 12,
+     "speed": 12
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000021",
+    "level": 8,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 3,
+     "at": 3,
+     "df": 3,
+     "sa": 3,
+     "sd": 3,
+     "sp": 3
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl",
+     "Assist"
+    ],
+    "stats": {
+     "hp": 24,
+     "attack": 13,
+     "defense": 11,
+     "special_attack": 11,
+     "special_defense": 12,
+     "speed": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": 145676,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Waiter Maxwell",
+  "trainer_image": "data/sprites/bw_waiter.webp",
+  "location": "Striaton Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4152,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000027",
+    "level": 11,
+    "types": [
+     "normal"
+    ],
+    "ability": "Pickup",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Tackle",
+     "Odor Sleuth",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 31,
+     "attack": 16,
+     "defense": 16,
+     "special_attack": 11,
+     "special_defense": 15,
+     "speed": 17
+    }
+   }
+  ]
+ },
+ {
+  "id": 145678,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Chili",
+  "trainer_image": "data/sprites/bw_chili.webp",
+  "location": "Striaton Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4154,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000030",
+    "level": 12,
+    "types": [
+     "normal"
+    ],
+    "ability": "Pickup",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 33,
+     "attack": 20,
+     "defense": 16,
+     "special_attack": 9,
+     "special_defense": 17,
+     "speed": 18
+    }
+   },
+   {
+    "name": "Pansear",
+    "poke_id": 513,
+    "index": "500000000031",
+    "level": 14,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Incinerate",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 39,
+     "attack": 21,
+     "defense": 20,
+     "special_attack": 21,
+     "special_defense": 18,
+     "speed": 26
+    }
+   }
+  ]
+ },
+ {
+  "id": 145679,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Cilan",
+  "trainer_image": "data/sprites/bw_cilan.webp",
+  "location": "Striaton Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4155,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000032",
+    "level": 12,
+    "types": [
+     "normal"
+    ],
+    "ability": "Pickup",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 33,
+     "attack": 20,
+     "defense": 17,
+     "special_attack": 9,
+     "special_defense": 16,
+     "speed": 18
+    }
+   },
+   {
+    "name": "Pansage",
+    "poke_id": 511,
+    "index": "500000000033",
+    "level": 14,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Vine Whip",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 39,
+     "attack": 21,
+     "defense": 18,
+     "special_attack": 21,
+     "special_defense": 20,
+     "speed": 26
+    }
+   }
+  ]
+ },
+ {
+  "id": 145680,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Cress",
+  "trainer_image": "data/sprites/bw_cress.webp",
+  "location": "Striaton Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4156,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Lillipup",
+    "poke_id": 506,
+    "index": "500000000034",
+    "level": 12,
+    "types": [
+     "normal"
+    ],
+    "ability": "Pickup",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 33,
+     "attack": 20,
+     "defense": 17,
+     "special_attack": 11,
+     "special_defense": 14,
+     "speed": 18
+    }
+   },
+   {
+    "name": "Panpour",
+    "poke_id": 515,
+    "index": "500000000035",
+    "level": 14,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Gun",
+     "Work Up"
+    ],
+    "stats": {
+     "hp": 39,
+     "attack": 23,
+     "defense": 20,
+     "special_attack": 18,
+     "special_defense": 20,
+     "speed": 24
+    }
+   }
+  ]
+ },
+ {
+  "id": 145688,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 3",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 3",
+  "route_id": 4737,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4164,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Tepig",
+    "poke_id": 498,
+    "index": "500000000045",
+    "level": 14,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": "Oran Berry",
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tail Whip",
+     "Ember",
+     "Odor Sleuth",
+     "Defense Curl"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 25,
+     "defense": 18,
+     "special_attack": 16,
+     "special_defense": 18,
+     "speed": 18
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000046",
+    "level": 12,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Assist",
+     "Sand Attack",
+     "Fury Swipes"
+    ],
+    "stats": {
+     "hp": 32,
+     "attack": 18,
+     "defense": 14,
+     "special_attack": 15,
+     "special_defense": 14,
+     "speed": 21
+    }
+   }
+  ]
+ },
+ {
+  "id": 145689,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 3",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 3",
+  "route_id": 4737,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4165,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Oshawott",
+    "poke_id": 501,
+    "index": "500000000047",
+    "level": 14,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Oran Berry",
+    "nature": "Serious",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tail Whip",
+     "Water Gun",
+     "Water Sport",
+     "Focus Energy"
+    ],
+    "stats": {
+     "hp": 40,
+     "attack": 21,
+     "defense": 18,
+     "special_attack": 23,
+     "special_defense": 18,
+     "speed": 18
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000048",
+    "level": 12,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Assist",
+     "Sand Attack",
+     "Fury Swipes"
+    ],
+    "stats": {
+     "hp": 32,
+     "attack": 17,
+     "defense": 14,
+     "special_attack": 17,
+     "special_defense": 14,
+     "speed": 21
+    }
+   }
+  ]
+ },
+ {
+  "id": 145690,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 3",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 3",
+  "route_id": 4737,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4166,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Snivy",
+    "poke_id": 495,
+    "index": "500000000049",
+    "level": 14,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Oran Berry",
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growth",
+     "Vine Whip",
+     "Leer",
+     "Wrap"
+    ],
+    "stats": {
+     "hp": 37,
+     "attack": 18,
+     "defense": 23,
+     "special_attack": 18,
+     "special_defense": 21,
+     "speed": 20
+    }
+   },
+   {
+    "name": "Purrloin",
+    "poke_id": 509,
+    "index": "500000000050",
+    "level": 12,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Assist",
+     "Sand Attack",
+     "Fury Swipes"
+    ],
+    "stats": {
+     "hp": 32,
+     "attack": 17,
+     "defense": 12,
+     "special_attack": 17,
+     "special_defense": 15,
+     "speed": 21
+    }
+   }
+  ]
+ },
+ {
+  "id": 145698,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "N 2",
+  "trainer_image": "data/sprites/bw_n.webp",
+  "location": "Nacarene City",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4174,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidove",
+    "poke_id": 519,
+    "index": "500000000063",
+    "level": 13,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Gust",
+     "Growl",
+     "Leer",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 37,
+     "attack": 20,
+     "defense": 19,
+     "special_attack": 15,
+     "special_defense": 15,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Timburr",
+    "poke_id": 532,
+    "index": "500000000064",
+    "level": 13,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Focus Energy",
+     "Bide",
+     "Low Kick"
+    ],
+    "stats": {
+     "hp": 44,
+     "attack": 27,
+     "defense": 20,
+     "special_attack": 14,
+     "special_defense": 13,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Tympole",
+    "poke_id": 535,
+    "index": "500000000065",
+    "level": 13,
+    "types": [
+     "water"
+    ],
+    "ability": "Hydration",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Supersonic",
+     "Round",
+     "Bubble Beam"
+    ],
+    "stats": {
+     "hp": 37,
+     "attack": 17,
+     "defense": 16,
+     "special_attack": 20,
+     "special_defense": 16,
+     "speed": 23
+    }
+   }
+  ]
+ },
+ {
+  "id": 145699,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "School Kid Carter",
+  "trainer_image": "data/sprites/bw_school_kid_m.webp",
+  "location": "Nacrene Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4175,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Patrat",
+    "poke_id": 504,
+    "index": "500000000066",
+    "level": 17,
+    "types": [
+     "normal"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bide",
+     "Detect",
+     "Sand Attack",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 24,
+     "defense": 19,
+     "special_attack": 17,
+     "special_defense": 19,
+     "speed": 20
+    }
+   }
+  ]
+ },
+ {
+  "id": 145700,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Scientist Satomi",
+  "trainer_image": "data/sprites/bw_scientist.webp",
+  "location": "Nacrene Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4176,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000067",
+    "level": 17,
+    "types": [
+     "normal"
+    ],
+    "ability": "Sand Rush",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Bite",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 34,
+     "defense": 26,
+     "special_attack": 18,
+     "special_defense": 29,
+     "speed": 29
+    }
+   }
+  ]
+ },
+ {
+  "id": 145702,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Lenora",
+  "trainer_image": "data/sprites/bw_lenora.webp",
+  "location": "Nacrene Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4178,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000071",
+    "level": 18,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Bite",
+     "Retaliate",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 52,
+     "attack": 37,
+     "defense": 29,
+     "special_attack": 16,
+     "special_defense": 29,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Watchog",
+    "poke_id": 505,
+    "index": "500000000072",
+    "level": 20,
+    "types": [
+     "normal"
+    ],
+    "ability": "Illuminate",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Crunch",
+     "Retaliate",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 36,
+     "defense": 35,
+     "special_attack": 34,
+     "special_defense": 35,
+     "speed": 38
+    }
+   }
+  ]
+ },
+ {
+  "id": 145741,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Burgh",
+  "trainer_image": "data/sprites/bw_burgh.webp",
+  "location": "Castelia Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4218,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Whirlipede",
+    "poke_id": 544,
+    "index": "500000000132",
+    "level": 21,
+    "types": [
+     "bug",
+     "poison"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Poison Tail",
+     "Struggle Bug",
+     "Pursuit",
+     "Screech"
+    ],
+    "stats": {
+     "hp": 50,
+     "attack": 30,
+     "defense": 49,
+     "special_attack": 26,
+     "special_defense": 40,
+     "speed": 24
+    }
+   },
+   {
+    "name": "Dwebble",
+    "poke_id": 557,
+    "index": "500000000133",
+    "level": 21,
+    "types": [
+     "bug",
+     "rock"
+    ],
+    "ability": "Shell Armor",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Smack Down",
+     "Struggle Bug",
+     "Feint Attack",
+     "Sand Attack"
+    ],
+    "stats": {
+     "hp": 54,
+     "attack": 30,
+     "defense": 43,
+     "special_attack": 22,
+     "special_defense": 24,
+     "speed": 30
+    }
+   },
+   {
+    "name": "Leavanny",
+    "poke_id": 542,
+    "index": "500000000134",
+    "level": 23,
+    "types": [
+     "bug",
+     "grass"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Razor Leaf",
+     "Struggle Bug",
+     "String Shot",
+     "Protect"
+    ],
+    "stats": {
+     "hp": 71,
+     "attack": 56,
+     "defense": 49,
+     "special_attack": 41,
+     "special_defense": 41,
+     "speed": 45
+    }
+   }
+  ]
+ },
+ {
+  "id": 145742,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 3",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Castelia City",
+  "route_id": 6630,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4222,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000135",
+    "level": 18,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Odor Sleuth",
+     "Bite",
+     "Helping Hand",
+     "Take Down"
+    ],
+    "stats": {
+     "hp": 52,
+     "attack": 34,
+     "defense": 29,
+     "special_attack": 18,
+     "special_defense": 26,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Pansear",
+    "poke_id": 513,
+    "index": "500000000136",
+    "level": 18,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Lick",
+     "Incinerate",
+     "Fury Swipes",
+     "Yawn"
+    ],
+    "stats": {
+     "hp": 47,
+     "attack": 25,
+     "defense": 23,
+     "special_attack": 25,
+     "special_defense": 23,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Munna",
+    "poke_id": 517,
+    "index": "500000000137",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Yawn",
+     "Psybeam",
+     "Imprison",
+     "Moonlight"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 15,
+     "defense": 22,
+     "special_attack": 30,
+     "special_defense": 27,
+     "speed": 12
+    }
+   },
+   {
+    "name": "Dewott",
+    "poke_id": 502,
+    "index": "500000000138",
+    "level": 20,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Sport",
+     "Focus Energy",
+     "Razor Shell",
+     "Fury Cutter"
+    ],
+    "stats": {
+     "hp": 61,
+     "attack": 36,
+     "defense": 30,
+     "special_attack": 39,
+     "special_defense": 33,
+     "speed": 27
+    }
+   }
+  ]
+ },
+ {
+  "id": 145743,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 3",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Castelia City",
+  "route_id": 6630,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4223,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000139",
+    "level": 18,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Odor Sleuth",
+     "Bite",
+     "Helping Hand",
+     "Take Down"
+    ],
+    "stats": {
+     "hp": 52,
+     "attack": 30,
+     "defense": 29,
+     "special_attack": 18,
+     "special_defense": 31,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Panpour",
+    "poke_id": 515,
+    "index": "500000000140",
+    "level": 18,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Lick",
+     "Water Gun",
+     "Fury Swipes",
+     "Water Sport"
+    ],
+    "stats": {
+     "hp": 47,
+     "attack": 25,
+     "defense": 20,
+     "special_attack": 27,
+     "special_defense": 23,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Munna",
+    "poke_id": 517,
+    "index": "500000000141",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Yawn",
+     "Psybeam",
+     "Imprison",
+     "Moonlight"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 16,
+     "defense": 22,
+     "special_attack": 27,
+     "special_defense": 25,
+     "speed": 14
+    }
+   },
+   {
+    "name": "Servine",
+    "poke_id": 496,
+    "index": "500000000142",
+    "level": 20,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Wrap",
+     "Growth",
+     "Leaf Tornado",
+     "Leech Seed"
+    ],
+    "stats": {
+     "hp": 55,
+     "attack": 30,
+     "defense": 36,
+     "special_attack": 30,
+     "special_defense": 36,
+     "speed": 39
+    }
+   }
+  ]
+ },
+ {
+  "id": 145744,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 3",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Castelia City",
+  "route_id": 6630,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4224,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000143",
+    "level": 18,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Odor Sleuth",
+     "Bite",
+     "Helping Hand",
+     "Take Down"
+    ],
+    "stats": {
+     "hp": 52,
+     "attack": 37,
+     "defense": 26,
+     "special_attack": 18,
+     "special_defense": 29,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Pansage",
+    "poke_id": 511,
+    "index": "500000000144",
+    "level": 18,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Qurky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Lick",
+     "Vine Whip",
+     "Fury Swipes",
+     "Leech Seed"
+    ],
+    "stats": {
+     "hp": 47,
+     "attack": 25,
+     "defense": 23,
+     "special_attack": 25,
+     "special_defense": 23,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Munna",
+    "poke_id": 517,
+    "index": "500000000145",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Yawn",
+     "Psybeam",
+     "Imprison",
+     "Moonlight"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 15,
+     "defense": 24,
+     "special_attack": 30,
+     "special_defense": 22,
+     "speed": 14
+    }
+   },
+   {
+    "name": "Pignite",
+    "poke_id": 499,
+    "index": "500000000146",
+    "level": 20,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Flame Charge",
+     "Arm Thrust",
+     "Smog"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 43,
+     "defense": 25,
+     "special_attack": 37,
+     "special_defense": 28,
+     "speed": 28
+    }
+   }
+  ]
+ },
+ {
+  "id": 145750,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 4",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 4",
+  "route_id": 4742,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4230,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidove",
+    "poke_id": 519,
+    "index": "500000000159",
+    "level": 20,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Quick Attack",
+     "Air Cutter",
+     "Roost"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 30,
+     "defense": 26,
+     "special_attack": 21,
+     "special_defense": 16,
+     "speed": 24
+    }
+   },
+   {
+    "name": "Pansage",
+    "poke_id": 511,
+    "index": "500000000160",
+    "level": 20,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Vine Whip",
+     "Fury Swipes",
+     "Leech Seed",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 28,
+     "defense": 26,
+     "special_attack": 28,
+     "special_defense": 26,
+     "speed": 32
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000161",
+    "level": 20,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Fury Swipes",
+     "Pursuit",
+     "Torment"
+    ],
+    "stats": {
+     "hp": 57,
+     "attack": 46,
+     "defense": 26,
+     "special_attack": 42,
+     "special_defense": 23,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Pignite",
+    "poke_id": 499,
+    "index": "500000000162",
+    "level": 22,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": "Sitrus Berry",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Flame Charge",
+     "Arm Thrust",
+     "Smog"
+    ],
+    "stats": {
+     "hp": 73,
+     "attack": 47,
+     "defense": 27,
+     "special_attack": 40,
+     "special_defense": 31,
+     "speed": 31
+    }
+   }
+  ]
+ },
+ {
+  "id": 145751,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 4",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 4",
+  "route_id": 4742,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4231,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidove",
+    "poke_id": 519,
+    "index": "500000000163",
+    "level": 20,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Quick Attack",
+     "Air Cutter",
+     "Roost"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 28,
+     "defense": 26,
+     "special_attack": 21,
+     "special_defense": 18,
+     "speed": 24
+    }
+   },
+   {
+    "name": "Pansear",
+    "poke_id": 513,
+    "index": "500000000164",
+    "level": 22,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": "Sitrus Berry",
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Incinerate",
+     "Fury Swipes",
+     "Yawn",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 55,
+     "attack": 30,
+     "defense": 28,
+     "special_attack": 27,
+     "special_defense": 28,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000165",
+    "level": 20,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburnden",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Fury Swipes",
+     "Pursuit",
+     "Torment"
+    ],
+    "stats": {
+     "hp": 57,
+     "attack": 42,
+     "defense": 26,
+     "special_attack": 42,
+     "special_defense": 26,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Dewott",
+    "poke_id": 502,
+    "index": "500000000166",
+    "level": 20,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Sport",
+     "Focus Energy",
+     "Razor Shell",
+     "Fury Cutter"
+    ],
+    "stats": {
+     "hp": 61,
+     "attack": 36,
+     "defense": 30,
+     "special_attack": 40,
+     "special_defense": 30,
+     "speed": 30
+    }
+   }
+  ]
+ },
+ {
+  "id": 145752,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 4",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 4",
+  "route_id": 4742,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4232,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidove",
+    "poke_id": 519,
+    "index": "500000000167",
+    "level": 20,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Quick Attack",
+     "Air Cutter",
+     "Roost"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 28,
+     "defense": 28,
+     "special_attack": 18,
+     "special_defense": 18,
+     "speed": 24
+    }
+   },
+   {
+    "name": "Panpour",
+    "poke_id": 515,
+    "index": "500000000168",
+    "level": 20,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Gun",
+     "Water Sport",
+     "Fury Swipes",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 51,
+     "attack": 28,
+     "defense": 28,
+     "special_attack": 25,
+     "special_defense": 26,
+     "speed": 32
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000169",
+    "level": 20,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Fury Swipes",
+     "Pursuit",
+     "Torment"
+    ],
+    "stats": {
+     "hp": 57,
+     "attack": 42,
+     "defense": 26,
+     "special_attack": 42,
+     "special_defense": 26,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Servine",
+    "poke_id": 496,
+    "index": "500000000170",
+    "level": 22,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Sitrus Berry",
+    "nature": "Rash",
+    "ivs": {
+     "hp": 9,
+     "at": 9,
+     "df": 9,
+     "sa": 9,
+     "sd": 9,
+     "sp": 9
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leaf Tornado",
+     "Leech Seed",
+     "Wrap",
+     "Growth"
+    ],
+    "stats": {
+     "hp": 60,
+     "attack": 33,
+     "defense": 39,
+     "special_attack": 36,
+     "special_defense": 35,
+     "speed": 43
+    }
+   }
+  ]
+ },
+ {
+  "id": 145773,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "N 3",
+  "trainer_image": "data/sprites/bw_n.webp",
+  "location": "Nimbasa City",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4253,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Sandile",
+    "poke_id": 551,
+    "index": "500000000197",
+    "level": 22,
+    "types": [
+     "ground",
+     "dark"
+    ],
+    "ability": "Moxie",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Tomb",
+     "Assurance",
+     "Mud-Slap",
+     "Embargo"
+    ],
+    "stats": {
+     "hp": 57,
+     "attack": 40,
+     "defense": 24,
+     "special_attack": 24,
+     "special_defense": 24,
+     "speed": 37
+    }
+   },
+   {
+    "name": "Scraggy",
+    "poke_id": 559,
+    "index": "500000000198",
+    "level": 22,
+    "types": [
+     "dark",
+     "fighting"
+    ],
+    "ability": "Shed Skin",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Feint Attack",
+     "Headbutt",
+     "Swagger",
+     "Brick Break"
+    ],
+    "stats": {
+     "hp": 57,
+     "attack": 41,
+     "defense": 42,
+     "special_attack": 24,
+     "special_defense": 35,
+     "speed": 30
+    }
+   },
+   {
+    "name": "Darumaka",
+    "poke_id": 554,
+    "index": "500000000199",
+    "level": 22,
+    "types": [
+     "fire"
+    ],
+    "ability": "Hustle",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Headbutt",
+     "Uproar",
+     "Facade",
+     "Fire Punch"
+    ],
+    "stats": {
+     "hp": 66,
+     "attack": 48,
+     "defense": 28,
+     "special_attack": 15,
+     "special_defense": 25,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Sigilyph",
+    "poke_id": 561,
+    "index": "500000000200",
+    "level": 22,
+    "types": [
+     "psychic",
+     "flying"
+    ],
+    "ability": "Magic Guard",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tailwind",
+     "Whirlwind",
+     "Psybeam",
+     "Air Cutter"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 34,
+     "defense": 39,
+     "special_attack": 54,
+     "special_defense": 48,
+     "speed": 51
+    }
+   }
+  ]
+ },
+ {
+  "id": 145778,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Elesa",
+  "trainer_image": "data/sprites/bw_elesa.webp",
+  "location": "Nimbasa Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4258,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Emolga",
+    "poke_id": 587,
+    "index": "500000000207",
+    "level": 25,
+    "types": [
+     "electric",
+     "flying"
+    ],
+    "ability": "Static",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Pursuit",
+     "Quick Attack",
+     "Volt Switch",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 65,
+     "attack": 40,
+     "defense": 38,
+     "special_attack": 45,
+     "special_defense": 38,
+     "speed": 64
+    }
+   },
+   {
+    "name": "Emolga",
+    "poke_id": 587,
+    "index": "500000000208",
+    "level": 25,
+    "types": [
+     "electric",
+     "flying"
+    ],
+    "ability": "Static",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Pursuit",
+     "Quick Attack",
+     "Volt Switch",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 65,
+     "attack": 40,
+     "defense": 38,
+     "special_attack": 45,
+     "special_defense": 38,
+     "speed": 64
+    }
+   },
+   {
+    "name": "Zebstrika",
+    "poke_id": 523,
+    "index": "500000000209",
+    "level": 27,
+    "types": [
+     "electric"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Spark",
+     "Volt Switch",
+     "Flame Charge"
+    ],
+    "stats": {
+     "hp": 82,
+     "attack": 69,
+     "defense": 38,
+     "special_attack": 53,
+     "special_defense": 43,
+     "speed": 72
+    }
+   }
+  ]
+ },
+ {
+  "id": 145779,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 5",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 5",
+  "route_id": 4748,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4259,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000210",
+    "level": 24,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Pursuit",
+     "Torment",
+     "Fake Out"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 45,
+     "defense": 34,
+     "special_attack": 50,
+     "special_defense": 31,
+     "speed": 58
+    }
+   },
+   {
+    "name": "Pansage",
+    "poke_id": 511,
+    "index": "500000000211",
+    "level": 24,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Leech Seed",
+     "Bite",
+     "Seed Bomb"
+    ],
+    "stats": {
+     "hp": 60,
+     "attack": 33,
+     "defense": 30,
+     "special_attack": 29,
+     "special_defense": 30,
+     "speed": 41
+    }
+   },
+   {
+    "name": "Tranquill",
+    "poke_id": 520,
+    "index": "500000000212",
+    "level": 24,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Air Cutter",
+     "Roost",
+     "Detect"
+    ],
+    "stats": {
+     "hp": 66,
+     "attack": 48,
+     "defense": 33,
+     "special_attack": 31,
+     "special_defense": 28,
+     "speed": 39
+    }
+   },
+   {
+    "name": "Pignite",
+    "poke_id": 499,
+    "index": "500000000213",
+    "level": 26,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": "Sitrus Berry",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flame Charge",
+     "Arm Thrust",
+     "Smog",
+     "Rollout"
+    ],
+    "stats": {
+     "hp": 85,
+     "attack": 56,
+     "defense": 32,
+     "special_attack": 48,
+     "special_defense": 36,
+     "speed": 36
+    }
+   }
+  ]
+ },
+ {
+  "id": 145780,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 5",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 5",
+  "route_id": 4748,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4260,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000214",
+    "level": 24,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Pursuit",
+     "Torment",
+     "Fake Out"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 50,
+     "defense": 31,
+     "special_attack": 45,
+     "special_defense": 31,
+     "speed": 63
+    }
+   },
+   {
+    "name": "Pansear",
+    "poke_id": 513,
+    "index": "500000000215",
+    "level": 24,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Yawn",
+     "Bite",
+     "Flame Burst"
+    ],
+    "stats": {
+     "hp": 60,
+     "attack": 33,
+     "defense": 30,
+     "special_attack": 29,
+     "special_defense": 30,
+     "speed": 41
+    }
+   },
+   {
+    "name": "Tranquill",
+    "poke_id": 520,
+    "index": "500000000216",
+    "level": 24,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Air Cutter",
+     "Roost",
+     "Detect"
+    ],
+    "stats": {
+     "hp": 66,
+     "attack": 44,
+     "defense": 40,
+     "special_attack": 31,
+     "special_defense": 25,
+     "speed": 39
+    }
+   },
+   {
+    "name": "Dewott",
+    "poke_id": 502,
+    "index": "500000000217",
+    "level": 26,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Sitrus Berry",
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Focus Energy",
+     "Razor Shell",
+     "Fury Cutter",
+     "Water Pulse"
+    ],
+    "stats": {
+     "hp": 78,
+     "attack": 47,
+     "defense": 39,
+     "special_attack": 51,
+     "special_defense": 39,
+     "speed": 39
+    }
+   }
+  ]
+ },
+ {
+  "id": 145781,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 5",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 5",
+  "route_id": 4748,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4261,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000218",
+    "level": 24,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Pursuit",
+     "Torment",
+     "Fake Out"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 50,
+     "defense": 34,
+     "special_attack": 50,
+     "special_defense": 27,
+     "speed": 58
+    }
+   },
+   {
+    "name": "Panpour",
+    "poke_id": 515,
+    "index": "500000000219",
+    "level": 24,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": "Mystic Water",
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Swipes",
+     "Scald",
+     "Bite",
+     "Water Sport"
+    ],
+    "stats": {
+     "hp": 60,
+     "attack": 33,
+     "defense": 30,
+     "special_attack": 33,
+     "special_defense": 30,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Tranquill",
+    "poke_id": 520,
+    "index": "500000000220",
+    "level": 24,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Air Cutter",
+     "Roost",
+     "Detect"
+    ],
+    "stats": {
+     "hp": 66,
+     "attack": 39,
+     "defense": 40,
+     "special_attack": 31,
+     "special_defense": 28,
+     "speed": 39
+    }
+   },
+   {
+    "name": "Servine",
+    "poke_id": 496,
+    "index": "500000000221",
+    "level": 26,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Sitrus Berry",
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mega Drain",
+     "Leech Seed",
+     "Leaf Tornado",
+     "Growth"
+    ],
+    "stats": {
+     "hp": 70,
+     "attack": 39,
+     "defense": 51,
+     "special_attack": 39,
+     "special_defense": 42,
+     "speed": 51
+    }
+   }
+  ]
+ },
+ {
+  "id": 145809,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Clay",
+  "trainer_image": "data/sprites/bw_clay.webp",
+  "location": "Driftveil Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4289,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Krokorok",
+    "poke_id": 552,
+    "index": "500000000270",
+    "level": 29,
+    "types": [
+     "ground",
+     "dark"
+    ],
+    "ability": "Moxie",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Swagger",
+     "Bulldoze",
+     "Torment"
+    ],
+    "stats": {
+     "hp": 77,
+     "attack": 50,
+     "defense": 37,
+     "special_attack": 34,
+     "special_defense": 34,
+     "speed": 51
+    }
+   },
+   {
+    "name": "Palpitoad",
+    "poke_id": 536,
+    "index": "500000000271",
+    "level": 29,
+    "types": [
+     "water",
+     "ground"
+    ],
+    "ability": "Hydration",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Muddy Water",
+     "Aqua Ring",
+     "Bulldoze",
+     "Bubble Beam"
+    ],
+    "stats": {
+     "hp": 85,
+     "attack": 46,
+     "defense": 40,
+     "special_attack": 41,
+     "special_defense": 44,
+     "speed": 48
+    }
+   },
+   {
+    "name": "Excadrill",
+    "poke_id": 530,
+    "index": "500000000272",
+    "level": 31,
+    "types": [
+     "ground",
+     "steel"
+    ],
+    "ability": "Sand Force",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Slash",
+     "Rock Slide",
+     "Bulldoze",
+     "Hone Claws"
+    ],
+    "stats": {
+     "hp": 114,
+     "attack": 94,
+     "defense": 47,
+     "special_attack": 41,
+     "special_defense": 50,
+     "speed": 65
+    }
+   }
+  ]
+ },
+ {
+  "id": 145810,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 4",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Driftveil City",
+  "route_id": 4750,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4290,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000273",
+    "level": 26,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Helping Hand",
+     "Take Down",
+     "Work Up",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 72,
+     "attack": 49,
+     "defense": 45,
+     "special_attack": 26,
+     "special_defense": 41,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Pansear",
+    "poke_id": 513,
+    "index": "500000000274",
+    "level": 26,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Yawn",
+     "Bite",
+     "Flame Burst",
+     "Amnesia"
+    ],
+    "stats": {
+     "hp": 65,
+     "attack": 35,
+     "defense": 33,
+     "special_attack": 38,
+     "special_defense": 33,
+     "speed": 36
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000275",
+    "level": 26,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 99,
+     "attack": 36,
+     "defense": 46,
+     "special_attack": 63,
+     "special_defense": 62,
+     "speed": 23
+    }
+   },
+   {
+    "name": "Dewott",
+    "poke_id": 502,
+    "index": "500000000276",
+    "level": 28,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Razor Shell",
+     "Fury Cutter",
+     "Water Pulse",
+     "Revenge"
+    ],
+    "stats": {
+     "hp": 83,
+     "attack": 45,
+     "defense": 41,
+     "special_attack": 59,
+     "special_defense": 41,
+     "speed": 41
+    }
+   }
+  ]
+ },
+ {
+  "id": 145811,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 4",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Driftveil City",
+  "route_id": 4750,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4291,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000277",
+    "level": 26,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Helping Hand",
+     "Take Down",
+     "Work Up",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 72,
+     "attack": 49,
+     "defense": 41,
+     "special_attack": 23,
+     "special_defense": 41,
+     "speed": 42
+    }
+   },
+   {
+    "name": "Panpour",
+    "poke_id": 515,
+    "index": "500000000278",
+    "level": 28,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Sport",
+     "Bite",
+     "Scald",
+     "Taunt"
+    ],
+    "stats": {
+     "hp": 69,
+     "attack": 34,
+     "defense": 35,
+     "special_attack": 38,
+     "special_defense": 35,
+     "speed": 48
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000279",
+    "level": 26,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 99,
+     "attack": 39,
+     "defense": 52,
+     "special_attack": 63,
+     "special_defense": 57,
+     "speed": 20
+    }
+   },
+   {
+    "name": "Servine",
+    "poke_id": 496,
+    "index": "500000000280",
+    "level": 26,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leaf Tornado",
+     "Leech Seed",
+     "Mega Drain",
+     "Slam"
+    ],
+    "stats": {
+     "hp": 70,
+     "attack": 39,
+     "defense": 42,
+     "special_attack": 39,
+     "special_defense": 47,
+     "speed": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 145812,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 4",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Driftveil City",
+  "route_id": 4750,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4292,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Herdier",
+    "poke_id": 507,
+    "index": "500000000281",
+    "level": 26,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Helping Hand",
+     "Take Down",
+     "Work Up",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 72,
+     "attack": 49,
+     "defense": 41,
+     "special_attack": 28,
+     "special_defense": 36,
+     "speed": 39
+    }
+   },
+   {
+    "name": "Pansage",
+    "poke_id": 511,
+    "index": "500000000282",
+    "level": 26,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leech Seed",
+     "Bite",
+     "Torment",
+     "Seed Bomb"
+    ],
+    "stats": {
+     "hp": 65,
+     "attack": 35,
+     "defense": 33,
+     "special_attack": 38,
+     "special_defense": 33,
+     "speed": 36
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000283",
+    "level": 26,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 99,
+     "attack": 36,
+     "defense": 57,
+     "special_attack": 56,
+     "special_defense": 57,
+     "speed": 23
+    }
+   },
+   {
+    "name": "Pignite",
+    "poke_id": 499,
+    "index": "500000000284",
+    "level": 28,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Arm Thrust",
+     "Smog",
+     "Rollout",
+     "Take Down"
+    ],
+    "stats": {
+     "hp": 91,
+     "attack": 60,
+     "defense": 42,
+     "special_attack": 47,
+     "special_defense": 35,
+     "speed": 39
+    }
+   }
+  ]
+ },
+ {
+  "id": 145836,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "N 4",
+  "trainer_image": "data/sprites/bw_n.webp",
+  "location": "Chargestone Cave",
+  "route_id": 4424,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4316,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Boldore",
+    "poke_id": 525,
+    "index": "500000000326",
+    "level": 28,
+    "types": [
+     "rock"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mud-Slap",
+     "Iron Defense",
+     "Smack Down",
+     "Power Gem"
+    ],
+    "stats": {
+     "hp": 83,
+     "attack": 70,
+     "defense": 70,
+     "special_attack": 39,
+     "special_defense": 30,
+     "speed": 24
+    }
+   },
+   {
+    "name": "Joltik",
+    "poke_id": 595,
+    "index": "500000000327",
+    "level": 28,
+    "types": [
+     "bug",
+     "electric"
+    ],
+    "ability": "Unnerve",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Electroweb",
+     "Bug Bite",
+     "Gastro Acid",
+     "Slash"
+    ],
+    "stats": {
+     "hp": 72,
+     "attack": 38,
+     "defense": 39,
+     "special_attack": 43,
+     "special_defense": 39,
+     "speed": 48
+    }
+   },
+   {
+    "name": "Ferroseed",
+    "poke_id": 597,
+    "index": "500000000328",
+    "level": 28,
+    "types": [
+     "grass",
+     "steel"
+    ],
+    "ability": "Iron Barbs",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Metal Claw",
+     "Pin Missile",
+     "Gyro Ball",
+     "Iron Defense"
+    ],
+    "stats": {
+     "hp": 69,
+     "attack": 39,
+     "defense": 62,
+     "special_attack": 25,
+     "special_defense": 59,
+     "speed": 17
+    }
+   },
+   {
+    "name": "Klink",
+    "poke_id": 599,
+    "index": "500000000329",
+    "level": 28,
+    "types": [
+     "steel"
+    ],
+    "ability": "Plus",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunder Shock",
+     "Gear Grind",
+     "Bind",
+     "Charge Beam"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 42,
+     "defense": 50,
+     "special_attack": 39,
+     "special_defense": 40,
+     "speed": 28
+    }
+   }
+  ]
+ },
+ {
+  "id": 145859,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Skyla",
+  "trainer_image": "data/sprites/bw_skyla.webp",
+  "location": "Mistralton Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4339,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Swoobat",
+    "poke_id": 528,
+    "index": "500000000372",
+    "level": 33,
+    "types": [
+     "psychic",
+     "flying"
+    ],
+    "ability": "Klutz",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Heart Stamp",
+     "Amnesia",
+     "Acrobatics",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 91,
+     "attack": 50,
+     "defense": 45,
+     "special_attack": 53,
+     "special_defense": 45,
+     "speed": 84
+    }
+   },
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000373",
+    "level": 33,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Big Pecks",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Air Slash",
+     "Leer",
+     "Razor Wind"
+    ],
+    "stats": {
+     "hp": 99,
+     "attack": 78,
+     "defense": 67,
+     "special_attack": 51,
+     "special_defense": 40,
+     "speed": 70
+    }
+   },
+   {
+    "name": "Swanna",
+    "poke_id": 581,
+    "index": "500000000374",
+    "level": 35,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Big Pecks",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aqua Ring",
+     "Aerial Ace",
+     "Air Slash",
+     "Bubble Beam"
+    ],
+    "stats": {
+     "hp": 103,
+     "attack": 72,
+     "defense": 55,
+     "special_attack": 64,
+     "special_defense": 60,
+     "speed": 79
+    }
+   }
+  ]
+ },
+ {
+  "id": 145862,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 6",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Twist Mountain",
+  "route_id": 4434,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4358,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000380",
+    "level": 33,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Modest",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Roost",
+     "Detect",
+     "Taunt",
+     "Air Slash"
+    ],
+    "stats": {
+     "hp": 103,
+     "attack": 73,
+     "defense": 65,
+     "special_attack": 60,
+     "special_defense": 49,
+     "speed": 74
+    }
+   },
+   {
+    "name": "Simisage",
+    "poke_id": 512,
+    "index": "500000000381",
+    "level": 33,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": "Miracle Seed",
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Seed Bomb"
+    ],
+    "stats": {
+     "hp": 100,
+     "attack": 84,
+     "defense": 48,
+     "special_attack": 77,
+     "special_defense": 54,
+     "speed": 79
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000382",
+    "level": 33,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Torment",
+     "Fake Out",
+     "Hone Claws",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 93,
+     "attack": 71,
+     "defense": 45,
+     "special_attack": 71,
+     "special_defense": 49,
+     "speed": 73
+    }
+   },
+   {
+    "name": "Pignite",
+    "poke_id": 499,
+    "index": "500000000383",
+    "level": 35,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": "Leftovers",
+    "nature": "Lax",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Smog",
+     "Rollout",
+     "Take Down",
+     "Heat Crash"
+    ],
+    "stats": {
+     "hp": 116,
+     "attack": 78,
+     "defense": 56,
+     "special_attack": 62,
+     "special_defense": 45,
+     "speed": 51
+    }
+   }
+  ]
+ },
+ {
+  "id": 145863,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 6",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Twist Mountain",
+  "route_id": 4434,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4359,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000384",
+    "level": 33,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Roost",
+     "Detect",
+     "Taunt",
+     "Air Slash"
+    ],
+    "stats": {
+     "hp": 103,
+     "attack": 82,
+     "defense": 65,
+     "special_attack": 55,
+     "special_defense": 53,
+     "speed": 66
+    }
+   },
+   {
+    "name": "Simisear",
+    "poke_id": 514,
+    "index": "500000000385",
+    "level": 33,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": "Charcoal",
+    "nature": "Brave",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Flame Burst"
+    ],
+    "stats": {
+     "hp": 100,
+     "attack": 84,
+     "defense": 54,
+     "special_attack": 77,
+     "special_defense": 54,
+     "speed": 71
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000386",
+    "level": 33,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Rash",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Torment",
+     "Fake Out",
+     "Hone Claws",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 93,
+     "attack": 71,
+     "defense": 45,
+     "special_attack": 78,
+     "special_defense": 40,
+     "speed": 82
+    }
+   },
+   {
+    "name": "Dewott",
+    "poke_id": 502,
+    "index": "500000000387",
+    "level": 35,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Leftovers",
+    "nature": "Docile",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fury Cutter",
+     "Water Pulse",
+     "Revenge",
+     "Aqua Jet"
+    ],
+    "stats": {
+     "hp": 105,
+     "attack": 65,
+     "defense": 55,
+     "special_attack": 71,
+     "special_defense": 55,
+     "speed": 55
+    }
+   }
+  ]
+ },
+ {
+  "id": 145864,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 6",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Twist Mountain",
+  "route_id": 4434,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4360,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000388",
+    "level": 33,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Rash",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Roost",
+     "Detect",
+     "Taunt",
+     "Air Slash"
+    ],
+    "stats": {
+     "hp": 103,
+     "attack": 82,
+     "defense": 65,
+     "special_attack": 60,
+     "special_defense": 44,
+     "speed": 74
+    }
+   },
+   {
+    "name": "Simipour",
+    "poke_id": 516,
+    "index": "500000000389",
+    "level": 33,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": "Mystic Water",
+    "nature": "Naive",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scald",
+     "Lick",
+     "Fury Swipes",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 100,
+     "attack": 77,
+     "defense": 54,
+     "special_attack": 77,
+     "special_defense": 48,
+     "speed": 86
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000390",
+    "level": 33,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Torment",
+     "Fake Out",
+     "Hone Claws",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 93,
+     "attack": 78,
+     "defense": 40,
+     "special_attack": 71,
+     "special_defense": 45,
+     "speed": 82
+    }
+   },
+   {
+    "name": "Servine",
+    "poke_id": 496,
+    "index": "500000000391",
+    "level": 35,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Leftovers",
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mega Drain",
+     "Leaf Blade",
+     "Leech Seed",
+     "Slam"
+    ],
+    "stats": {
+     "hp": 95,
+     "attack": 60,
+     "defense": 58,
+     "special_attack": 55,
+     "special_defense": 65,
+     "speed": 71
+    }
+   }
+  ]
+ },
+ {
+  "id": 145884,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Brycen",
+  "trainer_image": "data/sprites/bw_brycen.webp",
+  "location": "Icirrus Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4380,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Vanillish",
+    "poke_id": 583,
+    "index": "500000000429",
+    "level": 37,
+    "types": [
+     "ice"
+    ],
+    "ability": "Ice Body",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mirror Shot",
+     "Acid Armor",
+     "Frost Breath",
+     "Astonish"
+    ],
+    "stats": {
+     "hp": 91,
+     "attack": 59,
+     "defense": 59,
+     "special_attack": 63,
+     "special_defense": 67,
+     "speed": 60
+    }
+   },
+   {
+    "name": "Cryogonal",
+    "poke_id": 615,
+    "index": "500000000431",
+    "level": 37,
+    "types": [
+     "ice"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Reflect",
+     "Aurora Beam",
+     "Frost Breath",
+     "Rapid Spin"
+    ],
+    "stats": {
+     "hp": 105,
+     "attack": 33,
+     "defense": 52,
+     "special_attack": 72,
+     "special_defense": 111,
+     "speed": 89
+    }
+   },
+   {
+    "name": "Beartic",
+    "poke_id": 614,
+    "index": "500000000430",
+    "level": 39,
+    "types": [
+     "ice"
+    ],
+    "ability": "Snow Cloak",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Slash",
+     "Brine",
+     "Icicle Crash",
+     "Swagger"
+    ],
+    "stats": {
+     "hp": 132,
+     "attack": 90,
+     "defense": 76,
+     "special_attack": 68,
+     "special_defense": 83,
+     "speed": 53
+    }
+   }
+  ]
+ },
+ {
+  "id": 145906,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 5",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 8",
+  "route_id": 4441,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4408,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Stoutland",
+    "poke_id": 508,
+    "index": "500000000469",
+    "level": 38,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Work Up",
+     "Crunch",
+     "Roar",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 119,
+     "attack": 78,
+     "defense": 80,
+     "special_attack": 50,
+     "special_defense": 80,
+     "speed": 72
+    }
+   },
+   {
+    "name": "Simisear",
+    "poke_id": 514,
+    "index": "500000000470",
+    "level": 38,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Flame Burst"
+    ],
+    "stats": {
+     "hp": 111,
+     "attack": 86,
+     "defense": 53,
+     "special_attack": 86,
+     "special_defense": 59,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000471",
+    "level": 38,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 53,
+     "defense": 83,
+     "special_attack": 93,
+     "special_defense": 75,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Samurott",
+    "poke_id": 503,
+    "index": "500000000472",
+    "level": 40,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Revenge",
+     "Aqua Jet",
+     "Slash",
+     "Encore"
+    ],
+    "stats": {
+     "hp": 133,
+     "attack": 92,
+     "defense": 80,
+     "special_attack": 88,
+     "special_defense": 74,
+     "speed": 68
+    }
+   }
+  ]
+ },
+ {
+  "id": 145907,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 5",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 8",
+  "route_id": 4441,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4409,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Stoutland",
+    "poke_id": 508,
+    "index": "500000000473",
+    "level": 38,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Work Up",
+     "Crunch",
+     "Roar",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 119,
+     "attack": 87,
+     "defense": 88,
+     "special_attack": 46,
+     "special_defense": 80,
+     "speed": 64
+    }
+   },
+   {
+    "name": "Simipour",
+    "poke_id": 516,
+    "index": "500000000474",
+    "level": 38,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Scald"
+    ],
+    "stats": {
+     "hp": 111,
+     "attack": 94,
+     "defense": 59,
+     "special_attack": 77,
+     "special_defense": 59,
+     "speed": 88
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000475",
+    "level": 38,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 47,
+     "defense": 76,
+     "special_attack": 102,
+     "special_defense": 84,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Serperior",
+    "poke_id": 497,
+    "index": "500000000476",
+    "level": 40,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mega Drain",
+     "Slam",
+     "Leaf Blade",
+     "Coil"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 72,
+     "defense": 88,
+     "special_attack": 79,
+     "special_defense": 79,
+     "speed": 102
+    }
+   }
+  ]
+ },
+ {
+  "id": 145908,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Bianca 5",
+  "trainer_image": "data/sprites/bw_bianca.webp",
+  "location": "Route 8",
+  "route_id": 4441,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4410,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Stoutland",
+    "poke_id": 508,
+    "index": "500000000477",
+    "level": 38,
+    "types": [
+     "normal"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Work Up",
+     "Crunch",
+     "Roar",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 119,
+     "attack": 87,
+     "defense": 80,
+     "special_attack": 41,
+     "special_defense": 80,
+     "speed": 79
+    }
+   },
+   {
+    "name": "Simisage",
+    "poke_id": 512,
+    "index": "500000000478",
+    "level": 38,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Seed Bomb"
+    ],
+    "stats": {
+     "hp": 111,
+     "attack": 86,
+     "defense": 53,
+     "special_attack": 86,
+     "special_defense": 59,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000479",
+    "level": 38,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Forewarn",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Defense Curl",
+     "Lucky Chant",
+     "Psybeam",
+     "Hypnosis"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 53,
+     "defense": 68,
+     "special_attack": 93,
+     "special_defense": 92,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Emboar",
+    "poke_id": 500,
+    "index": "500000000480",
+    "level": 40,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Rollout",
+     "Take Down",
+     "Heat Crash",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 145,
+     "attack": 110,
+     "defense": 64,
+     "special_attack": 101,
+     "special_defense": 64,
+     "speed": 57
+    }
+   }
+  ]
+ },
+ {
+  "id": 145922,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Drayden",
+  "trainer_image": "data/sprites/bw_drayden.webp",
+  "location": "Opelucid Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": "black",
+  "battle_order": 4428,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Fraxure",
+    "poke_id": 611,
+    "index": "500000000502",
+    "level": 41,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Rivalry",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Dragon Rage",
+     "Dragon Tail",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 118,
+     "defense": 69,
+     "special_attack": 40,
+     "special_defense": 53,
+     "speed": 67
+    }
+   },
+   {
+    "name": "Druddigon",
+    "poke_id": 621,
+    "index": "500000000503",
+    "level": 41,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Rough Skin",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Chip Away",
+     "Revenge",
+     "Dragon Tail",
+     "Night Slash"
+    ],
+    "stats": {
+     "hp": 121,
+     "attack": 110,
+     "defense": 94,
+     "special_attack": 54,
+     "special_defense": 86,
+     "speed": 51
+    }
+   },
+   {
+    "name": "Haxorus",
+    "poke_id": 612,
+    "index": "500000000504",
+    "level": 43,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Rivalry",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Slash",
+     "Dragon Tail",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 128,
+     "attack": 141,
+     "defense": 82,
+     "special_attack": 66,
+     "special_defense": 82,
+     "speed": 98
+    }
+   }
+  ]
+ },
+ {
+  "id": 145923,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Leader Iris",
+  "trainer_image": "data/sprites/bw_iris.webp",
+  "location": "Opelucid Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": "white",
+  "battle_order": 4429,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Fraxure",
+    "poke_id": 611,
+    "index": "500000000505",
+    "level": 41,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Rivalry",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Dragon Rage",
+     "Dragon Tail",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 118,
+     "defense": 69,
+     "special_attack": 45,
+     "special_defense": 53,
+     "speed": 60
+    }
+   },
+   {
+    "name": "Druddigon",
+    "poke_id": 621,
+    "index": "500000000506",
+    "level": 41,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Sheer Force",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Chip Away",
+     "Revenge",
+     "Dragon Tail",
+     "Night Slash"
+    ],
+    "stats": {
+     "hp": 121,
+     "attack": 110,
+     "defense": 94,
+     "special_attack": 54,
+     "special_defense": 86,
+     "speed": 51
+    }
+   },
+   {
+    "name": "Haxorus",
+    "poke_id": 612,
+    "index": "500000000507",
+    "level": 43,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Mold Breaker",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Slash",
+     "Dragon Tail",
+     "Assurance"
+    ],
+    "stats": {
+     "hp": 128,
+     "attack": 141,
+     "defense": 101,
+     "special_attack": 59,
+     "special_defense": 75,
+     "speed": 98
+    }
+   }
+  ]
+ },
+ {
+  "id": 145927,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 7",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 10",
+  "route_id": 6632,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Snivy",
+  "version_filter": null,
+  "battle_order": 4433,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000516",
+    "level": 43,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Detect",
+     "Taunt",
+     "Air Slash",
+     "Razor Wind"
+    ],
+    "stats": {
+     "hp": 134,
+     "attack": 118,
+     "defense": 86,
+     "special_attack": 65,
+     "special_defense": 65,
+     "speed": 97
+    }
+   },
+   {
+    "name": "Simisage",
+    "poke_id": 512,
+    "index": "500000000517",
+    "level": 43,
+    "types": [
+     "grass"
+    ],
+    "ability": "Gluttony",
+    "item": "Miracle Seed",
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Seed Bomb"
+    ],
+    "stats": {
+     "hp": 130,
+     "attack": 112,
+     "defense": 72,
+     "special_attack": 102,
+     "special_defense": 64,
+     "speed": 104
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000518",
+    "level": 43,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Assurance",
+     "Slash",
+     "Taunt",
+     "Night Slash"
+    ],
+    "stats": {
+     "hp": 120,
+     "attack": 93,
+     "defense": 60,
+     "special_attack": 93,
+     "special_defense": 60,
+     "speed": 109
+    }
+   },
+   {
+    "name": "Emboar",
+    "poke_id": 500,
+    "index": "500000000519",
+    "level": 45,
+    "types": [
+     "fire",
+     "fighting"
+    ],
+    "ability": "Blaze",
+    "item": "Leftovers",
+    "nature": "Impish",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Heat Crash",
+     "Assurance",
+     "Flamethrower"
+    ],
+    "stats": {
+     "hp": 167,
+     "attack": 129,
+     "defense": 84,
+     "special_attack": 97,
+     "special_defense": 77,
+     "speed": 77
+    }
+   }
+  ]
+ },
+ {
+  "id": 145928,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 7",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 10",
+  "route_id": 6632,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Tepig",
+  "version_filter": null,
+  "battle_order": 4434,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000520",
+    "level": 43,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Detect",
+     "Taunt",
+     "Air Slash",
+     "Razor Wind"
+    ],
+    "stats": {
+     "hp": 134,
+     "attack": 108,
+     "defense": 86,
+     "special_attack": 73,
+     "special_defense": 65,
+     "speed": 97
+    }
+   },
+   {
+    "name": "Simisear",
+    "poke_id": 514,
+    "index": "500000000521",
+    "level": 43,
+    "types": [
+     "fire"
+    ],
+    "ability": "Gluttony",
+    "item": "Charcoal",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Flame Burst"
+    ],
+    "stats": {
+     "hp": 130,
+     "attack": 102,
+     "defense": 64,
+     "special_attack": 112,
+     "special_defense": 72,
+     "speed": 104
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000522",
+    "level": 43,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Assurance",
+     "Slash",
+     "Taunt",
+     "Night Slash"
+    ],
+    "stats": {
+     "hp": 120,
+     "attack": 93,
+     "defense": 66,
+     "special_attack": 93,
+     "special_defense": 60,
+     "speed": 98
+    }
+   },
+   {
+    "name": "Samurott",
+    "poke_id": 503,
+    "index": "500000000523",
+    "level": 45,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Leftovers",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aqua Jet",
+     "Slash",
+     "Encore",
+     "Aqua Tail"
+    ],
+    "stats": {
+     "hp": 154,
+     "attack": 108,
+     "defense": 85,
+     "special_attack": 126,
+     "special_defense": 81,
+     "speed": 81
+    }
+   }
+  ]
+ },
+ {
+  "id": 145929,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Cheren 7",
+  "trainer_image": "data/sprites/bw_cheren.webp",
+  "location": "Route 10",
+  "route_id": 6632,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Oshawott",
+  "version_filter": null,
+  "battle_order": 4435,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Unfezant",
+    "poke_id": 521,
+    "index": "500000000524",
+    "level": 43,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Super Luck",
+    "item": "Scope Lens",
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Detect",
+     "Taunt",
+     "Air Slash",
+     "Razor Wind"
+    ],
+    "stats": {
+     "hp": 134,
+     "attack": 108,
+     "defense": 94,
+     "special_attack": 73,
+     "special_defense": 65,
+     "speed": 87
+    }
+   },
+   {
+    "name": "Simipour",
+    "poke_id": 516,
+    "index": "500000000525",
+    "level": 43,
+    "types": [
+     "water"
+    ],
+    "ability": "Gluttony",
+    "item": "Mystic Water",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Scald"
+    ],
+    "stats": {
+     "hp": 130,
+     "attack": 102,
+     "defense": 64,
+     "special_attack": 112,
+     "special_defense": 72,
+     "speed": 104
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000526",
+    "level": 43,
+    "types": [
+     "dark"
+    ],
+    "ability": "Unburden",
+    "item": "Sitrus Berry",
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Assurance",
+     "Slash",
+     "Taunt",
+     "Night Slash"
+    ],
+    "stats": {
+     "hp": 120,
+     "attack": 102,
+     "defense": 60,
+     "special_attack": 93,
+     "special_defense": 54,
+     "speed": 109
+    }
+   },
+   {
+    "name": "Serperior",
+    "poke_id": 497,
+    "index": "500000000527",
+    "level": 45,
+    "types": [
+     "grass"
+    ],
+    "ability": "Overgrow",
+    "item": "Leftovers",
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Giga Drain",
+     "Leaf Blade",
+     "Coil",
+     "Slam"
+    ],
+    "stats": {
+     "hp": 136,
+     "attack": 86,
+     "defense": 93,
+     "special_attack": 86,
+     "special_defense": 104,
+     "speed": 132
+    }
+   }
+  ]
+ },
+ {
+  "id": 145942,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Marshal",
+  "trainer_image": "data/sprites/bw_marshal.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4448,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Throh",
+    "poke_id": 538,
+    "index": "500000000556",
+    "level": 48,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Storm Throw",
+     "Bulldoze",
+     "Stone Edge",
+     "Payback"
+    ],
+    "stats": {
+     "hp": 184,
+     "attack": 112,
+     "defense": 107,
+     "special_attack": 45,
+     "special_defense": 88,
+     "speed": 59
+    }
+   },
+   {
+    "name": "Sawk",
+    "poke_id": 539,
+    "index": "500000000557",
+    "level": 48,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Karate Chop",
+     "Grass Knot",
+     "Stone Edge",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 141,
+     "attack": 136,
+     "defense": 79,
+     "special_attack": 45,
+     "special_defense": 88,
+     "speed": 107
+    }
+   },
+   {
+    "name": "Conkeldurr",
+    "poke_id": 534,
+    "index": "500000000558",
+    "level": 48,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Sheer Force",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hammer Arm",
+     "Grass Knot",
+     "Stone Edge",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 170,
+     "attack": 165,
+     "defense": 107,
+     "special_attack": 69,
+     "special_defense": 70,
+     "speed": 59
+    }
+   },
+   {
+    "name": "Mienshao",
+    "poke_id": 620,
+    "index": "500000000559",
+    "level": 50,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Jump Kick",
+     "U-turn",
+     "Rock Slide",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 140,
+     "attack": 145,
+     "defense": 88,
+     "special_attack": 115,
+     "special_defense": 80,
+     "speed": 112
+    }
+   }
+  ]
+ },
+ {
+  "id": 145943,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Grimsley",
+  "trainer_image": "data/sprites/bw_grimsley.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4449,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Scrafty",
+    "poke_id": 560,
+    "index": "500000000560",
+    "level": 48,
+    "types": [
+     "dark",
+     "fighting"
+    ],
+    "ability": "Moxie",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Brick Break",
+     "Poison Jab",
+     "Sand Attack"
+    ],
+    "stats": {
+     "hp": 131,
+     "attack": 91,
+     "defense": 138,
+     "special_attack": 59,
+     "special_defense": 126,
+     "speed": 72
+    }
+   },
+   {
+    "name": "Krookodile",
+    "poke_id": 553,
+    "index": "500000000561",
+    "level": 48,
+    "types": [
+     "ground",
+     "dark"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Dragon Claw",
+     "Earthquake",
+     "Foul Play"
+    ],
+    "stats": {
+     "hp": 160,
+     "attack": 128,
+     "defense": 83,
+     "special_attack": 78,
+     "special_defense": 74,
+     "speed": 114
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000562",
+    "level": 48,
+    "types": [
+     "dark"
+    ],
+    "ability": "Limber",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Night Slash",
+     "Fake Out",
+     "Aerial Ace",
+     "Attract"
+    ],
+    "stats": {
+     "hp": 130,
+     "attack": 101,
+     "defense": 64,
+     "special_attack": 101,
+     "special_defense": 64,
+     "speed": 118
+    }
+   },
+   {
+    "name": "Bisharp",
+    "poke_id": 625,
+    "index": "500000000563",
+    "level": 50,
+    "types": [
+     "dark",
+     "steel"
+    ],
+    "ability": "Defiant",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Night Slash",
+     "X-Scissor",
+     "Metal Claw",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 140,
+     "attack": 145,
+     "defense": 120,
+     "special_attack": 80,
+     "special_defense": 90,
+     "speed": 90
+    }
+   }
+  ]
+ },
+ {
+  "id": 145944,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Caitlin",
+  "trainer_image": "data/sprites/bw_caitlin.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4450,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Reuniclus",
+    "poke_id": 579,
+    "index": "500000000564",
+    "level": 48,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Magic Guard",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Energy Ball",
+     "Focus Blast",
+     "Thunder"
+    ],
+    "stats": {
+     "hp": 175,
+     "attack": 78,
+     "defense": 88,
+     "special_attack": 149,
+     "special_defense": 88,
+     "speed": 45
+    }
+   },
+   {
+    "name": "Sigilyph",
+    "poke_id": 561,
+    "index": "500000000565",
+    "level": 48,
+    "types": [
+     "psychic",
+     "flying"
+    ],
+    "ability": "Wonder Skin",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Ice Beam",
+     "Air Slash"
+    ],
+    "stats": {
+     "hp": 138,
+     "attack": 72,
+     "defense": 93,
+     "special_attack": 126,
+     "special_defense": 83,
+     "speed": 109
+    }
+   },
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000566",
+    "level": 48,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Charge Beam",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 180,
+     "attack": 62,
+     "defense": 98,
+     "special_attack": 119,
+     "special_defense": 117,
+     "speed": 44
+    }
+   },
+   {
+    "name": "Gothitelle",
+    "poke_id": 576,
+    "index": "500000000567",
+    "level": 50,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Frisk",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Thunderbolt",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 145,
+     "attack": 75,
+     "defense": 126,
+     "special_attack": 115,
+     "special_defense": 130,
+     "speed": 76
+    }
+   }
+  ]
+ },
+ {
+  "id": 145945,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Shauntal",
+  "trainer_image": "data/sprites/bw_shauntal.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4451,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Cofagrigus",
+    "poke_id": 563,
+    "index": "500000000568",
+    "level": 48,
+    "types": [
+     "ghost"
+    ],
+    "ability": "Mummy",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Will-O-Wisp",
+     "Grass Knot",
+     "Psychic",
+     "Shadow Ball"
+    ],
+    "stats": {
+     "hp": 125,
+     "attack": 64,
+     "defense": 139,
+     "special_attack": 107,
+     "special_defense": 128,
+     "speed": 45
+    }
+   },
+   {
+    "name": "Jellicent",
+    "poke_id": 593,
+    "index": "500000000569",
+    "level": 48,
+    "types": [
+     "water",
+     "ghost"
+    ],
+    "ability": "Cursed Body",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Energy Ball",
+     "Brine",
+     "Surf",
+     "Shadow Ball"
+    ],
+    "stats": {
+     "hp": 165,
+     "attack": 74,
+     "defense": 83,
+     "special_attack": 98,
+     "special_defense": 128,
+     "speed": 66
+    }
+   },
+   {
+    "name": "Golurk",
+    "poke_id": 623,
+    "index": "500000000570",
+    "level": 48,
+    "types": [
+     "ground",
+     "ghost"
+    ],
+    "ability": "Iron Fist",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 24,
+     "at": 24,
+     "df": 24,
+     "sa": 24,
+     "sd": 24,
+     "sp": 24
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Curse",
+     "Earthquake",
+     "Brick Break",
+     "Shadow Punch"
+    ],
+    "stats": {
+     "hp": 154,
+     "attack": 135,
+     "defense": 93,
+     "special_attack": 69,
+     "special_defense": 93,
+     "speed": 69
+    }
+   },
+   {
+    "name": "Chandelure",
+    "poke_id": 609,
+    "index": "500000000571",
+    "level": 50,
+    "types": [
+     "ghost",
+     "fire"
+    ],
+    "ability": "Flame Body",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Payback",
+     "Fire Blast",
+     "Psychic",
+     "Shadow Ball"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 75,
+     "defense": 110,
+     "special_attack": 148,
+     "special_defense": 121,
+     "speed": 100
+    }
+   }
+  ]
+ },
+ {
+  "id": 145946,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "N 5",
+  "trainer_image": "data/sprites/bw_n.webp",
+  "location": "N's Castle",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4452,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Reshiram",
+    "poke_id": 643,
+    "index": "500000000572",
+    "level": 52,
+    "types": [
+     "dragon",
+     "fire"
+    ],
+    "ability": "Turboblaze",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Extrasensory",
+     "Hyper Beam",
+     "Reflect",
+     "Fusion Flare"
+    ],
+    "stats": {
+     "hp": 181,
+     "attack": 145,
+     "defense": 124,
+     "special_attack": 158,
+     "special_defense": 145,
+     "speed": 125
+    }
+   },
+   {
+    "name": "Zekrom",
+    "poke_id": 644,
+    "index": "500000000573",
+    "level": 52,
+    "types": [
+     "dragon",
+     "electric"
+    ],
+    "ability": "Teravolt",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Zen Headbutt",
+     "Giga Impact",
+     "Light Screen",
+     "Fusion Bolt"
+    ],
+    "stats": {
+     "hp": 181,
+     "attack": 158,
+     "defense": 145,
+     "special_attack": 145,
+     "special_defense": 124,
+     "speed": 125
+    }
+   },
+   {
+    "name": "Carracosta",
+    "poke_id": 565,
+    "index": "500000000574",
+    "level": 50,
+    "types": [
+     "water",
+     "rock"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aqua Jet",
+     "Waterfall",
+     "Stone Edge",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 149,
+     "attack": 140,
+     "defense": 153,
+     "special_attack": 92,
+     "special_defense": 85,
+     "speed": 52
+    }
+   },
+   {
+    "name": "Vanilluxe",
+    "poke_id": 584,
+    "index": "500000000575",
+    "level": 50,
+    "types": [
+     "ice"
+    ],
+    "ability": "Ice Body",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Frost Breath",
+     "Blizzard",
+     "Hail",
+     "Flash Cannon"
+    ],
+    "stats": {
+     "hp": 146,
+     "attack": 115,
+     "defense": 105,
+     "special_attack": 130,
+     "special_defense": 103,
+     "speed": 108
+    }
+   },
+   {
+    "name": "Archeops",
+    "poke_id": 567,
+    "index": "500000000576",
+    "level": 50,
+    "types": [
+     "rock",
+     "flying"
+    ],
+    "ability": "Defeatist",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Claw",
+     "Acrobatics",
+     "Stone Edge",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 150,
+     "attack": 160,
+     "defense": 93,
+     "special_attack": 118,
+     "special_defense": 85,
+     "speed": 130
+    }
+   },
+   {
+    "name": "Zoroark",
+    "poke_id": 571,
+    "index": "500000000577",
+    "level": 50,
+    "types": [
+     "dark"
+    ],
+    "ability": "Illusion",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Night Slash",
+     "Flamethrower",
+     "Focus Blast",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 125,
+     "defense": 80,
+     "special_attack": 140,
+     "special_defense": 80,
+     "speed": 125
+    }
+   },
+   {
+    "name": "Klinklang",
+    "poke_id": 601,
+    "index": "500000000578",
+    "level": 50,
+    "types": [
+     "steel"
+    ],
+    "ability": "Minus",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunderbolt",
+     "Flash Cannon",
+     "Hyper Beam",
+     "Metal Sound"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 120,
+     "defense": 135,
+     "special_attack": 99,
+     "special_defense": 94,
+     "speed": 110
+    }
+   }
+  ]
+ },
+ {
+  "id": 145947,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Team Plasma Ghetsis",
+  "trainer_image": "data/sprites/bw_ghetsis.webp",
+  "location": "N's Castle",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "evil_team_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4453,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Cofagrigus",
+    "poke_id": 563,
+    "index": "500000000579",
+    "level": 52,
+    "types": [
+     "ghost"
+    ],
+    "ability": "Mummy",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Protect",
+     "Shadow Ball",
+     "Psychic",
+     "Toxic"
+    ],
+    "stats": {
+     "hp": 137,
+     "attack": 72,
+     "defense": 171,
+     "special_attack": 107,
+     "special_defense": 129,
+     "speed": 56
+    }
+   },
+   {
+    "name": "Bouffalant",
+    "poke_id": 626,
+    "index": "500000000580",
+    "level": 52,
+    "types": [
+     "normal"
+    ],
+    "ability": "Reckless",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Head Charge",
+     "Wild Charge",
+     "Earthquake",
+     "Poison Jab"
+    ],
+    "stats": {
+     "hp": 176,
+     "attack": 135,
+     "defense": 119,
+     "special_attack": 62,
+     "special_defense": 130,
+     "speed": 69
+    }
+   },
+   {
+    "name": "Seismitoad",
+    "poke_id": 537,
+    "index": "500000000582",
+    "level": 52,
+    "types": [
+     "water",
+     "ground"
+    ],
+    "ability": "Poison Touch",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Muddy Water",
+     "Sludge Wave",
+     "Earthquake",
+     "Rain Dance"
+    ],
+    "stats": {
+     "hp": 186,
+     "attack": 119,
+     "defense": 98,
+     "special_attack": 98,
+     "special_defense": 98,
+     "speed": 97
+    }
+   },
+   {
+    "name": "Bisharp",
+    "poke_id": 625,
+    "index": "500000000581",
+    "level": 52,
+    "types": [
+     "dark",
+     "steel"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Night Slash",
+     "X-Scissor",
+     "Stone Edge",
+     "Metal Burst"
+    ],
+    "stats": {
+     "hp": 145,
+     "attack": 150,
+     "defense": 124,
+     "special_attack": 91,
+     "special_defense": 93,
+     "speed": 83
+    }
+   },
+   {
+    "name": "Eelektross",
+    "poke_id": 604,
+    "index": "500000000583",
+    "level": 52,
+    "types": [
+     "electric"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Wild Charge",
+     "Flamethrower",
+     "Acrobatics"
+    ],
+    "stats": {
+     "hp": 166,
+     "attack": 126,
+     "defense": 103,
+     "special_attack": 129,
+     "special_defense": 103,
+     "speed": 79
+    }
+   },
+   {
+    "name": "Hydreigon",
+    "poke_id": 635,
+    "index": "500000000584",
+    "level": 54,
+    "types": [
+     "dark",
+     "dragon"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Pulse",
+     "Surf",
+     "Fire Blast",
+     "Focus Blast"
+    ],
+    "stats": {
+     "hp": 179,
+     "attack": 120,
+     "defense": 118,
+     "special_attack": 156,
+     "special_defense": 118,
+     "speed": 139
+    }
+   }
+  ]
+ },
+ {
+  "id": 145948,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Shauntal",
+  "trainer_image": "data/sprites/bw_shauntal.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4459,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Cofagrigus",
+    "poke_id": 563,
+    "index": "500000000585",
+    "level": 71,
+    "types": [
+     "ghost"
+    ],
+    "ability": "Mummy",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Will-O-Wisp",
+     "Shadow Ball",
+     "Energy Ball"
+    ],
+    "stats": {
+     "hp": 184,
+     "attack": 97,
+     "defense": 232,
+     "special_attack": 161,
+     "special_defense": 192,
+     "speed": 61
+    }
+   },
+   {
+    "name": "Jellicent",
+    "poke_id": 593,
+    "index": "500000000586",
+    "level": 71,
+    "types": [
+     "water",
+     "ghost"
+    ],
+    "ability": "Cursed Body",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sludge Wave",
+     "Shadow Ball",
+     "Hydro Pump",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 244,
+     "attack": 111,
+     "defense": 125,
+     "special_attack": 132,
+     "special_defense": 192,
+     "speed": 111
+    }
+   },
+   {
+    "name": "Froslass",
+    "poke_id": 478,
+    "index": "500000000587",
+    "level": 71,
+    "types": [
+     "ice",
+     "ghost"
+    ],
+    "ability": "Snow Cloak",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Blizzard",
+     "Ice Shard",
+     "Shadow Ball",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 201,
+     "attack": 139,
+     "defense": 137,
+     "special_attack": 125,
+     "special_defense": 125,
+     "speed": 182
+    }
+   },
+   {
+    "name": "Drifblim",
+    "poke_id": 426,
+    "index": "500000000588",
+    "level": 71,
+    "types": [
+     "ghost",
+     "flying"
+    ],
+    "ability": "Aftermath",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunder",
+     "Shadow Ball",
+     "Acrobatics",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 315,
+     "attack": 139,
+     "defense": 88,
+     "special_attack": 154,
+     "special_defense": 102,
+     "speed": 139
+    }
+   },
+   {
+    "name": "Golurk",
+    "poke_id": 623,
+    "index": "500000000589",
+    "level": 71,
+    "types": [
+     "ground",
+     "ghost"
+    ],
+    "ability": "Iron Fist",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hammer Arm",
+     "Earthquake",
+     "Shadow Punch",
+     "Curse"
+    ],
+    "stats": {
+     "hp": 228,
+     "attack": 202,
+     "defense": 139,
+     "special_attack": 93,
+     "special_defense": 139,
+     "speed": 114
+    }
+   },
+   {
+    "name": "Chandelure",
+    "poke_id": 609,
+    "index": "500000000590",
+    "level": 73,
+    "types": [
+     "ghost",
+     "fire"
+    ],
+    "ability": "Flame Body",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fire Blast",
+     "Psychic",
+     "Shadow Ball",
+     "Payback"
+    ],
+    "stats": {
+     "hp": 192,
+     "attack": 96,
+     "defense": 158,
+     "special_attack": 238,
+     "special_defense": 173,
+     "speed": 143
+    }
+   }
+  ]
+ },
+ {
+  "id": 145949,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Marshal",
+  "trainer_image": "data/sprites/bw_marshal.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4460,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Breloom",
+    "poke_id": 286,
+    "index": "500000000591",
+    "level": 71,
+    "types": [
+     "grass",
+     "fighting"
+    ],
+    "ability": "Effect Spore",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Spore",
+     "Grass Knot",
+     "Sky Uppercut",
+     "Mach Punch"
+    ],
+    "stats": {
+     "hp": 187,
+     "attack": 189,
+     "defense": 152,
+     "special_attack": 111,
+     "special_defense": 111,
+     "speed": 125
+    }
+   },
+   {
+    "name": "Throh",
+    "poke_id": 538,
+    "index": "500000000592",
+    "level": 71,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Superpower",
+     "Retaliate",
+     "Grass Knot"
+    ],
+    "stats": {
+     "hp": 272,
+     "attack": 184,
+     "defense": 132,
+     "special_attack": 68,
+     "special_defense": 147,
+     "speed": 90
+    }
+   },
+   {
+    "name": "Sawk",
+    "poke_id": 539,
+    "index": "500000000593",
+    "level": 71,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Close Combat",
+     "Stone Edge",
+     "Poison Jab",
+     "Retaliate"
+    ],
+    "stats": {
+     "hp": 208,
+     "attack": 203,
+     "defense": 132,
+     "special_attack": 68,
+     "special_defense": 132,
+     "speed": 147
+    }
+   },
+   {
+    "name": "Toxicroak",
+    "poke_id": 454,
+    "index": "500000000594",
+    "level": 71,
+    "types": [
+     "poison",
+     "fighting"
+    ],
+    "ability": "Anticipation",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Low Sweep",
+     "Toxic",
+     "Venoshock"
+    ],
+    "stats": {
+     "hp": 220,
+     "attack": 176,
+     "defense": 118,
+     "special_attack": 148,
+     "special_defense": 118,
+     "speed": 147
+    }
+   },
+   {
+    "name": "Mienshao",
+    "poke_id": 620,
+    "index": "500000000595",
+    "level": 71,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "U-turn",
+     "High Jump Kick",
+     "Fake Out",
+     "Acrobatics"
+    ],
+    "stats": {
+     "hp": 194,
+     "attack": 223,
+     "defense": 111,
+     "special_attack": 161,
+     "special_defense": 111,
+     "speed": 157
+    }
+   },
+   {
+    "name": "Conkeldurr",
+    "poke_id": 534,
+    "index": "500000000596",
+    "level": 73,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Sheer Force",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Stone Edge",
+     "Hammer Arm",
+     "Payback",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 258,
+     "attack": 231,
+     "defense": 181,
+     "special_attack": 107,
+     "special_defense": 108,
+     "speed": 92
+    }
+   }
+  ]
+ },
+ {
+  "id": 145950,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Grimsley",
+  "trainer_image": "data/sprites/bw_grimsley.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4461,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Sharpedo",
+    "poke_id": 319,
+    "index": "500000000597",
+    "level": 71,
+    "types": [
+     "water",
+     "dark"
+    ],
+    "ability": "Rough Skin",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Waterfall",
+     "Night Slash",
+     "Earthquake",
+     "Aqua Jet"
+    ],
+    "stats": {
+     "hp": 201,
+     "attack": 176,
+     "defense": 83,
+     "special_attack": 161,
+     "special_defense": 83,
+     "speed": 177
+    }
+   },
+   {
+    "name": "Liepard",
+    "poke_id": 510,
+    "index": "500000000598",
+    "level": 71,
+    "types": [
+     "dark"
+    ],
+    "ability": "Limber",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sucker Punch",
+     "Fake Out",
+     "Attract",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 193,
+     "attack": 151,
+     "defense": 97,
+     "special_attack": 151,
+     "special_defense": 106,
+     "speed": 158
+    }
+   },
+   {
+    "name": "Scrafty",
+    "poke_id": 560,
+    "index": "500000000599",
+    "level": 71,
+    "types": [
+     "dark",
+     "fighting"
+    ],
+    "ability": "Moxie",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Poison Jab",
+     "Head Smash",
+     "Brick Break"
+    ],
+    "stats": {
+     "hp": 194,
+     "attack": 154,
+     "defense": 189,
+     "special_attack": 90,
+     "special_defense": 189,
+     "speed": 108
+    }
+   },
+   {
+    "name": "Drapion",
+    "poke_id": 452,
+    "index": "500000000600",
+    "level": 71,
+    "types": [
+     "poison",
+     "dark"
+    ],
+    "ability": "Battle Armor",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Poison Fang",
+     "Fire Fang",
+     "Thunder Fang",
+     "Crunch"
+    ],
+    "stats": {
+     "hp": 201,
+     "attack": 154,
+     "defense": 182,
+     "special_attack": 122,
+     "special_defense": 118,
+     "speed": 161
+    }
+   },
+   {
+    "name": "Krookodile",
+    "poke_id": 553,
+    "index": "500000000601",
+    "level": 71,
+    "types": [
+     "ground",
+     "dark"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Outrage",
+     "Earthquake",
+     "Foul Play",
+     "Smack Down"
+    ],
+    "stats": {
+     "hp": 237,
+     "attack": 211,
+     "defense": 112,
+     "special_attack": 118,
+     "special_defense": 125,
+     "speed": 156
+    }
+   },
+   {
+    "name": "Bisharp",
+    "poke_id": 625,
+    "index": "500000000602",
+    "level": 73,
+    "types": [
+     "dark",
+     "steel"
+    ],
+    "ability": "Defiant",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "X-Scissor",
+     "Night Slash",
+     "Guillotine",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 199,
+     "attack": 209,
+     "defense": 172,
+     "special_attack": 125,
+     "special_defense": 129,
+     "speed": 116
+    }
+   }
+  ]
+ },
+ {
+  "id": 145951,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Elite Four Caitlin",
+  "trainer_image": "data/sprites/bw_caitlin.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4462,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Musharna",
+    "poke_id": 518,
+    "index": "500000000603",
+    "level": 71,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Reflect",
+     "Hypnosis",
+     "Dream Eater"
+    ],
+    "stats": {
+     "hp": 267,
+     "attack": 93,
+     "defense": 147,
+     "special_attack": 195,
+     "special_defense": 161,
+     "speed": 67
+    }
+   },
+   {
+    "name": "Sigilyph",
+    "poke_id": 561,
+    "index": "500000000604",
+    "level": 71,
+    "types": [
+     "psychic",
+     "flying"
+    ],
+    "ability": "Wonder Skin",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Air Slash",
+     "Flash Cannon",
+     "Ice Beam",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 204,
+     "attack": 118,
+     "defense": 125,
+     "special_attack": 172,
+     "special_defense": 139,
+     "speed": 164
+    }
+   },
+   {
+    "name": "Bronzong",
+    "poke_id": 437,
+    "index": "500000000605",
+    "level": 71,
+    "types": [
+     "steel",
+     "psychic"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Payback",
+     "Charge Beam",
+     "Flash Cannon",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 197,
+     "attack": 167,
+     "defense": 191,
+     "special_attack": 124,
+     "special_defense": 191,
+     "speed": 73
+    }
+   },
+   {
+    "name": "Reuniclus",
+    "poke_id": 579,
+    "index": "500000000606",
+    "level": 71,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Magic Guard",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Energy Ball",
+     "Thunder",
+     "Focus Blast",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 258,
+     "attack": 118,
+     "defense": 132,
+     "special_attack": 203,
+     "special_defense": 147,
+     "speed": 68
+    }
+   },
+   {
+    "name": "Gothitelle",
+    "poke_id": 576,
+    "index": "500000000607",
+    "level": 71,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Frisk",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flatter",
+     "Payback",
+     "Thunderbolt",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 201,
+     "attack": 114,
+     "defense": 144,
+     "special_attack": 161,
+     "special_defense": 182,
+     "speed": 118
+    }
+   },
+   {
+    "name": "Metagross",
+    "poke_id": 376,
+    "index": "500000000608",
+    "level": 73,
+    "types": [
+     "steel",
+     "psychic"
+    ],
+    "ability": "Clear Body",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bullet Punch",
+     "Earthquake",
+     "Zen Headbutt",
+     "Giga Impact"
+    ],
+    "stats": {
+     "hp": 221,
+     "attack": 224,
+     "defense": 194,
+     "special_attack": 181,
+     "special_defense": 158,
+     "speed": 129
+    }
+   }
+  ]
+ },
+ {
+  "id": 145952,
+  "generation": 5,
+  "game_names": [
+   "black",
+   "white"
+  ],
+  "trainer_name": "Champion Alder",
+  "trainer_image": "data/sprites/bw_alder.webp",
+  "location": "Pokémon League",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 4463,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Accelgor",
+    "poke_id": 617,
+    "index": "500000000609",
+    "level": 75,
+    "types": [
+     "bug"
+    ],
+    "ability": "Hydration",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bug Buzz",
+     "Focus Blast",
+     "Me First",
+     "Energy Ball"
+    ],
+    "stats": {
+     "hp": 227,
+     "attack": 132,
+     "defense": 87,
+     "special_attack": 194,
+     "special_defense": 117,
+     "speed": 220
+    }
+   },
+   {
+    "name": "Bouffalant",
+    "poke_id": 626,
+    "index": "500000000610",
+    "level": 75,
+    "types": [
+     "normal"
+    ],
+    "ability": "Sap Sipper",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Head Charge",
+     "Megahorn",
+     "Stone Edge",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 250,
+     "attack": 211,
+     "defense": 170,
+     "special_attack": 87,
+     "special_defense": 170,
+     "speed": 99
+    }
+   },
+   {
+    "name": "Druddigon",
+    "poke_id": 621,
+    "index": "500000000611",
+    "level": 75,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Rough Skin",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Night Slash",
+     "Payback",
+     "Outrage",
+     "Superpower"
+    ],
+    "stats": {
+     "hp": 223,
+     "attack": 207,
+     "defense": 145,
+     "special_attack": 117,
+     "special_defense": 162,
+     "speed": 108
+    }
+   },
+   {
+    "name": "Vanilluxe",
+    "poke_id": 584,
+    "index": "500000000612",
+    "level": 75,
+    "types": [
+     "ice"
+    ],
+    "ability": "Ice Body",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Blizzard",
+     "Light Screen",
+     "Flash Cannon",
+     "Acid Armor"
+    ],
+    "stats": {
+     "hp": 214,
+     "attack": 187,
+     "defense": 139,
+     "special_attack": 192,
+     "special_defense": 170,
+     "speed": 146
+    }
+   },
+   {
+    "name": "Escavalier",
+    "poke_id": 589,
+    "index": "500000000613",
+    "level": 75,
+    "types": [
+     "bug",
+     "steel"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "X-Scissor",
+     "Giga Impact",
+     "Iron Head",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 212,
+     "attack": 253,
+     "defense": 185,
+     "special_attack": 105,
+     "special_defense": 185,
+     "speed": 57
+    }
+   },
+   {
+    "name": "Volcarona",
+    "poke_id": 637,
+    "index": "500000000614",
+    "level": 77,
+    "types": [
+     "bug",
+     "fire"
+    ],
+    "ability": "Flame Body",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Overheat",
+     "Hyper Beam",
+     "Bug Buzz",
+     "Quiver Dance"
+    ],
+    "stats": {
+     "hp": 241,
+     "attack": 120,
+     "defense": 128,
+     "special_attack": 236,
+     "special_defense": 189,
+     "speed": 182
+    }
+   }
+  ]
+ }
+]

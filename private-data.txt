@@ -1,0 +1,55 @@
+# Paths that hold Nuzlify's private data.
+#
+# These files are NOT in this repository. They live in the private
+# `nuzlify-data` repository, which mirrors this repository's folder layout.
+# `python scripts/sync_data.py pull` copies them into place (or copies the
+# small public sample from sample-data/ when you don't have access).
+#
+# The same list drives three things, so keep it the only place paths are named:
+#   * .gitignore            (`python scripts/sync_data.py gitignore` regenerates its block)
+#   * scripts/sync_data.py  (what `push` copies back to nuzlify-data)
+#   * scripts/check_no_private_data.py (CI fails a PR that adds one of them)
+#
+# One glob per line, relative to the repository root. `**` matches any depth.
+
+# Mainline trainer rosters (Gen 1-9), read by src/backend/populate_trainers.py
+src/data/Gen*/**
+
+# Rom hack datasets: everything the parsers generate, plus the hand-written
+# walkthrough order and gym lists. The parsers themselves stay public.
+src/data/rom_hacks/*/trainers/**
+src/data/rom_hacks/*/locations/**
+src/data/rom_hacks/*/species/**
+src/data/rom_hacks/*/source/**
+
+# Route and location data
+src/backend/data/trainer_routes/**
+src/backend/data/location_crosswalk/**
+src/backend/tests/data/route_names_*.json
+scripts/route_map/location_lists.json
+scripts/route_map/mock/lists.json
+src/frontend/public/route-maps/**
+src/frontend/public/map-data/**
+
+# Trainer snapshots for the SEO guide pages
+src/frontend/guide-data/**
+
+# Parsed walkthrough trainer lists and fetch caches used by maintainer scripts
+scripts/_*_audit/**
+scripts/data/**
+
+# Gym leader pages scraped from Pokémon Database (src/backend/scrape/scrape.py)
+src/backend/scrape/trainer_data/**
+
+# Game artwork (Nintendo / Game Freak). Not ours to license.
+src/data/sprites/**
+src/data/badges/**
+src/backend/assets/**
+src/frontend/public/images/games/**
+
+# Maintainer scripts that write to production. They live in nuzlify-data and
+# are copied into place by `sync_data.py pull`, so they run from scripts/ and
+# src/backend/ next to the code they import.
+scripts/*_to_prod.py
+scripts/verify_romhack_prod.py
+src/backend/migrate_*.py

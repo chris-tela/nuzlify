@@ -1,0 +1,28 @@
+{
+  "game": "Pokemon Emerald Kaizo",
+  "cover_art": "emerald-kaizo.webp",
+  "slug": "emerald-kaizo",
+  "version": "1.0",
+  "base_game": "Pokemon Emerald",
+  "region": "Hoenn",
+  "generation_id": 13,
+  "region_id": 14,
+  "version_id": 103,
+  "starters": [
+    "treecko",
+    "torchic",
+    "mudkip"
+  ],
+  "species_generation": 3,
+  "difficulties": [],
+  "sources": {
+    "mastersheet": "https://docs.google.com/document/d/1Kp5N3TNFA5bPteFfbTHzn11QXVg4yVqH8HsMOSkefIU/edit",
+    "mastersheet_export": "https://docs.google.com/document/d/1Kp5N3TNFA5bPteFfbTHzn11QXVg4yVqH8HsMOSkefIU/export?format=txt",
+    "export_date": "2026-09-15",
+    "ai_flags": "https://docs.google.com/document/d/1CzTIoDbwdOX2cvQN9yldL7zLXfKQtBy_UWuxccpJnAM/edit"
+  },
+  "pipeline": [
+    "parsers/parse_mastersheet.py",
+    "src/backend/populate_emerald_kaizo.py"
+  ]
+}

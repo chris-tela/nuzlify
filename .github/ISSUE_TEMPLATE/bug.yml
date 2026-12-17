@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in the app or the code doesn't work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a Platinum game file
+        2. Go to Routes
+        3. ...
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: Which game or rom hack, if it matters.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you see it?
+      options:
+        - nuzlify.com
+        - A local copy (sample data)
+        - A local copy (full data)
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Browser, device, screenshots, error messages. Don't attach save files that hold personal information.

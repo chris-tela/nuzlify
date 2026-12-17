@@ -1,0 +1,13 @@
+# requirements-dev.txt - test-only dependencies (never deployed)
+-r requirements.txt
+pytest==8.3.3
+hypothesis==6.170.15
+# FastAPI's TestClient needs httpx.
+httpx>=0.27
+# scripts/validate_romhack.py checks rom hack data against JSON Schemas.
+jsonschema>=4.20
+# The Run & Bun parsers read .xlsx sources.
+openpyxl>=3.1
+# Drives PKHeX.Core (GPL-3.0-or-later) from the save-file tests only.
+# Run `python scripts/fetch_pkhex.py` once to download the pinned DLL.
+pythonnet==3.0.5

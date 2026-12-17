@@ -1,0 +1,8229 @@
+[
+ {
+  "id": 143311,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 1",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pallet Town",
+  "route_id": 3831,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 1782,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Charmander",
+    "poke_id": 4,
+    "index": "310000000002",
+    "level": 5,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 18,
+     "attack": 11,
+     "defense": 9,
+     "special_attack": 11,
+     "special_defense": 10,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 143309,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 1",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pallet Town",
+  "route_id": 3831,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 1783,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Squirtle",
+    "poke_id": 7,
+    "index": "310000000000",
+    "level": 5,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 19,
+     "attack": 9,
+     "defense": 9,
+     "special_attack": 10,
+     "special_defense": 11,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 143310,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 1",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pallet Town",
+  "route_id": 3831,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 1784,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Bulbasaur",
+    "poke_id": 1,
+    "index": "310000000001",
+    "level": 5,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 19,
+     "attack": 9,
+     "defense": 9,
+     "special_attack": 9,
+     "special_defense": 11,
+     "speed": 9
+    }
+   }
+  ]
+ },
+ {
+  "id": 143314,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 1785,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgey",
+    "poke_id": 16,
+    "index": "310000000007",
+    "level": 9,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust"
+    ],
+    "stats": {
+     "hp": 26,
+     "attack": 13,
+     "defense": 12,
+     "special_attack": 11,
+     "special_defense": 11,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Charmander",
+    "poke_id": 4,
+    "index": "310000000008",
+    "level": 9,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 26,
+     "attack": 12,
+     "defense": 13,
+     "special_attack": 17,
+     "special_defense": 14,
+     "speed": 17
+    }
+   }
+  ]
+ },
+ {
+  "id": 143313,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 1786,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgey",
+    "poke_id": 16,
+    "index": "310000000005",
+    "level": 9,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust"
+    ],
+    "stats": {
+     "hp": 26,
+     "attack": 13,
+     "defense": 12,
+     "special_attack": 11,
+     "special_defense": 11,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Squirtle",
+    "poke_id": 7,
+    "index": "310000000006",
+    "level": 9,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip"
+    ],
+    "stats": {
+     "hp": 27,
+     "attack": 14,
+     "defense": 17,
+     "special_attack": 14,
+     "special_defense": 17,
+     "speed": 13
+    }
+   }
+  ]
+ },
+ {
+  "id": 143312,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 1787,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgey",
+    "poke_id": 16,
+    "index": "310000000003",
+    "level": 9,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quirky",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust"
+    ],
+    "stats": {
+     "hp": 26,
+     "attack": 13,
+     "defense": 12,
+     "special_attack": 11,
+     "special_defense": 11,
+     "speed": 15
+    }
+   },
+   {
+    "name": "Bulbasaur",
+    "poke_id": 1,
+    "index": "310000000004",
+    "level": 9,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 27,
+     "attack": 14,
+     "defense": 15,
+     "special_attack": 15,
+     "special_defense": 17,
+     "speed": 13
+    }
+   }
+  ]
+ },
+ {
+  "id": 143321,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Brock",
+  "trainer_image": "data/sprites/frlg_brock.webp",
+  "location": "Pewter Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1794,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Geodude",
+    "poke_id": 74,
+    "index": "310000000022",
+    "level": 12,
+    "types": [
+     "rock",
+     "ground"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Defense Curl"
+    ],
+    "stats": {
+     "hp": 31,
+     "attack": 24,
+     "defense": 29,
+     "special_attack": 10,
+     "special_defense": 12,
+     "speed": 9
+    }
+   },
+   {
+    "name": "Onix",
+    "poke_id": 95,
+    "index": "310000000023",
+    "level": 14,
+    "types": [
+     "rock",
+     "ground"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Bind",
+     "Rock Tomb"
+    ],
+    "stats": {
+     "hp": 33,
+     "attack": 17,
+     "defense": 49,
+     "special_attack": 11,
+     "special_defense": 18,
+     "speed": 24
+    }
+   }
+  ]
+ },
+ {
+  "id": 143325,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Youngster Calvin",
+  "trainer_image": "data/sprites/frlg_youngster.webp",
+  "location": "Route 3",
+  "route_id": 3836,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1799,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Spearow",
+    "poke_id": 21,
+    "index": "310000000033",
+    "level": 14,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Peck",
+     "Growl",
+     "Leer",
+     "Fury Attack"
+    ],
+    "stats": {
+     "hp": 35,
+     "attack": 21,
+     "defense": 13,
+     "special_attack": 13,
+     "special_defense": 13,
+     "speed": 24
+    }
+   }
+  ]
+ },
+ {
+  "id": 143329,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Lass Robin",
+  "trainer_image": "data/sprites/frlg_lass.webp",
+  "location": "Route 3",
+  "route_id": 3836,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1802,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Jigglypuff",
+    "poke_id": 39,
+    "index": "310000000040",
+    "level": 14,
+    "types": [
+     "normal"
+    ],
+    "ability": "Cute Charm",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sing",
+     "Defense Curl",
+     "Pound",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 17,
+     "defense": 10,
+     "special_attack": 17,
+     "special_defense": 12,
+     "speed": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": 143331,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Lass Iris",
+  "trainer_image": "data/sprites/frlg_lass.webp",
+  "location": "Mt. Moon 1F",
+  "route_id": 3837,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1804,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Clefairy",
+    "poke_id": 35,
+    "index": "310000000043",
+    "level": 14,
+    "types": [
+     "normal"
+    ],
+    "ability": "Cute Charm",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Encore",
+     "Sing",
+     "Double Slap"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 17,
+     "defense": 18,
+     "special_attack": 21,
+     "special_defense": 23,
+     "speed": 14
+    }
+   }
+  ]
+ },
+ {
+  "id": 143339,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Team Rocket Grunt 3",
+  "trainer_image": "data/sprites/frlg_team_rocket_grunt_m.webp",
+  "location": "Mt. Moon B2F",
+  "route_id": 3839,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1812,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Rattata",
+    "poke_id": 19,
+    "index": "310000000062",
+    "level": 13,
+    "types": [
+     "normal"
+    ],
+    "ability": "Run Away",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 30,
+     "attack": 19,
+     "defense": 14,
+     "special_attack": 11,
+     "special_defense": 14,
+     "speed": 23
+    }
+   },
+   {
+    "name": "Sandshrew",
+    "poke_id": 27,
+    "index": "310000000063",
+    "level": 13,
+    "types": [
+     "ground"
+    ],
+    "ability": "Sand Veil",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Scratch",
+     "Defense Curl",
+     "Sand Attack"
+    ],
+    "stats": {
+     "hp": 36,
+     "attack": 24,
+     "defense": 27,
+     "special_attack": 10,
+     "special_defense": 12,
+     "speed": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": 143399,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Misty",
+  "trainer_image": "data/sprites/frlg_misty.webp",
+  "location": "Cerulean Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1817,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Staryu",
+    "poke_id": 120,
+    "index": "310000000197",
+    "level": 18,
+    "types": [
+     "water"
+    ],
+    "ability": "Illuminate",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Harden",
+     "Recover",
+     "Water Pulse"
+    ],
+    "stats": {
+     "hp": 38,
+     "attack": 21,
+     "defense": 21,
+     "special_attack": 30,
+     "special_defense": 24,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Starmie",
+    "poke_id": 121,
+    "index": "310000000198",
+    "level": 21,
+    "types": [
+     "water",
+     "psychic"
+    ],
+    "ability": "Illuminate",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Swift",
+     "Recover",
+     "Rapid Spin",
+     "Water Pulse"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 39,
+     "defense": 40,
+     "special_attack": 47,
+     "special_defense": 36,
+     "speed": 53
+    }
+   }
+  ]
+ },
+ {
+  "id": 143344,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 3",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Nugget Bridge",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 1818,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000077",
+    "level": 17,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 49,
+     "attack": 26,
+     "defense": 24,
+     "special_attack": 25,
+     "special_defense": 23,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Abra",
+    "poke_id": 63,
+    "index": "310000000078",
+    "level": 16,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 12,
+     "defense": 11,
+     "special_attack": 39,
+     "special_defense": 20,
+     "speed": 34
+    }
+   },
+   {
+    "name": "Rattata",
+    "poke_id": 19,
+    "index": "310000000079",
+    "level": 15,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 24,
+     "defense": 16,
+     "special_attack": 11,
+     "special_defense": 16,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Charmander",
+    "poke_id": 4,
+    "index": "310000000080",
+    "level": 18,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Metal Claw",
+     "Ember ",
+     "Growl",
+     "Scratch"
+    ],
+    "stats": {
+     "hp": 44,
+     "attack": 25,
+     "defense": 22,
+     "special_attack": 30,
+     "special_defense": 22,
+     "speed": 30
+    }
+   }
+  ]
+ },
+ {
+  "id": 143342,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 3",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Nugget Bridge",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 1819,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000069",
+    "level": 17,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 49,
+     "attack": 26,
+     "defense": 24,
+     "special_attack": 25,
+     "special_defense": 23,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Abra",
+    "poke_id": 63,
+    "index": "310000000070",
+    "level": 16,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 12,
+     "defense": 11,
+     "special_attack": 39,
+     "special_defense": 20,
+     "speed": 34
+    }
+   },
+   {
+    "name": "Rattata",
+    "poke_id": 19,
+    "index": "310000000071",
+    "level": 15,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 24,
+     "defense": 16,
+     "special_attack": 11,
+     "special_defense": 16,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Squirtle",
+    "poke_id": 7,
+    "index": "310000000072",
+    "level": 18,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Withdraw",
+     "Water Gun"
+    ],
+    "stats": {
+     "hp": 46,
+     "attack": 26,
+     "defense": 30,
+     "special_attack": 22,
+     "special_defense": 30,
+     "speed": 22
+    }
+   }
+  ]
+ },
+ {
+  "id": 143343,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 3",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Nugget Bridge",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 1820,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000073",
+    "level": 17,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 49,
+     "attack": 26,
+     "defense": 24,
+     "special_attack": 25,
+     "special_defense": 23,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Abra",
+    "poke_id": 63,
+    "index": "310000000074",
+    "level": 16,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 12,
+     "defense": 11,
+     "special_attack": 39,
+     "special_defense": 20,
+     "speed": 34
+    }
+   },
+   {
+    "name": "Rattata",
+    "poke_id": 19,
+    "index": "310000000075",
+    "level": 15,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 34,
+     "attack": 24,
+     "defense": 16,
+     "special_attack": 11,
+     "special_defense": 16,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Bulbasaur",
+    "poke_id": 1,
+    "index": "310000000076",
+    "level": 18,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sleep Powder",
+     "Poison Powder",
+     "Vine Whip",
+     "Leech Seed"
+    ],
+    "stats": {
+     "hp": 46,
+     "attack": 24,
+     "defense": 24,
+     "special_attack": 30,
+     "special_defense": 30,
+     "speed": 23
+    }
+   }
+  ]
+ },
+ {
+  "id": 143349,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Camper Ethan",
+  "trainer_image": "data/sprites/frlg_camper.webp",
+  "location": "Route 24",
+  "route_id": 3842,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1825,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Mankey",
+    "poke_id": 56,
+    "index": "310000000092",
+    "level": 18,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Vital Spirit",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leer",
+     "Low Kick",
+     "Karate Chop",
+     "Fury Swipes"
+    ],
+    "stats": {
+     "hp": 42,
+     "attack": 33,
+     "defense": 17,
+     "special_attack": 17,
+     "special_defense": 18,
+     "speed": 33
+    }
+   }
+  ]
+ },
+ {
+  "id": 143363,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Camper Ricky",
+  "trainer_image": "data/sprites/frlg_camper.webp",
+  "location": "Route 6",
+  "route_id": 3845,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1839,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Squirtle",
+    "poke_id": 7,
+    "index": "310000000121",
+    "level": 20,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bubble",
+     "Withdraw",
+     "Water Gun",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 47,
+     "attack": 24,
+     "defense": 31,
+     "special_attack": 25,
+     "special_defense": 30,
+     "speed": 22
+    }
+   }
+  ]
+ },
+ {
+  "id": 143365,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Bug Catcher Elijah",
+  "trainer_image": "data/sprites/frlg_bug_catcher.webp",
+  "location": "Route 6",
+  "route_id": 3845,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1841,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Butterfree",
+    "poke_id": 12,
+    "index": "310000000124",
+    "level": 20,
+    "types": [
+     "bug",
+     "flying"
+    ],
+    "ability": "Compound Eyes",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Poison Powder",
+     "Stun Spore",
+     "Sleep Powder",
+     "Supersonic"
+    ],
+    "stats": {
+     "hp": 54,
+     "attack": 23,
+     "defense": 25,
+     "special_attack": 37,
+     "special_defense": 37,
+     "speed": 33
+    }
+   }
+  ]
+ },
+ {
+  "id": 143391,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Gentleman Brooks",
+  "trainer_image": "data/sprites/frlg_gentleman.webp",
+  "location": "S.S. Anne 2F",
+  "route_id": 3847,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1857,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pikachu",
+    "poke_id": 25,
+    "index": "310000000177",
+    "level": 23,
+    "types": [
+     "electric"
+    ],
+    "ability": "Static",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunder Wave",
+     "Quick Attack",
+     "Double Team",
+     "Slam"
+    ],
+    "stats": {
+     "hp": 49,
+     "attack": 30,
+     "defense": 18,
+     "special_attack": 28,
+     "special_defense": 23,
+     "speed": 46
+    }
+   }
+  ]
+ },
+ {
+  "id": 143395,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 4",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "S.S. Anne",
+  "route_id": 3847,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 1860,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000186",
+    "level": 19,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 54,
+     "attack": 28,
+     "defense": 27,
+     "special_attack": 27,
+     "special_defense": 25,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Raticate",
+    "poke_id": 20,
+    "index": "310000000187",
+    "level": 16,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 44,
+     "attack": 34,
+     "defense": 25,
+     "special_attack": 18,
+     "special_defense": 28,
+     "speed": 37
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000188",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 18,
+     "defense": 16,
+     "special_attack": 49,
+     "special_defense": 27,
+     "speed": 47
+    }
+   },
+   {
+    "name": "Charmeleon",
+    "poke_id": 5,
+    "index": "310000000189",
+    "level": 20,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Ember",
+     "Metal Claw",
+     "Smokescreen"
+    ],
+    "stats": {
+     "hp": 55,
+     "attack": 33,
+     "defense": 33,
+     "special_attack": 39,
+     "special_defense": 29,
+     "speed": 39
+    }
+   }
+  ]
+ },
+ {
+  "id": 143394,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 4",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "S.S. Anne",
+  "route_id": 3847,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 1861,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000182",
+    "level": 19,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 54,
+     "attack": 28,
+     "defense": 27,
+     "special_attack": 27,
+     "special_defense": 25,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Raticate",
+    "poke_id": 20,
+    "index": "310000000183",
+    "level": 16,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 44,
+     "attack": 34,
+     "defense": 25,
+     "special_attack": 18,
+     "special_defense": 28,
+     "speed": 37
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000184",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 18,
+     "defense": 16,
+     "special_attack": 49,
+     "special_defense": 27,
+     "speed": 47
+    }
+   },
+   {
+    "name": "Wartortle",
+    "poke_id": 8,
+    "index": "310000000185",
+    "level": 20,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bubble",
+     "Withdraw",
+     "Water Gun",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 32,
+     "defense": 35,
+     "special_attack": 33,
+     "special_defense": 42,
+     "speed": 30
+    }
+   }
+  ]
+ },
+ {
+  "id": 143396,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 4",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "S.S. Anne",
+  "route_id": 3847,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 1862,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000190",
+    "level": 19,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sand Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 54,
+     "attack": 28,
+     "defense": 27,
+     "special_attack": 27,
+     "special_defense": 25,
+     "speed": 29
+    }
+   },
+   {
+    "name": "Raticate",
+    "poke_id": 20,
+    "index": "310000000191",
+    "level": 16,
+    "types": [
+     "normal"
+    ],
+    "ability": "Guts",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 6,
+     "at": 6,
+     "df": 6,
+     "sa": 6,
+     "sd": 6,
+     "sp": 6
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Tail Whip",
+     "Quick Attack",
+     "Hyper Fang"
+    ],
+    "stats": {
+     "hp": 44,
+     "attack": 34,
+     "defense": 25,
+     "special_attack": 18,
+     "special_defense": 28,
+     "speed": 37
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000192",
+    "level": 18,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 5,
+     "at": 5,
+     "df": 5,
+     "sa": 5,
+     "sd": 5,
+     "sp": 5
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 43,
+     "attack": 18,
+     "defense": 16,
+     "special_attack": 49,
+     "special_defense": 27,
+     "speed": 47
+    }
+   },
+   {
+    "name": "Ivysaur",
+    "poke_id": 2,
+    "index": "310000000193",
+    "level": 20,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leech Seed",
+     "Vine Whip",
+     "Poison Powder",
+     "Sleep Powder"
+    ],
+    "stats": {
+     "hp": 56,
+     "attack": 32,
+     "defense": 32,
+     "special_attack": 39,
+     "special_defense": 39,
+     "speed": 31
+    }
+   }
+  ]
+ },
+ {
+  "id": 143465,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Surge",
+  "trainer_image": "data/sprites/frlg_lt_surge.webp",
+  "location": "Vermilion Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1866,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Voltorb",
+    "poke_id": 100,
+    "index": "310000000363",
+    "level": 21,
+    "types": [
+     "electric"
+    ],
+    "ability": "Soundproof",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sonic Boom",
+     "Tackle",
+     "Screech",
+     "Shock Wave"
+    ],
+    "stats": {
+     "hp": 47,
+     "attack": 17,
+     "defense": 28,
+     "special_attack": 28,
+     "special_defense": 25,
+     "speed": 47
+    }
+   },
+   {
+    "name": "Pikachu",
+    "poke_id": 25,
+    "index": "310000000364",
+    "level": 18,
+    "types": [
+     "electric"
+    ],
+    "ability": "Static",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Thunder Wave",
+     "Double Team ",
+     "Shock Wave"
+    ],
+    "stats": {
+     "hp": 40,
+     "attack": 24,
+     "defense": 15,
+     "special_attack": 23,
+     "special_defense": 20,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Raichu",
+    "poke_id": 26,
+    "index": "310000000365",
+    "level": 24,
+    "types": [
+     "electric"
+    ],
+    "ability": "Static",
+    "item": null,
+    "nature": "Modest",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Thunder Wave",
+     "Double Team ",
+     "Shock Wave"
+    ],
+    "stats": {
+     "hp": 62,
+     "attack": 43,
+     "defense": 31,
+     "special_attack": 52,
+     "special_defense": 43,
+     "speed": 53
+    }
+   }
+  ]
+ },
+ {
+  "id": 143448,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Erika",
+  "trainer_image": "data/sprites/frlg_erika.webp",
+  "location": "Celadon Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 1927,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Victreebel",
+    "poke_id": 71,
+    "index": "310000000319",
+    "level": 29,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Stun Spore",
+     "Acid",
+     "Poison Powder",
+     "Giga Drain"
+    ],
+    "stats": {
+     "hp": 85,
+     "attack": 58,
+     "defense": 46,
+     "special_attack": 63,
+     "special_defense": 39,
+     "speed": 45
+    }
+   },
+   {
+    "name": "Tangela",
+    "poke_id": 114,
+    "index": "310000000320",
+    "level": 24,
+    "types": [
+     "grass"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Poison Powder",
+     "Constrict",
+     "Ingrain",
+     "Giga Drain"
+    ],
+    "stats": {
+     "hp": 65,
+     "attack": 31,
+     "defense": 54,
+     "special_attack": 53,
+     "special_defense": 26,
+     "speed": 33
+    }
+   },
+   {
+    "name": "Vileplume",
+    "poke_id": 45,
+    "index": "310000000321",
+    "level": 29,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sleep Powder",
+     "Acid",
+     "Stun Spore",
+     "Giga Drain"
+    ],
+    "stats": {
+     "hp": 82,
+     "attack": 51,
+     "defense": 54,
+     "special_attack": 63,
+     "special_defense": 57,
+     "speed": 34
+    }
+   }
+  ]
+ },
+ {
+  "id": 143469,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 5",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pokémon Tower",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 1956,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000378",
+    "level": 25,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Gust",
+     "Quick Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 69,
+     "attack": 38,
+     "defense": 35,
+     "special_attack": 36,
+     "special_defense": 33,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000381",
+    "level": 23,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hypnosis",
+     "Reflect",
+     "Leech Seed",
+     "Confusion"
+    ],
+    "stats": {
+     "hp": 63,
+     "attack": 26,
+     "defense": 44,
+     "special_attack": 35,
+     "special_defense": 25,
+     "speed": 28
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000380",
+    "level": 22,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thrash",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 76,
+     "attack": 68,
+     "defense": 37,
+     "special_attack": 34,
+     "special_defense": 51,
+     "speed": 43
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000379",
+    "level": 20,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 48,
+     "attack": 21,
+     "defense": 19,
+     "special_attack": 60,
+     "special_defense": 35,
+     "speed": 44
+    }
+   },
+   {
+    "name": "Charmeleon",
+    "poke_id": 5,
+    "index": "310000000382",
+    "level": 25,
+    "types": [
+     "fire"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Growl",
+     "Ember",
+     "Metal Claw",
+     "Growl"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 40,
+     "defense": 40,
+     "special_attack": 48,
+     "special_defense": 36,
+     "speed": 48
+    }
+   }
+  ]
+ },
+ {
+  "id": 143467,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 5",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pokémon Tower",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 1957,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000368",
+    "level": 25,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Gust",
+     "Quick Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 69,
+     "attack": 38,
+     "defense": 35,
+     "special_attack": 36,
+     "special_defense": 33,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000370",
+    "level": 23,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Roar",
+     "Ember",
+     "Leer",
+     "Odor Sleuth"
+    ],
+    "stats": {
+     "hp": 61,
+     "attack": 39,
+     "defense": 30,
+     "special_attack": 39,
+     "special_defense": 27,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000371",
+    "level": 22,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hypnosis",
+     "Reflect",
+     "Leech Seed",
+     "Confusion"
+    ],
+    "stats": {
+     "hp": 61,
+     "attack": 25,
+     "defense": 42,
+     "special_attack": 34,
+     "special_defense": 27,
+     "speed": 25
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000369",
+    "level": 20,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 48,
+     "attack": 21,
+     "defense": 19,
+     "special_attack": 60,
+     "special_defense": 35,
+     "speed": 44
+    }
+   },
+   {
+    "name": "Wartortle",
+    "poke_id": 8,
+    "index": "310000000372",
+    "level": 25,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Withdraw",
+     "Water Gun",
+     "Bite",
+     "Rapid Spin"
+    ],
+    "stats": {
+     "hp": 67,
+     "attack": 39,
+     "defense": 48,
+     "special_attack": 40,
+     "special_defense": 48,
+     "speed": 37
+    }
+   }
+  ]
+ },
+ {
+  "id": 143468,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 5",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Pokémon Tower",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 1958,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeotto",
+    "poke_id": 17,
+    "index": "310000000373",
+    "level": 25,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sand Attack",
+     "Gust",
+     "Quick Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 69,
+     "attack": 38,
+     "defense": 35,
+     "special_attack": 36,
+     "special_defense": 33,
+     "speed": 38
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000375",
+    "level": 23,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thrash",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 79,
+     "attack": 65,
+     "defense": 44,
+     "special_attack": 35,
+     "special_defense": 53,
+     "speed": 45
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000376",
+    "level": 22,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Roar",
+     "Ember",
+     "Leer",
+     "Odor Sleuth"
+    ],
+    "stats": {
+     "hp": 58,
+     "attack": 38,
+     "defense": 27,
+     "special_attack": 34,
+     "special_defense": 31,
+     "speed": 34
+    }
+   },
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000374",
+    "level": 20,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Teleport",
+     "Kinesis",
+     "Confusion",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 48,
+     "attack": 21,
+     "defense": 19,
+     "special_attack": 60,
+     "special_defense": 35,
+     "speed": 44
+    }
+   },
+   {
+    "name": "Ivysaur",
+    "poke_id": 2,
+    "index": "310000000377",
+    "level": 25,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Vine Whip",
+     "Poison Powder",
+     "Sleep Powder",
+     "Razor Leaf"
+    ],
+    "stats": {
+     "hp": 68,
+     "attack": 42,
+     "defense": 39,
+     "special_attack": 48,
+     "special_defense": 43,
+     "speed": 38
+    }
+   }
+  ]
+ },
+ {
+  "id": 143598,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Koga",
+  "trainer_image": "data/sprites/frlg_koga.webp",
+  "location": "Fuchsia Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2005,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Koffing",
+    "poke_id": 109,
+    "index": "310000000707",
+    "level": 37,
+    "types": [
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Self-Destruct",
+     "Sludge",
+     "Smokescreen",
+     "Toxic"
+    ],
+    "stats": {
+     "hp": 76,
+     "attack": 53,
+     "defense": 75,
+     "special_attack": 49,
+     "special_defense": 38,
+     "speed": 30
+    }
+   },
+   {
+    "name": "Muk",
+    "poke_id": 89,
+    "index": "310000000708",
+    "level": 39,
+    "types": [
+     "poison"
+    ],
+    "ability": "Stench",
+    "item": null,
+    "nature": "Timid",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Minimize",
+     "Sludge",
+     "Acid Armor",
+     "Toxic"
+    ],
+    "stats": {
+     "hp": 130,
+     "attack": 77,
+     "defense": 63,
+     "special_attack": 55,
+     "special_defense": 83,
+     "speed": 48
+    }
+   },
+   {
+    "name": "Koffing",
+    "poke_id": 109,
+    "index": "310000000709",
+    "level": 37,
+    "types": [
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Self-Destruct",
+     "Sludge",
+     "Smokescreen",
+     "Toxic"
+    ],
+    "stats": {
+     "hp": 76,
+     "attack": 53,
+     "defense": 75,
+     "special_attack": 44,
+     "special_defense": 41,
+     "speed": 30
+    }
+   },
+   {
+    "name": "Weezing",
+    "poke_id": 110,
+    "index": "310000000710",
+    "level": 43,
+    "types": [
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tackle",
+     "Sludge",
+     "Smokescreen",
+     "Toxic"
+    ],
+    "stats": {
+     "hp": 108,
+     "attack": 82,
+     "defense": 108,
+     "special_attack": 78,
+     "special_defense": 65,
+     "speed": 56
+    }
+   }
+  ]
+ },
+ {
+  "id": 143466,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Young Couple Lea & Jed",
+  "trainer_image": "data/sprites/frlg_young_couple.webp",
+  "location": "Route 16",
+  "route_id": 3868,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2020,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Rapidash",
+    "poke_id": 78,
+    "index": "310000000366",
+    "level": 29,
+    "types": [
+     "fire"
+    ],
+    "ability": "Run Away",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Tail Whip",
+     "Ember",
+     "Stomp",
+     "Fire Spin"
+    ],
+    "stats": {
+     "hp": 76,
+     "attack": 63,
+     "defense": 45,
+     "special_attack": 51,
+     "special_defense": 51,
+     "speed": 65
+    }
+   },
+   {
+    "name": "Ninetales",
+    "poke_id": 38,
+    "index": "310000000367",
+    "level": 29,
+    "types": [
+     "fire"
+    ],
+    "ability": "Flash Fire",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Ember",
+     "Quick Attack",
+     "Confuse Ray",
+     "Safeguard"
+    ],
+    "stats": {
+     "hp": 81,
+     "attack": 49,
+     "defense": 48,
+     "special_attack": 51,
+     "special_defense": 63,
+     "speed": 63
+    }
+   }
+  ]
+ },
+ {
+  "id": 143547,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 6",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Silph Co.",
+  "route_id": 6759,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 2057,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000575",
+    "level": 37,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Whirlwind",
+     "Wing Attack",
+     "Feather Dance"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 68,
+     "defense": 64,
+     "special_attack": 61,
+     "special_defense": 61,
+     "speed": 76
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000577",
+    "level": 38,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Confusion",
+     "Stun Spore",
+     "Poison Powder",
+     "Sleep Powder"
+    ],
+    "stats": {
+     "hp": 98,
+     "attack": 39,
+     "defense": 70,
+     "special_attack": 55,
+     "special_defense": 47,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000578",
+    "level": 35,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Dragon Rage",
+     "Leer",
+     "Twister"
+    ],
+    "stats": {
+     "hp": 115,
+     "attack": 96,
+     "defense": 57,
+     "special_attack": 51,
+     "special_defense": 79,
+     "speed": 71
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000576",
+    "level": 35,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Reflect",
+     "Recover",
+     "Future Sight",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 87,
+     "attack": 44,
+     "defense": 44,
+     "special_attack": 103,
+     "special_defense": 61,
+     "speed": 93
+    }
+   },
+   {
+    "name": "Charizard",
+    "poke_id": 6,
+    "index": "310000000579",
+    "level": 40,
+    "types": [
+     "fire",
+     "flying"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Smokescreen",
+     "Scary Face",
+     "Flamethrower",
+     "Wing Attack"
+    ],
+    "stats": {
+     "hp": 119,
+     "attack": 79,
+     "defense": 74,
+     "special_attack": 99,
+     "special_defense": 80,
+     "speed": 92
+    }
+   }
+  ]
+ },
+ {
+  "id": 143546,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 6",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Silph Co.",
+  "route_id": 6759,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 2058,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000570",
+    "level": 37,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Whirlwind",
+     "Wing Attack",
+     "Feather Dance"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 68,
+     "defense": 64,
+     "special_attack": 61,
+     "special_defense": 61,
+     "speed": 76
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000572",
+    "level": 38,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Odor Sleuth",
+     "Take Down",
+     "Flame Wheel",
+     "Helping Hand"
+    ],
+    "stats": {
+     "hp": 94,
+     "attack": 62,
+     "defense": 43,
+     "special_attack": 68,
+     "special_defense": 47,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000573",
+    "level": 35,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Leech Seed",
+     "Confusion",
+     "Stun Spore",
+     "Poison Powder"
+    ],
+    "stats": {
+     "hp": 91,
+     "attack": 37,
+     "defense": 65,
+     "special_attack": 51,
+     "special_defense": 36,
+     "speed": 40
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000571",
+    "level": 35,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Reflect",
+     "Recover",
+     "Future Sight",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 87,
+     "attack": 44,
+     "defense": 44,
+     "special_attack": 103,
+     "special_defense": 61,
+     "speed": 93
+    }
+   },
+   {
+    "name": "Blastoise",
+    "poke_id": 9,
+    "index": "310000000574",
+    "level": 40,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Gun",
+     "Bite",
+     "Rapid Spin",
+     "Protect"
+    ],
+    "stats": {
+     "hp": 120,
+     "attack": 78,
+     "defense": 82,
+     "special_attack": 80,
+     "special_defense": 96,
+     "speed": 81
+    }
+   }
+  ]
+ },
+ {
+  "id": 143548,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 6",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Silph Co.",
+  "route_id": 6759,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 2059,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000580",
+    "level": 37,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Quick Attack",
+     "Whirlwind",
+     "Wing Attack",
+     "Feather Dance"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 68,
+     "defense": 64,
+     "special_attack": 61,
+     "special_defense": 61,
+     "speed": 76
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000583",
+    "level": 38,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Leer",
+     "Twister",
+     "Dragon Rage"
+    ],
+    "stats": {
+     "hp": 124,
+     "attack": 104,
+     "defense": 69,
+     "special_attack": 55,
+     "special_defense": 76,
+     "speed": 78
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000582",
+    "level": 35,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Odor Sleuth",
+     "Take Down",
+     "Flame Wheel",
+     "Leer"
+    ],
+    "stats": {
+     "hp": 87,
+     "attack": 58,
+     "defense": 40,
+     "special_attack": 58,
+     "special_defense": 44,
+     "speed": 51
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000581",
+    "level": 35,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Lax",
+    "ivs": {
+     "hp": 12,
+     "at": 12,
+     "df": 12,
+     "sa": 12,
+     "sd": 12,
+     "sp": 12
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Reflect",
+     "Recover",
+     "Future Sight",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 87,
+     "attack": 44,
+     "defense": 44,
+     "special_attack": 103,
+     "special_defense": 61,
+     "speed": 93
+    }
+   },
+   {
+    "name": "Venusaur",
+    "poke_id": 3,
+    "index": "310000000584",
+    "level": 40,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Poison Powder",
+     "Sleep Powder",
+     "Razor Leaf",
+     "Sweet Scent"
+    ],
+    "stats": {
+     "hp": 121,
+     "attack": 84,
+     "defense": 70,
+     "special_attack": 92,
+     "special_defense": 92,
+     "speed": 76
+    }
+   }
+  ]
+ },
+ {
+  "id": 143572,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Black Belt Koichi",
+  "trainer_image": "data/sprites/frlg_black_belt.webp",
+  "location": "Fighting Dojo",
+  "route_id": 6830,
+  "is_important": true,
+  "importance_reason": "level_outlier",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2065,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Hitmonlee",
+    "poke_id": 106,
+    "index": "310000000648",
+    "level": 37,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Limber",
+    "item": "Black Belt",
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Focus Energy",
+     "High Jump Kick",
+     "Mind Reader",
+     "Foresight"
+    ],
+    "stats": {
+     "hp": 84,
+     "attack": 93,
+     "defense": 44,
+     "special_attack": 30,
+     "special_defense": 86,
+     "speed": 69
+    }
+   },
+   {
+    "name": "Hitmonchan",
+    "poke_id": 107,
+    "index": "310000000647",
+    "level": 37,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Keen Eye",
+    "item": "Black Belt",
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunder Punch",
+     "Ice Punch",
+     "Fire Punch",
+     "Sky Uppercut"
+    ],
+    "stats": {
+     "hp": 84,
+     "attack": 82,
+     "defense": 63,
+     "special_attack": 30,
+     "special_defense": 86,
+     "speed": 61
+    }
+   }
+  ]
+ },
+ {
+  "id": 143567,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Sabrina",
+  "trainer_image": "data/sprites/frlg_sabrina.webp",
+  "location": "Saffron Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2073,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Kadabra",
+    "poke_id": 64,
+    "index": "310000000634",
+    "level": 38,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psybeam",
+     "Reflect",
+     "Future Sight",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 78,
+     "attack": 31,
+     "defense": 27,
+     "special_attack": 96,
+     "special_defense": 58,
+     "speed": 84
+    }
+   },
+   {
+    "name": "Mr. Mime",
+    "poke_id": 122,
+    "index": "310000000635",
+    "level": 37,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Soundproof",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Barrier",
+     "Psybeam",
+     "Baton Pass",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 76,
+     "attack": 38,
+     "defense": 53,
+     "special_attack": 79,
+     "special_defense": 93,
+     "speed": 71
+    }
+   },
+   {
+    "name": "Venomoth",
+    "poke_id": 49,
+    "index": "310000000636",
+    "level": 38,
+    "types": [
+     "bug",
+     "poison"
+    ],
+    "ability": "Shield Dust",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psybeam",
+     "Gust",
+     "Leech Life",
+     "Supersonic"
+    ],
+    "stats": {
+     "hp": 101,
+     "attack": 54,
+     "defense": 55,
+     "special_attack": 65,
+     "special_defense": 62,
+     "speed": 73
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000637",
+    "level": 43,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Recover",
+     "Future Sight",
+     "Calm Mind"
+    ],
+    "stats": {
+     "hp": 100,
+     "attack": 52,
+     "defense": 43,
+     "special_attack": 108,
+     "special_defense": 78,
+     "speed": 108
+    }
+   }
+  ]
+ },
+ {
+  "id": 143636,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Blaine",
+  "trainer_image": "data/sprites/frlg_blaine.webp",
+  "location": "Cinnabar Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2109,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000804",
+    "level": 42,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Roar",
+     "Take Down",
+     "Fire Blast"
+    ],
+    "stats": {
+     "hp": 98,
+     "attack": 63,
+     "defense": 37,
+     "special_attack": 63,
+     "special_defense": 47,
+     "speed": 60
+    }
+   },
+   {
+    "name": "Ponyta",
+    "poke_id": 77,
+    "index": "310000000805",
+    "level": 40,
+    "types": [
+     "fire"
+    ],
+    "ability": "Run Away",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Stomp",
+     "Bounce",
+     "Fire Spin ",
+     "Fire Blast"
+    ],
+    "stats": {
+     "hp": 90,
+     "attack": 73,
+     "defense": 53,
+     "special_attack": 57,
+     "special_defense": 57,
+     "speed": 69
+    }
+   },
+   {
+    "name": "Rapidash",
+    "poke_id": 78,
+    "index": "310000000806",
+    "level": 42,
+    "types": [
+     "fire"
+    ],
+    "ability": "Run Away",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Stomp",
+     "Bounce",
+     "Fire Spin ",
+     "Fire Blast"
+    ],
+    "stats": {
+     "hp": 106,
+     "attack": 80,
+     "defense": 63,
+     "special_attack": 72,
+     "special_defense": 79,
+     "speed": 93
+    }
+   },
+   {
+    "name": "Arcanine",
+    "poke_id": 59,
+    "index": "310000000807",
+    "level": 47,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Bite",
+     "Roar",
+     "Take Down",
+     "Fire Blast"
+    ],
+    "stats": {
+     "hp": 141,
+     "attack": 108,
+     "defense": 80,
+     "special_attack": 108,
+     "special_defense": 80,
+     "speed": 84
+    }
+   }
+  ]
+ },
+ {
+  "id": 143664,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Leader Giovanni",
+  "trainer_image": "data/sprites/frlg_giovanni.webp",
+  "location": "Viridian Gym",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "gym_leader",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2152,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Rhyhorn",
+    "poke_id": 111,
+    "index": "310000000880",
+    "level": 45,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Rock Blast",
+     "Scary Face",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 127,
+     "attack": 81,
+     "defense": 99,
+     "special_attack": 28,
+     "special_defense": 32,
+     "speed": 27
+    }
+   },
+   {
+    "name": "Dugtrio",
+    "poke_id": 51,
+    "index": "310000000881",
+    "level": 42,
+    "types": [
+     "ground"
+    ],
+    "ability": "Sand Veil",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Slash",
+     "Sand Tomb",
+     "Mud-Slap",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 81,
+     "attack": 72,
+     "defense": 51,
+     "special_attack": 42,
+     "special_defense": 63,
+     "speed": 105
+    }
+   },
+   {
+    "name": "Nidoqueen",
+    "poke_id": 31,
+    "index": "310000000882",
+    "level": 44,
+    "types": [
+     "poison",
+     "ground"
+    ],
+    "ability": "Poison Point",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Body Slam",
+     "Double Kick",
+     "Poison Sting",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 133,
+     "attack": 77,
+     "defense": 81,
+     "special_attack": 71,
+     "special_defense": 79,
+     "speed": 71
+    }
+   },
+   {
+    "name": "Nidoking",
+    "poke_id": 34,
+    "index": "310000000883",
+    "level": 45,
+    "types": [
+     "poison",
+     "ground"
+    ],
+    "ability": "Poison Point",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thrash",
+     "Double Kick",
+     "Poison Sting",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 127,
+     "attack": 87,
+     "defense": 74,
+     "special_attack": 81,
+     "special_defense": 72,
+     "speed": 81
+    }
+   },
+   {
+    "name": "Rhyhorn",
+    "poke_id": 111,
+    "index": "310000000884",
+    "level": 50,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 0,
+     "at": 0,
+     "df": 0,
+     "sa": 0,
+     "sd": 0,
+     "sp": 0
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Rock Blast",
+     "Scary Face",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 140,
+     "attack": 90,
+     "defense": 100,
+     "special_attack": 35,
+     "special_defense": 38,
+     "speed": 27
+    }
+   }
+  ]
+ },
+ {
+  "id": 143666,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 7",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 2153,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000891",
+    "level": 47,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Feather Dance",
+     "Wing Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 88,
+     "defense": 83,
+     "special_attack": 79,
+     "special_defense": 79,
+     "speed": 99
+    }
+   },
+   {
+    "name": "Rhyhorn",
+    "poke_id": 111,
+    "index": "310000000892",
+    "level": 45,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Horn Drill",
+     "Rock Blast",
+     "Fury Attack"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 89,
+     "defense": 98,
+     "special_attack": 44,
+     "special_defense": 36,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000895",
+    "level": 45,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Solar Beam",
+     "Sleep powder",
+     "Poison Powder",
+     "Stun Spore"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 49,
+     "defense": 76,
+     "special_attack": 73,
+     "special_defense": 53,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000894",
+    "level": 45,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Twister",
+     "Leer",
+     "Rain Dance"
+    ],
+    "stats": {
+     "hp": 148,
+     "attack": 112,
+     "defense": 92,
+     "special_attack": 67,
+     "special_defense": 103,
+     "speed": 86
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000893",
+    "level": 47,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Calm Mind",
+     "Future Sight",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 66,
+     "defense": 55,
+     "special_attack": 126,
+     "special_defense": 93,
+     "speed": 126
+    }
+   },
+   {
+    "name": "Charizard",
+    "poke_id": 6,
+    "index": "310000000896",
+    "level": 53,
+    "types": [
+     "fire",
+     "flying"
+    ],
+    "ability": "Blaze",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flamethrower",
+     "Wing Attack",
+     "Slash",
+     "Scary Face"
+    ],
+    "stats": {
+     "hp": 161,
+     "attack": 109,
+     "defense": 103,
+     "special_attack": 136,
+     "special_defense": 111,
+     "speed": 126
+    }
+   }
+  ]
+ },
+ {
+  "id": 143665,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 7",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 2154,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000885",
+    "level": 47,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Feather Dance",
+     "Wing Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 88,
+     "defense": 83,
+     "special_attack": 79,
+     "special_defense": 79,
+     "speed": 99
+    }
+   },
+   {
+    "name": "Rhyhorn",
+    "poke_id": 111,
+    "index": "310000000886",
+    "level": 45,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Horn Drill",
+     "Rock Blast",
+     "Fury Attack"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 89,
+     "defense": 98,
+     "special_attack": 44,
+     "special_defense": 36,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000888",
+    "level": 45,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flame Wheel",
+     "Take Down",
+     "Leer",
+     "Agility"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 76,
+     "defense": 47,
+     "special_attack": 76,
+     "special_defense": 58,
+     "speed": 73
+    }
+   },
+   {
+    "name": "Exeggcute",
+    "poke_id": 102,
+    "index": "310000000889",
+    "level": 45,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Solar Beam",
+     "Sleep powder",
+     "Poison Powder",
+     "Stun Spore"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 49,
+     "defense": 93,
+     "special_attack": 60,
+     "special_defense": 53,
+     "speed": 49
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000887",
+    "level": 47,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Calm Mind",
+     "Future Sight",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 66,
+     "defense": 55,
+     "special_attack": 126,
+     "special_defense": 93,
+     "speed": 126
+    }
+   },
+   {
+    "name": "Blastoise",
+    "poke_id": 9,
+    "index": "310000000890",
+    "level": 53,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Water Gun",
+     "Rain Dance",
+     "Bite",
+     "Rapid Spin"
+    ],
+    "stats": {
+     "hp": 162,
+     "attack": 97,
+     "defense": 138,
+     "special_attack": 111,
+     "special_defense": 132,
+     "speed": 103
+    }
+   }
+  ]
+ },
+ {
+  "id": 143667,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Rival 7",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Route 22",
+  "route_id": 3880,
+  "is_important": true,
+  "importance_reason": "rival",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 2155,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000897",
+    "level": 47,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Feather Dance",
+     "Wing Attack",
+     "Gust",
+     "Quick Attack"
+    ],
+    "stats": {
+     "hp": 143,
+     "attack": 88,
+     "defense": 83,
+     "special_attack": 79,
+     "special_defense": 79,
+     "speed": 99
+    }
+   },
+   {
+    "name": "Rhyhorn",
+    "poke_id": 111,
+    "index": "310000000898",
+    "level": 45,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Horn Drill",
+     "Rock Blast",
+     "Fury Attack"
+    ],
+    "stats": {
+     "hp": 135,
+     "attack": 89,
+     "defense": 98,
+     "special_attack": 44,
+     "special_defense": 36,
+     "speed": 35
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000901",
+    "level": 45,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Twister",
+     "Leer",
+     "Rain Dance"
+    ],
+    "stats": {
+     "hp": 148,
+     "attack": 125,
+     "defense": 92,
+     "special_attack": 60,
+     "special_defense": 103,
+     "speed": 86
+    }
+   },
+   {
+    "name": "Growlithe",
+    "poke_id": 58,
+    "index": "310000000900",
+    "level": 45,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Bashful",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flame Wheel",
+     "Take Down",
+     "Leer",
+     "Agility"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 76,
+     "defense": 53,
+     "special_attack": 76,
+     "special_defense": 58,
+     "speed": 67
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000899",
+    "level": 47,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 18,
+     "at": 18,
+     "df": 18,
+     "sa": 18,
+     "sd": 18,
+     "sp": 18
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Calm Mind",
+     "Future Sight",
+     "Disable"
+    ],
+    "stats": {
+     "hp": 117,
+     "attack": 66,
+     "defense": 55,
+     "special_attack": 126,
+     "special_defense": 93,
+     "speed": 126
+    }
+   },
+   {
+    "name": "Venusaur",
+    "poke_id": 3,
+    "index": "310000000902",
+    "level": 53,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Razor Leaf",
+     "Sweet Scent",
+     "Growth",
+     "Synthesis"
+    ],
+    "stats": {
+     "hp": 163,
+     "attack": 96,
+     "defense": 108,
+     "special_attack": 126,
+     "special_defense": 138,
+     "speed": 105
+    }
+   }
+  ]
+ },
+ {
+  "id": 143680,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Lorelei",
+  "trainer_image": "data/sprites/frlg_lorelei.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2168,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Dewgong",
+    "poke_id": 87,
+    "index": "310000000948",
+    "level": 52,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Thick Fat",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Ice Beam",
+     "Surf",
+     "Hail",
+     "Safeguard"
+    ],
+    "stats": {
+     "hp": 171,
+     "attack": 93,
+     "defense": 103,
+     "special_attack": 93,
+     "special_defense": 119,
+     "speed": 93
+    }
+   },
+   {
+    "name": "Cloyster",
+    "poke_id": 91,
+    "index": "310000000949",
+    "level": 51,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Shell Armor",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Spikes",
+     "Protect",
+     "Hail",
+     "Dive"
+    ],
+    "stats": {
+     "hp": 127,
+     "attack": 117,
+     "defense": 203,
+     "special_attack": 96,
+     "special_defense": 72,
+     "speed": 91
+    }
+   },
+   {
+    "name": "Slowbro",
+    "poke_id": 80,
+    "index": "310000000950",
+    "level": 52,
+    "types": [
+     "water",
+     "psychic"
+    ],
+    "ability": "Oblivious",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Ice Beam",
+     "Surf",
+     "Amnesia",
+     "Yawn"
+    ],
+    "stats": {
+     "hp": 176,
+     "attack": 107,
+     "defense": 135,
+     "special_attack": 124,
+     "special_defense": 103,
+     "speed": 45
+    }
+   },
+   {
+    "name": "Jynx",
+    "poke_id": 124,
+    "index": "310000000951",
+    "level": 54,
+    "types": [
+     "ice",
+     "psychic"
+    ],
+    "ability": "Oblivious",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Ice Punch",
+     "Double Slap",
+     "Lovely Kiss",
+     "Attract"
+    ],
+    "stats": {
+     "hp": 150,
+     "attack": 75,
+     "defense": 59,
+     "special_attack": 145,
+     "special_defense": 135,
+     "speed": 110
+    }
+   },
+   {
+    "name": "Lapras",
+    "poke_id": 131,
+    "index": "310000000952",
+    "level": 54,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Water Absorb",
+    "item": "Sitrus Berry",
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Confuse Ray",
+     "Ice Beam",
+     "Surf",
+     "Body Slam"
+    ],
+    "stats": {
+     "hp": 220,
+     "attack": 113,
+     "defense": 107,
+     "special_attack": 101,
+     "special_defense": 123,
+     "speed": 94
+    }
+   }
+  ]
+ },
+ {
+  "id": 143681,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Bruno",
+  "trainer_image": "data/sprites/frlg_bruno.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2169,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Onix",
+    "poke_id": 95,
+    "index": "310000000953",
+    "level": 51,
+    "types": [
+     "rock",
+     "ground"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Rock Tomb",
+     "Iron Tail",
+     "Roar"
+    ],
+    "stats": {
+     "hp": 112,
+     "attack": 66,
+     "defense": 183,
+     "special_attack": 50,
+     "special_defense": 72,
+     "speed": 81
+    }
+   },
+   {
+    "name": "Hitmonchan",
+    "poke_id": 107,
+    "index": "310000000954",
+    "level": 53,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sky Uppercut",
+     "Mach Punch",
+     "Rock Tomb",
+     "Counter"
+    ],
+    "stats": {
+     "hp": 131,
+     "attack": 132,
+     "defense": 104,
+     "special_attack": 58,
+     "special_defense": 137,
+     "speed": 101
+    }
+   },
+   {
+    "name": "Hitmonlee",
+    "poke_id": 106,
+    "index": "310000000955",
+    "level": 53,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Limber",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mega Kick",
+     "Foresight",
+     "Brick Break",
+     "Facade"
+    ],
+    "stats": {
+     "hp": 131,
+     "attack": 148,
+     "defense": 77,
+     "special_attack": 58,
+     "special_defense": 137,
+     "speed": 113
+    }
+   },
+   {
+    "name": "Onix",
+    "poke_id": 95,
+    "index": "310000000956",
+    "level": 54,
+    "types": [
+     "rock",
+     "ground"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Double-Edge",
+     "Earthquake",
+     "Iron Tail",
+     "Sand Tomb"
+    ],
+    "stats": {
+     "hp": 118,
+     "attack": 69,
+     "defense": 194,
+     "special_attack": 47,
+     "special_defense": 75,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Machamp",
+    "poke_id": 68,
+    "index": "310000000957",
+    "level": 56,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Guts",
+    "item": "Sitrus Berry",
+    "nature": "Modest",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Cross Chop",
+     "Bulk Up",
+     "Scary Face",
+     "Rock Tomb"
+    ],
+    "stats": {
+     "hp": 183,
+     "attack": 150,
+     "defense": 111,
+     "special_attack": 103,
+     "special_defense": 117,
+     "speed": 83
+    }
+   }
+  ]
+ },
+ {
+  "id": 143682,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Agatha",
+  "trainer_image": "data/sprites/frlg_agatha.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2170,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Gengar",
+    "poke_id": 94,
+    "index": "310000000958",
+    "level": 54,
+    "types": [
+     "ghost",
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Shadow Punch",
+     "Confuse Ray",
+     "Toxic",
+     "Double Team"
+    ],
+    "stats": {
+     "hp": 145,
+     "attack": 100,
+     "defense": 86,
+     "special_attack": 161,
+     "special_defense": 102,
+     "speed": 126
+    }
+   },
+   {
+    "name": "Golbat",
+    "poke_id": 42,
+    "index": "310000000959",
+    "level": 54,
+    "types": [
+     "poison",
+     "flying"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Confuse Ray",
+     "Poison Fang",
+     "Air Cutter",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 161,
+     "attack": 107,
+     "defense": 96,
+     "special_attack": 91,
+     "special_defense": 91,
+     "speed": 129
+    }
+   },
+   {
+    "name": "Haunter",
+    "poke_id": 93,
+    "index": "310000000960",
+    "level": 53,
+    "types": [
+     "ghost",
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hypnosis",
+     "Dream Eater",
+     "Curse",
+     "Mean Look"
+    ],
+    "stats": {
+     "hp": 126,
+     "attack": 73,
+     "defense": 68,
+     "special_attack": 142,
+     "special_defense": 86,
+     "speed": 108
+    }
+   },
+   {
+    "name": "Arbok",
+    "poke_id": 24,
+    "index": "310000000961",
+    "level": 56,
+    "types": [
+     "poison"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Impish",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sludge Bomb",
+     "Screech",
+     "Iron Tail",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 150,
+     "attack": 117,
+     "defense": 108,
+     "special_attack": 84,
+     "special_defense": 110,
+     "speed": 111
+    }
+   },
+   {
+    "name": "Gengar",
+    "poke_id": 94,
+    "index": "310000000962",
+    "level": 58,
+    "types": [
+     "ghost",
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": "Sitrus Berry",
+    "nature": "Modest",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Shadow Ball",
+     "Sludge Bomb",
+     "Hypnosis",
+     "Nightmare"
+    ],
+    "stats": {
+     "hp": 155,
+     "attack": 87,
+     "defense": 92,
+     "special_attack": 190,
+     "special_defense": 109,
+     "speed": 150
+    }
+   }
+  ]
+ },
+ {
+  "id": 143683,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Lance",
+  "trainer_image": "data/sprites/frlg_lance.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2171,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000963",
+    "level": 56,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hyper Beam",
+     "Dragon Rage",
+     "Twister",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 189,
+     "attack": 161,
+     "defense": 110,
+     "special_attack": 97,
+     "special_defense": 119,
+     "speed": 112
+    }
+   },
+   {
+    "name": "Dragonair",
+    "poke_id": 148,
+    "index": "310000000964",
+    "level": 54,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Shed Skin",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hyper Beam",
+     "Safeguard",
+     "Dragon Rage",
+     "Outrage"
+    ],
+    "stats": {
+     "hp": 146,
+     "attack": 111,
+     "defense": 91,
+     "special_attack": 96,
+     "special_defense": 96,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Dragonair",
+    "poke_id": 148,
+    "index": "310000000965",
+    "level": 54,
+    "types": [
+     "dragon"
+    ],
+    "ability": "Shed Skin",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hyper Beam",
+     "Safeguard",
+     "Thunder Wave",
+     "Outrage"
+    ],
+    "stats": {
+     "hp": 146,
+     "attack": 111,
+     "defense": 91,
+     "special_attack": 96,
+     "special_defense": 96,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Aerodactyl",
+    "poke_id": 142,
+    "index": "310000000966",
+    "level": 58,
+    "types": [
+     "rock",
+     "flying"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hyper Beam",
+     "Ancient Power",
+     "Wing Attack",
+     "Scary Face"
+    ],
+    "stats": {
+     "hp": 178,
+     "attack": 129,
+     "defense": 106,
+     "special_attack": 92,
+     "special_defense": 109,
+     "speed": 173
+    }
+   },
+   {
+    "name": "Dragonite",
+    "poke_id": 149,
+    "index": "310000000967",
+    "level": 60,
+    "types": [
+     "dragon",
+     "flying"
+    ],
+    "ability": "Inner Focus",
+    "item": "Sitrus Berry",
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 30,
+     "at": 30,
+     "df": 30,
+     "sa": 30,
+     "sd": 30,
+     "sp": 30
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hyper Beam",
+     "Safeguard",
+     "Outrage",
+     "Wing Attack"
+    ],
+    "stats": {
+     "hp": 197,
+     "attack": 183,
+     "defense": 137,
+     "special_attack": 143,
+     "special_defense": 157,
+     "speed": 107
+    }
+   }
+  ]
+ },
+ {
+  "id": 143686,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 2172,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000980",
+    "level": 59,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aerial Ace",
+     "Feather Dance",
+     "Sand Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 117,
+     "defense": 111,
+     "special_attack": 105,
+     "special_defense": 105,
+     "speed": 130
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000981",
+    "level": 57,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Future Sight",
+     "Recover",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 147,
+     "attack": 71,
+     "defense": 73,
+     "special_attack": 176,
+     "special_defense": 130,
+     "speed": 159
+    }
+   },
+   {
+    "name": "Rhydon",
+    "poke_id": 112,
+    "index": "310000000982",
+    "level": 59,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Earthquake",
+     "Rock Tomb",
+     "Scary Face"
+    ],
+    "stats": {
+     "hp": 211,
+     "attack": 176,
+     "defense": 147,
+     "special_attack": 83,
+     "special_defense": 76,
+     "speed": 70
+    }
+   },
+   {
+    "name": "Exeggutor",
+    "poke_id": 103,
+    "index": "310000000984",
+    "level": 59,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Jolly",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Giga Drain",
+     "Egg Bomb",
+     "Sleep Powder",
+     "Light Screen"
+    ],
+    "stats": {
+     "hp": 199,
+     "attack": 135,
+     "defense": 123,
+     "special_attack": 153,
+     "special_defense": 99,
+     "speed": 96
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000983",
+    "level": 61,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Dragon Rage",
+     "Bite",
+     "Thrash"
+    ],
+    "stats": {
+     "hp": 205,
+     "attack": 193,
+     "defense": 120,
+     "special_attack": 97,
+     "special_defense": 145,
+     "speed": 109
+    }
+   },
+   {
+    "name": "Charizard",
+    "poke_id": 6,
+    "index": "310000000985",
+    "level": 63,
+    "types": [
+     "fire",
+     "flying"
+    ],
+    "ability": "Blaze",
+    "item": "Sitrus Berry",
+    "nature": "Calm",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fire Blast",
+     "Aerial Ace",
+     "Slash",
+     "Fire Spin"
+    ],
+    "stats": {
+     "hp": 190,
+     "attack": 117,
+     "defense": 122,
+     "special_attack": 161,
+     "special_defense": 144,
+     "speed": 150
+    }
+   }
+  ]
+ },
+ {
+  "id": 143684,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 2173,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000968",
+    "level": 59,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aerial Ace",
+     "Feather Dance",
+     "Sand Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 117,
+     "defense": 111,
+     "special_attack": 105,
+     "special_defense": 105,
+     "speed": 130
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000969",
+    "level": 57,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Future Sight",
+     "Recover",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 147,
+     "attack": 71,
+     "defense": 73,
+     "special_attack": 176,
+     "special_defense": 130,
+     "speed": 159
+    }
+   },
+   {
+    "name": "Rhydon",
+    "poke_id": 112,
+    "index": "310000000970",
+    "level": 59,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Earthquake",
+     "Rock Tomb",
+     "Scary Face"
+    ],
+    "stats": {
+     "hp": 211,
+     "attack": 176,
+     "defense": 147,
+     "special_attack": 83,
+     "special_defense": 76,
+     "speed": 70
+    }
+   },
+   {
+    "name": "Arcanine",
+    "poke_id": 59,
+    "index": "310000000971",
+    "level": 59,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Extreme Speed",
+     "Flamethrower",
+     "Roar",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 193,
+     "attack": 137,
+     "defense": 128,
+     "special_attack": 141,
+     "special_defense": 117,
+     "speed": 135
+    }
+   },
+   {
+    "name": "Exeggutor",
+    "poke_id": 103,
+    "index": "310000000972",
+    "level": 61,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Giga Drain",
+     "Egg Bomb",
+     "Sleep Powder",
+     "Light Screen"
+    ],
+    "stats": {
+     "hp": 205,
+     "attack": 152,
+     "defense": 127,
+     "special_attack": 176,
+     "special_defense": 103,
+     "speed": 81
+    }
+   },
+   {
+    "name": "Blastoise",
+    "poke_id": 9,
+    "index": "310000000973",
+    "level": 63,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Sitrus Berry",
+    "nature": "Naughty",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Rain Dance",
+     "Skull Bash",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 192,
+     "attack": 141,
+     "defense": 150,
+     "special_attack": 131,
+     "special_defense": 140,
+     "speed": 122
+    }
+   }
+  ]
+ },
+ {
+  "id": 143685,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 2174,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Pidgeot",
+    "poke_id": 18,
+    "index": "310000000974",
+    "level": 59,
+    "types": [
+     "normal",
+     "flying"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aerial Ace",
+     "Feather Dance",
+     "Sand Attack",
+     "Whirlwind"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 117,
+     "defense": 111,
+     "special_attack": 105,
+     "special_defense": 105,
+     "speed": 130
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000000975",
+    "level": 57,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Calm",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Future Sight",
+     "Recover",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 147,
+     "attack": 71,
+     "defense": 73,
+     "special_attack": 176,
+     "special_defense": 130,
+     "speed": 159
+    }
+   },
+   {
+    "name": "Rhydon",
+    "poke_id": 112,
+    "index": "310000000976",
+    "level": 59,
+    "types": [
+     "ground",
+     "rock"
+    ],
+    "ability": "Lightning Rod",
+    "item": null,
+    "nature": "Mild",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Take Down",
+     "Earthquake",
+     "Rock Tomb",
+     "Scary Face"
+    ],
+    "stats": {
+     "hp": 211,
+     "attack": 176,
+     "defense": 147,
+     "special_attack": 83,
+     "special_defense": 76,
+     "speed": 70
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000000978",
+    "level": 59,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Bold",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Dragon Rage",
+     "Bite",
+     "Thrash"
+    ],
+    "stats": {
+     "hp": 199,
+     "attack": 153,
+     "defense": 127,
+     "special_attack": 94,
+     "special_defense": 141,
+     "speed": 118
+    }
+   },
+   {
+    "name": "Arcanine",
+    "poke_id": 59,
+    "index": "310000000977",
+    "level": 61,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Extreme Speed",
+     "Flamethrower",
+     "Roar",
+     "Bite"
+    ],
+    "stats": {
+     "hp": 199,
+     "attack": 158,
+     "defense": 121,
+     "special_attack": 159,
+     "special_defense": 108,
+     "speed": 139
+    }
+   },
+   {
+    "name": "Venusaur",
+    "poke_id": 3,
+    "index": "310000000979",
+    "level": 63,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": "Sitrus Berry",
+    "nature": "Rash",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Solar Beam",
+     "Synthesis",
+     "Sunny Day",
+     "Growth"
+    ],
+    "stats": {
+     "hp": 193,
+     "attack": 127,
+     "defense": 129,
+     "special_attack": 165,
+     "special_defense": 135,
+     "speed": 125
+    }
+   }
+  ]
+ },
+ {
+  "id": 143687,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Lorelei 2",
+  "trainer_image": "data/sprites/frlg_lorelei.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2248,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Dewgong",
+    "poke_id": 87,
+    "index": "310000000986",
+    "level": 64,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Thick Fat",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Surf",
+     "Ice Beam",
+     "Signal Beam",
+     "Double Team"
+    ],
+    "stats": {
+     "hp": 209,
+     "attack": 114,
+     "defense": 127,
+     "special_attack": 114,
+     "special_defense": 146,
+     "speed": 114
+    }
+   },
+   {
+    "name": "Cloyster",
+    "poke_id": 91,
+    "index": "310000000987",
+    "level": 63,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Shell Armor",
+    "item": null,
+    "nature": "Careful",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Rain Dance",
+     "Surf",
+     "Ice Beam",
+     "Supersonic"
+    ],
+    "stats": {
+     "hp": 155,
+     "attack": 144,
+     "defense": 251,
+     "special_attack": 117,
+     "special_defense": 89,
+     "speed": 112
+    }
+   },
+   {
+    "name": "Piloswine",
+    "poke_id": 221,
+    "index": "310000000988",
+    "level": 63,
+    "types": [
+     "ice",
+     "ground"
+    ],
+    "ability": "Oblivious",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Blizzard",
+     "Double-Edge",
+     "Rock Slide"
+    ],
+    "stats": {
+     "hp": 218,
+     "attack": 150,
+     "defense": 125,
+     "special_attack": 110,
+     "special_defense": 100,
+     "speed": 78
+    }
+   },
+   {
+    "name": "Jynx",
+    "poke_id": 124,
+    "index": "310000000989",
+    "level": 66,
+    "types": [
+     "ice",
+     "psychic"
+    ],
+    "ability": "Oblivious",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Ice Beam",
+     "Lovely Kiss",
+     "Attract"
+    ],
+    "stats": {
+     "hp": 182,
+     "attack": 91,
+     "defense": 71,
+     "special_attack": 177,
+     "special_defense": 150,
+     "speed": 150
+    }
+   },
+   {
+    "name": "Lapras",
+    "poke_id": 131,
+    "index": "310000000990",
+    "level": 66,
+    "types": [
+     "water",
+     "ice"
+    ],
+    "ability": "Water Absorb",
+    "item": "Cheri Berry",
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Thunder",
+     "Surf",
+     "Ice Beam"
+    ],
+    "stats": {
+     "hp": 268,
+     "attack": 150,
+     "defense": 131,
+     "special_attack": 123,
+     "special_defense": 150,
+     "speed": 104
+    }
+   }
+  ]
+ },
+ {
+  "id": 143688,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Bruno 2",
+  "trainer_image": "data/sprites/frlg_bruno.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2249,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Steelix",
+    "poke_id": 208,
+    "index": "310000000991",
+    "level": 65,
+    "types": [
+     "steel",
+     "ground"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Iron Tail",
+     "Crunch",
+     "Rock Tomb"
+    ],
+    "stats": {
+     "hp": 192,
+     "attack": 135,
+     "defense": 285,
+     "special_attack": 96,
+     "special_defense": 109,
+     "speed": 64
+    }
+   },
+   {
+    "name": "Hitmonchan",
+    "poke_id": 107,
+    "index": "310000000992",
+    "level": 65,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Keen Eye",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sky Uppercut",
+     "Mach Punch",
+     "Rock Slide",
+     "Counter"
+    ],
+    "stats": {
+     "hp": 160,
+     "attack": 177,
+     "defense": 127,
+     "special_attack": 70,
+     "special_defense": 168,
+     "speed": 110
+    }
+   },
+   {
+    "name": "Hitmonlee",
+    "poke_id": 106,
+    "index": "310000000993",
+    "level": 65,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Limber",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Mega Kick",
+     "Foresight",
+     "Earthquake",
+     "Rock Slide"
+    ],
+    "stats": {
+     "hp": 160,
+     "attack": 199,
+     "defense": 94,
+     "special_attack": 70,
+     "special_defense": 168,
+     "speed": 124
+    }
+   },
+   {
+    "name": "Steelix",
+    "poke_id": 208,
+    "index": "310000000994",
+    "level": 66,
+    "types": [
+     "steel",
+     "ground"
+    ],
+    "ability": "Sturdy",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Earthquake",
+     "Iron Tail",
+     "Crunch",
+     "Dragon Breath"
+    ],
+    "stats": {
+     "hp": 195,
+     "attack": 150,
+     "defense": 289,
+     "special_attack": 88,
+     "special_defense": 111,
+     "speed": 65
+    }
+   },
+   {
+    "name": "Machamp",
+    "poke_id": 68,
+    "index": "310000000995",
+    "level": 68,
+    "types": [
+     "fighting"
+    ],
+    "ability": "Guts",
+    "item": "Persim Berry",
+    "nature": "Calm",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Brick Break",
+     "Cross Chop",
+     "Earthquake",
+     "Rock Slide"
+    ],
+    "stats": {
+     "hp": 221,
+     "attack": 181,
+     "defense": 134,
+     "special_attack": 114,
+     "special_defense": 155,
+     "speed": 100
+    }
+   }
+  ]
+ },
+ {
+  "id": 143689,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Agatha 2",
+  "trainer_image": "data/sprites/frlg_agatha.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2250,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Gengar",
+    "poke_id": 94,
+    "index": "310000000996",
+    "level": 66,
+    "types": [
+     "ghost",
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Brave",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Confuse Ray",
+     "Shadow Ball",
+     "Hypnosis",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 175,
+     "attack": 122,
+     "defense": 104,
+     "special_attack": 197,
+     "special_defense": 124,
+     "speed": 153
+    }
+   },
+   {
+    "name": "Crobat",
+    "poke_id": 169,
+    "index": "310000000997",
+    "level": 66,
+    "types": [
+     "poison",
+     "flying"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Lonely",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Confuse Ray",
+     "Shadow Ball",
+     "Air Cutter",
+     "Sludge Bomb"
+    ],
+    "stats": {
+     "hp": 208,
+     "attack": 158,
+     "defense": 117,
+     "special_attack": 117,
+     "special_defense": 131,
+     "speed": 197
+    }
+   },
+   {
+    "name": "Misdreavus",
+    "poke_id": 200,
+    "index": "310000000998",
+    "level": 65,
+    "types": [
+     "ghost"
+    ],
+    "ability": "Levitate",
+    "item": null,
+    "nature": "Gentle",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Shadow Ball",
+     "Thunderbolt",
+     "Psychic",
+     "Attract"
+    ],
+    "stats": {
+     "hp": 173,
+     "attack": 103,
+     "defense": 92,
+     "special_attack": 135,
+     "special_defense": 148,
+     "speed": 135
+    }
+   },
+   {
+    "name": "Arbok",
+    "poke_id": 24,
+    "index": "310000000999",
+    "level": 68,
+    "types": [
+     "poison"
+    ],
+    "ability": "Shed Skin",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Double Team",
+     "Sludge Bomb",
+     "Earthquake",
+     "Giga Drain"
+    ],
+    "stats": {
+     "hp": 180,
+     "attack": 141,
+     "defense": 130,
+     "special_attack": 114,
+     "special_defense": 133,
+     "speed": 120
+    }
+   },
+   {
+    "name": "Gengar",
+    "poke_id": 94,
+    "index": "310000001000",
+    "level": 70,
+    "types": [
+     "ghost",
+     "poison"
+    ],
+    "ability": "Levitate",
+    "item": "Chesto Berry",
+    "nature": "Naive",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Shadow Ball",
+     "Sludge Bomb",
+     "Psychic",
+     "Thunderbolt"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 117,
+     "defense": 110,
+     "special_attack": 208,
+     "special_defense": 117,
+     "speed": 198
+    }
+   }
+  ]
+ },
+ {
+  "id": 143690,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Elite Four Lance 2",
+  "trainer_image": "data/sprites/frlg_lance.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "elite_four",
+  "starter_filter": null,
+  "version_filter": null,
+  "battle_order": 2251,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000001001",
+    "level": 68,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Rash",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Earthquake",
+     "Thunder Wave",
+     "Hyper Beam"
+    ],
+    "stats": {
+     "hp": 228,
+     "attack": 196,
+     "defense": 133,
+     "special_attack": 117,
+     "special_defense": 145,
+     "speed": 136
+    }
+   },
+   {
+    "name": "Dragonite",
+    "poke_id": 149,
+    "index": "310000001002",
+    "level": 66,
+    "types": [
+     "dragon",
+     "flying"
+    ],
+    "ability": "Inner Focus",
+    "item": null,
+    "nature": "Hasty",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Flamethrower",
+     "Dragon Claw",
+     "Earthquake",
+     "Hyper Beam"
+    ],
+    "stats": {
+     "hp": 216,
+     "attack": 202,
+     "defense": 135,
+     "special_attack": 157,
+     "special_defense": 157,
+     "speed": 144
+    }
+   },
+   {
+    "name": "Kingdra",
+    "poke_id": 230,
+    "index": "310000001003",
+    "level": 66,
+    "types": [
+     "water",
+     "dragon"
+    ],
+    "ability": "Swift Swim",
+    "item": null,
+    "nature": "Sassy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Dragon Dance",
+     "Surf",
+     "Ice Beam",
+     "Hyper Beam"
+    ],
+    "stats": {
+     "hp": 195,
+     "attack": 150,
+     "defense": 150,
+     "special_attack": 150,
+     "special_defense": 165,
+     "speed": 123
+    }
+   },
+   {
+    "name": "Aerodactyl",
+    "poke_id": 142,
+    "index": "310000001004",
+    "level": 70,
+    "types": [
+     "rock",
+     "flying"
+    ],
+    "ability": "Rock Head",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Aerial Ace",
+     "Ancient Power",
+     "Earthquake",
+     "Hyper Beam"
+    ],
+    "stats": {
+     "hp": 213,
+     "attack": 173,
+     "defense": 128,
+     "special_attack": 110,
+     "special_defense": 131,
+     "speed": 187
+    }
+   },
+   {
+    "name": "Dragonite",
+    "poke_id": 149,
+    "index": "310000001005",
+    "level": 72,
+    "types": [
+     "dragon",
+     "flying"
+    ],
+    "ability": "Inner Focus",
+    "item": "Persim Berry",
+    "nature": "Naive",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Thunderbolt",
+     "Outrage",
+     "Ice Beam",
+     "Hyper Beam"
+    ],
+    "stats": {
+     "hp": 235,
+     "attack": 220,
+     "defense": 164,
+     "special_attack": 171,
+     "special_defense": 153,
+     "speed": 156
+    }
+   }
+  ]
+ },
+ {
+  "id": 143691,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Bulbasaur",
+  "version_filter": null,
+  "battle_order": 2252,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Heracross",
+    "poke_id": 214,
+    "index": "310000001006",
+    "level": 72,
+    "types": [
+     "bug",
+     "fighting"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Megahorn",
+     "Rock Tomb",
+     "Earthquake",
+     "Counter"
+    ],
+    "stats": {
+     "hp": 219,
+     "attack": 207,
+     "defense": 135,
+     "special_attack": 84,
+     "special_defense": 164,
+     "speed": 149
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000001007",
+    "level": 73,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Calm Mind",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 100,
+     "defense": 102,
+     "special_attack": 224,
+     "special_defense": 151,
+     "speed": 181
+    }
+   },
+   {
+    "name": "Tyranitar",
+    "poke_id": 248,
+    "index": "310000001008",
+    "level": 72,
+    "types": [
+     "rock",
+     "dark"
+    ],
+    "ability": "Sand Stream",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Thunderbolt",
+     "Earthquake",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 248,
+     "attack": 242,
+     "defense": 185,
+     "special_attack": 147,
+     "special_defense": 171,
+     "speed": 115
+    }
+   },
+   {
+    "name": "Exeggutor",
+    "poke_id": 103,
+    "index": "310000001009",
+    "level": 73,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Hardy",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sleep Powder",
+     "Light Screen",
+     "Giga Drain",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 244,
+     "attack": 166,
+     "defense": 151,
+     "special_attack": 210,
+     "special_defense": 122,
+     "speed": 107
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000001010",
+    "level": 73,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Earthquake",
+     "Hyper Beam",
+     "Dragon Dance"
+    ],
+    "stats": {
+     "hp": 244,
+     "attack": 210,
+     "defense": 142,
+     "special_attack": 115,
+     "special_defense": 155,
+     "speed": 159
+    }
+   },
+   {
+    "name": "Charizard",
+    "poke_id": 6,
+    "index": "310000001011",
+    "level": 75,
+    "types": [
+     "fire",
+     "flying"
+    ],
+    "ability": "Blaze",
+    "item": "Sitrus Berry",
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Fire Blast",
+     "Aerial Ace",
+     "Dragon Claw",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 225,
+     "attack": 154,
+     "defense": 159,
+     "special_attack": 191,
+     "special_defense": 155,
+     "speed": 160
+    }
+   }
+  ]
+ },
+ {
+  "id": 143692,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Charmander",
+  "version_filter": null,
+  "battle_order": 2253,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Heracross",
+    "poke_id": 214,
+    "index": "310000001012",
+    "level": 72,
+    "types": [
+     "bug",
+     "fighting"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Megahorn",
+     "Rock Tomb",
+     "Earthquake",
+     "Counter"
+    ],
+    "stats": {
+     "hp": 219,
+     "attack": 207,
+     "defense": 135,
+     "special_attack": 84,
+     "special_defense": 164,
+     "speed": 149
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000001013",
+    "level": 73,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Calm Mind",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 100,
+     "defense": 102,
+     "special_attack": 224,
+     "special_defense": 151,
+     "speed": 181
+    }
+   },
+   {
+    "name": "Tyranitar",
+    "poke_id": 248,
+    "index": "310000001014",
+    "level": 72,
+    "types": [
+     "rock",
+     "dark"
+    ],
+    "ability": "Sand Stream",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Thunderbolt",
+     "Earthquake",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 248,
+     "attack": 242,
+     "defense": 185,
+     "special_attack": 147,
+     "special_defense": 171,
+     "speed": 115
+    }
+   },
+   {
+    "name": "Arcanine",
+    "poke_id": 59,
+    "index": "310000001015",
+    "level": 73,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Overheat",
+     "Extreme Speed",
+     "Iron Tail",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 237,
+     "attack": 188,
+     "defense": 144,
+     "special_attack": 190,
+     "special_defense": 144,
+     "speed": 149
+    }
+   },
+   {
+    "name": "Exeggutor",
+    "poke_id": 103,
+    "index": "310000001016",
+    "level": 73,
+    "types": [
+     "grass",
+     "psychic"
+    ],
+    "ability": "Chlorophyll",
+    "item": null,
+    "nature": "Naive",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Sleep Powder",
+     "Light Screen",
+     "Giga Drain",
+     "Psychic"
+    ],
+    "stats": {
+     "hp": 244,
+     "attack": 166,
+     "defense": 151,
+     "special_attack": 210,
+     "special_defense": 109,
+     "speed": 117
+    }
+   },
+   {
+    "name": "Blastoise",
+    "poke_id": 9,
+    "index": "310000001017",
+    "level": 75,
+    "types": [
+     "water"
+    ],
+    "ability": "Torrent",
+    "item": "Sitrus Berry",
+    "nature": "Mild",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Rain Dance",
+     "Hydro Pump",
+     "Ice Beam",
+     "Earthquake"
+    ],
+    "stats": {
+     "hp": 226,
+     "attack": 152,
+     "defense": 160,
+     "special_attack": 170,
+     "special_defense": 185,
+     "speed": 145
+    }
+   }
+  ]
+ },
+ {
+  "id": 143693,
+  "generation": 3,
+  "game_names": [
+   "firered",
+   "leafgreen"
+  ],
+  "trainer_name": "Champion Blue 2",
+  "trainer_image": "data/sprites/frlg_cooltrainer_m.webp",
+  "location": "Indigo Plateau",
+  "route_id": null,
+  "is_important": true,
+  "importance_reason": "champion",
+  "starter_filter": "Squirtle",
+  "version_filter": null,
+  "battle_order": 2254,
+  "difficulty": null,
+  "pokemon": [
+   {
+    "name": "Heracross",
+    "poke_id": 214,
+    "index": "310000001018",
+    "level": 72,
+    "types": [
+     "bug",
+     "fighting"
+    ],
+    "ability": "Swarm",
+    "item": null,
+    "nature": "Serious",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Megahorn",
+     "Rock Tomb",
+     "Earthquake",
+     "Counter"
+    ],
+    "stats": {
+     "hp": 219,
+     "attack": 207,
+     "defense": 135,
+     "special_attack": 84,
+     "special_defense": 164,
+     "speed": 149
+    }
+   },
+   {
+    "name": "Alakazam",
+    "poke_id": 65,
+    "index": "310000001019",
+    "level": 73,
+    "types": [
+     "psychic"
+    ],
+    "ability": "Synchronize",
+    "item": null,
+    "nature": "Relaxed",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Psychic",
+     "Shadow Ball",
+     "Calm Mind",
+     "Reflect"
+    ],
+    "stats": {
+     "hp": 185,
+     "attack": 100,
+     "defense": 102,
+     "special_attack": 224,
+     "special_defense": 151,
+     "speed": 181
+    }
+   },
+   {
+    "name": "Tyranitar",
+    "poke_id": 248,
+    "index": "310000001020",
+    "level": 72,
+    "types": [
+     "rock",
+     "dark"
+    ],
+    "ability": "Sand Stream",
+    "item": null,
+    "nature": "Adamant",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Crunch",
+     "Thunderbolt",
+     "Earthquake",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 248,
+     "attack": 242,
+     "defense": 185,
+     "special_attack": 147,
+     "special_defense": 171,
+     "speed": 115
+    }
+   },
+   {
+    "name": "Gyarados",
+    "poke_id": 130,
+    "index": "310000001021",
+    "level": 73,
+    "types": [
+     "water",
+     "flying"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Quiet",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Hydro Pump",
+     "Earthquake",
+     "Hyper Beam",
+     "Dragon Dance"
+    ],
+    "stats": {
+     "hp": 244,
+     "attack": 210,
+     "defense": 142,
+     "special_attack": 126,
+     "special_defense": 173,
+     "speed": 130
+    }
+   },
+   {
+    "name": "Arcanine",
+    "poke_id": 59,
+    "index": "310000001022",
+    "level": 73,
+    "types": [
+     "fire"
+    ],
+    "ability": "Intimidate",
+    "item": null,
+    "nature": "Docile",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Overheat",
+     "Extreme Speed",
+     "Iron Tail",
+     "Aerial Ace"
+    ],
+    "stats": {
+     "hp": 237,
+     "attack": 188,
+     "defense": 144,
+     "special_attack": 173,
+     "special_defense": 144,
+     "speed": 166
+    }
+   },
+   {
+    "name": "Venusaur",
+    "poke_id": 3,
+    "index": "310000001023",
+    "level": 75,
+    "types": [
+     "grass",
+     "poison"
+    ],
+    "ability": "Overgrow",
+    "item": "Sitrus Berry",
+    "nature": "Docile",
+    "ivs": {
+     "hp": 31,
+     "at": 31,
+     "df": 31,
+     "sa": 31,
+     "sd": 31,
+     "sp": 31
+    },
+    "dvs": null,
+    "evs": null,
+    "moves": [
+     "Solar Beam",
+     "Sludge Bomb",
+     "Earthquake",
+     "Sunny Day"
+    ],
+    "stats": {
+     "hp": 228,
+     "attack": 151,
+     "defense": 152,
+     "special_attack": 178,
+     "special_defense": 178,
+     "speed": 148
+    }
+   }
+  ]
+ }
+]

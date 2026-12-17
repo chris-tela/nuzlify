@@ -1,0 +1,38 @@
+{
+ "game": "example-hack",
+ "source": "https://example.com/the-hack-authors-docs",
+ "routes": [
+  {
+   "name": "route 101",
+   "derives_from": "",
+   "order": 2,
+   "data": [
+    [
+     {"name": "zigzagoon"}, {"min_level": 2}, {"max_level": 3},
+     {"game_name": "example-hack"}, {"region_name": "hoenn"},
+     [{"method": "walk", "rates": {"default": 45}, "special": false, "special_condition": null}]
+    ],
+    [
+     {"name": "wurmple"}, {"min_level": 2}, {"max_level": 3},
+     {"game_name": "example-hack"}, {"region_name": "hoenn"},
+     [{"method": "walk", "rates": {"default": 55}, "special": false, "special_condition": null}]
+    ]
+   ]
+  },
+  {
+   "name": "route 102",
+   "derives_from": "",
+   "order": 3,
+   "data": [
+    [
+     {"name": "lotad"}, {"min_level": 3}, {"max_level": 4},
+     {"game_name": "example-hack"}, {"region_name": "hoenn"},
+     [
+      {"method": "walk", "rates": {"default": 20}, "special": false, "special_condition": null},
+      {"method": "surf", "rates": {"default": 60}, "special": false, "special_condition": null}
+     ]
+    ]
+   ]
+  }
+ ]
+}

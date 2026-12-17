@@ -1,0 +1,49 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Nuzlify",
+    "identifier": "did:web:nuzlify.com",
+    "url": "https://nuzlify.com",
+    "description": "Free Pokémon Nuzlocke tracker with public guides, region maps and route encounter tables."
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:nuzlify.com:mcp:nuzlify",
+      "displayName": "Nuzlify MCP server",
+      "description": "Read-only MCP tools to search Nuzlify and read its guides, maps and route encounter tables as Markdown.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://nuzlify.com/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "Where can I catch Ralts in Pokémon Emerald?",
+        "What are the gym leader teams and level caps for a HeartGold Nuzlocke?",
+        "Which wild Pokémon appear on Route 1 in Pokémon Red and Blue?",
+        "Pokémon Unbound Nuzlocke encounters by route",
+        "What are the level caps in Pokémon Run & Bun?"
+      ]
+    },
+    {
+      "identifier": "urn:air:nuzlify.com:api:search",
+      "displayName": "Nuzlify Search for Agents",
+      "description": "GET /.well-known/search?q= returns Markdown search results across Nuzlify's public pages.",
+      "type": "application/vnd.oai.openapi+json;version=3.1",
+      "url": "https://nuzlify.com/.well-known/openapi.json",
+      "representativeQueries": [
+        "Search Pokémon Nuzlocke guides",
+        "Find wild Pokémon encounter rates for a route",
+        "Look up a Nuzlocke level cap for a gym"
+      ]
+    },
+    {
+      "identifier": "urn:air:nuzlify.com:skill:nuzlify",
+      "displayName": "Nuzlify agent skill",
+      "description": "How to look up Pokémon Nuzlocke guides, maps and encounters on Nuzlify.",
+      "type": "text/markdown",
+      "url": "https://nuzlify.com/.well-known/agent-skills/nuzlify/SKILL.md",
+      "representativeQueries": [
+        "Plan a Pokémon Nuzlocke run",
+        "Which Pokémon can I catch next in my Nuzlocke?",
+        "Prepare for the next gym in a Nuzlocke"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "game": "Pokemon Blaze Black 2 / Volt White 2 Redux",
+  "slugs": ["blaze-black-2-redux", "volt-white-2-redux"],
+  "cover_art": {
+    "blaze-black-2-redux": "blaze-black-2-redux.webp",
+    "volt-white-2-redux": "volt-white-2-redux.webp"
+  },
+  "slug_bb2": "blaze-black-2-redux",
+  "slug_vw2": "volt-white-2-redux",
+  "version": "1.4.1",
+  "base_game": "Pokemon Black 2 / White 2",
+  "region": "Unova",
+  "generation_id": 14,
+  "region_id": 15,
+  "version_id_bb2": 104,
+  "version_id_vw2": 105,
+  "version_ids": {"blaze-black-2-redux": 104, "volt-white-2-redux": 105},
+  "species_generation": 8,
+  "starters": ["snivy", "tepig", "oshawott"],
+  "extra_species": ["f-00", "mt", "mt2", "ufo"],
+  "default_variant": "complete",
+  "variants": ["complete", "classic"],
+  "difficulties": ["easy", "normal", "challenge"],
+  "default_difficulty": "challenge",
+  "loader": {"default_nature": "Hardy", "fill_missing_ability": true, "trainer_stats_generation": null},
+  "sources": {
+    "wiki": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/",
+    "wiki_source": "https://github.com/SmilingZero/BlazeBlack2ReduxWiki",
+    "patch": "https://drive.google.com/drive/folders/1xGtMbYtM2JIsTGg9PeRBvr5NBghBUqJ5"
+  },
+  "pipeline": [
+    "parsers/parse_wiki_encounters.py",
+    "parsers/parse_special_encounters.py",
+    "parsers/parse_wiki_trainers.py",
+    "parsers/parse_overlay.py",
+    "src/backend/populate_bb2_vw2_redux.py"
+  ]
+}

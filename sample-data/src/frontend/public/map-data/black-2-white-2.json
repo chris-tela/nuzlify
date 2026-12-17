@@ -1,0 +1,5531 @@
+{
+ "mapId": "black-2-white-2",
+ "title": "Black 2 & White 2",
+ "group": "Gen V",
+ "guide": "/guides/black-2-white-2",
+ "norates": false,
+ "versions": [
+  {
+   "name": "black-2",
+   "label": "Black 2"
+  },
+  {
+   "name": "white-2",
+   "label": "White 2"
+  }
+ ],
+ "generatedAt": "2026-12-01",
+ "families": {
+  "absol": "absol",
+  "aerodactyl": "aerodactyl",
+  "alakazam": "abra",
+  "alomomola": "alomomola",
+  "altaria": "swablu",
+  "ambipom": "aipom",
+  "amoonguss": "foongus",
+  "anorith": "anorith",
+  "archen": "archen",
+  "aron": "aron",
+  "audino": "audino",
+  "axew": "axew",
+  "azelf": "azelf",
+  "azumarill": "azurill",
+  "azurill": "azurill",
+  "bagon": "bagon",
+  "baltoy": "baltoy",
+  "banette": "shuppet",
+  "barboach": "barboach",
+  "basculin-blue-striped": "basculin-blue-striped",
+  "basculin-red-striped": "basculin-red-striped",
+  "beartic": "cubchoo",
+  "beedrill": "weedle",
+  "bibarel": "bidoof",
+  "boldore": "roggenrola",
+  "bouffalant": "bouffalant",
+  "braviary": "rufflet",
+  "breloom": "shroomish",
+  "bronzong": "bronzor",
+  "bronzor": "bronzor",
+  "buizel": "buizel",
+  "buneary": "buneary",
+  "butterfree": "caterpie",
+  "camerupt": "numel",
+  "carnivine": "carnivine",
+  "carvanha": "carvanha",
+  "castform": "castform",
+  "chatot": "chatot",
+  "chinchou": "chinchou",
+  "cinccino": "minccino",
+  "clamperl": "clamperl",
+  "clefable": "cleffa",
+  "clefairy": "cleffa",
+  "cloyster": "shellder",
+  "cobalion": "cobalion",
+  "combee": "combee",
+  "corphish": "corphish",
+  "corsola": "corsola",
+  "cottonee": "cottonee",
+  "cranidos": "cranidos",
+  "crawdaunt": "corphish",
+  "cresselia": "cresselia",
+  "croagunk": "croagunk",
+  "crobat": "zubat",
+  "crustle": "dwebble",
+  "cryogonal": "cryogonal",
+  "cubchoo": "cubchoo",
+  "darumaka": "darumaka",
+  "deerling": "deerling",
+  "delcatty": "skitty",
+  "delibird": "delibird",
+  "dewgong": "seel",
+  "ditto": "ditto",
+  "dragonair": "dratini",
+  "dragonite": "dratini",
+  "dratini": "dratini",
+  "drifblim": "drifloon",
+  "drifloon": "drifloon",
+  "drilbur": "drilbur",
+  "druddigon": "druddigon",
+  "ducklett": "ducklett",
+  "dunsparce": "dunsparce",
+  "duosion": "solosis",
+  "durant": "durant",
+  "dwebble": "dwebble",
+  "eelektrik": "tynamo",
+  "eevee": "eevee",
+  "elekid": "elekid",
+  "elgyem": "elgyem",
+  "emolga": "emolga",
+  "excadrill": "drilbur",
+  "feebas": "feebas",
+  "ferroseed": "ferroseed",
+  "finneon": "finneon",
+  "floatzel": "buizel",
+  "foongus": "foongus",
+  "frillish-male": "frillish-male",
+  "garbodor": "trubbish",
+  "gible": "gible",
+  "gigalith": "roggenrola",
+  "gligar": "gligar",
+  "gliscor": "gligar",
+  "golbat": "zubat",
+  "goldeen": "goldeen",
+  "golduck": "psyduck",
+  "golurk": "golett",
+  "gorebyss": "clamperl",
+  "gothita": "gothita",
+  "gothitelle": "gothita",
+  "gothorita": "gothita",
+  "granbull": "snubbull",
+  "grimer": "grimer",
+  "growlithe": "growlithe",
+  "grumpig": "spoink",
+  "gurdurr": "timburr",
+  "happiny": "happiny",
+  "hariyama": "makuhita",
+  "heatmor": "heatmor",
+  "heatran": "heatran",
+  "heracross": "heracross",
+  "herdier": "lillipup",
+  "horsea": "horsea",
+  "huntail": "clamperl",
+  "jellicent-male": "jellicent-male",
+  "jigglypuff": "igglybuff",
+  "joltik": "joltik",
+  "kabuto": "kabuto",
+  "karrablast": "karrablast",
+  "kingdra": "horsea",
+  "kingler": "krabby",
+  "klang": "klink",
+  "klink": "klink",
+  "klinklang": "klink",
+  "koffing": "koffing",
+  "krabby": "krabby",
+  "krokorok": "sandile",
+  "kyurem": "kyurem",
+  "lanturn": "chinchou",
+  "lapras": "lapras",
+  "latias": "latias",
+  "latios": "latios",
+  "leavanny": "sewaddle",
+  "lickilicky": "lickitung",
+  "lickitung": "lickitung",
+  "liepard": "purrloin",
+  "lileep": "lileep",
+  "lilligant": "petilil",
+  "lillipup": "lillipup",
+  "litwick": "litwick",
+  "lombre": "lotad",
+  "lopunny": "buneary",
+  "lumineon": "finneon",
+  "lunatone": "lunatone",
+  "luvdisc": "luvdisc",
+  "magby": "magby",
+  "magikarp": "magikarp",
+  "magnemite": "magnemite",
+  "magneton": "magnemite",
+  "magnezone": "magnemite",
+  "mamoswine": "swinub",
+  "mandibuzz": "vullaby",
+  "manectric": "electrike",
+  "mantine": "mantyke",
+  "mantyke": "mantyke",
+  "maractus": "maractus",
+  "mareep": "mareep",
+  "marill": "azurill",
+  "medicham": "meditite",
+  "mesprit": "mesprit",
+  "metagross": "beldum",
+  "metang": "beldum",
+  "mienfoo": "mienfoo",
+  "mienshao": "mienfoo",
+  "milotic": "feebas",
+  "minccino": "minccino",
+  "muk": "grimer",
+  "munna": "munna",
+  "murkrow": "murkrow",
+  "musharna": "munna",
+  "nidoran-f": "nidoran-f",
+  "nidoran-m": "nidoran-m",
+  "ninetales": "vulpix",
+  "nosepass": "nosepass",
+  "numel": "numel",
+  "octillery": "remoraid",
+  "omanyte": "omanyte",
+  "onix": "onix",
+  "oshawott": "oshawott",
+  "pachirisu": "pachirisu",
+  "palpitoad": "tympole",
+  "panpour": "panpour",
+  "pansage": "pansage",
+  "pansear": "pansear",
+  "patrat": "patrat",
+  "pawniard": "pawniard",
+  "pelipper": "wingull",
+  "petilil": "petilil",
+  "pidove": "pidove",
+  "piloswine": "swinub",
+  "pinsir": "pinsir",
+  "politoed": "poliwag",
+  "poliwag": "poliwag",
+  "poliwhirl": "poliwag",
+  "poliwrath": "poliwag",
+  "psyduck": "psyduck",
+  "pupitar": "larvitar",
+  "purrloin": "purrloin",
+  "qwilfish": "qwilfish",
+  "raticate": "rattata",
+  "rattata": "rattata",
+  "regigigas": "regigigas",
+  "relicanth": "relicanth",
+  "remoraid": "remoraid",
+  "reshiram": "reshiram",
+  "reuniclus": "solosis",
+  "riolu": "riolu",
+  "roggenrola": "roggenrola",
+  "roselia": "budew",
+  "roserade": "budew",
+  "rotom": "rotom",
+  "rufflet": "rufflet",
+  "sandile": "sandile",
+  "sandshrew": "sandshrew",
+  "sandslash": "sandshrew",
+  "sawk": "sawk",
+  "sawsbuck": "deerling",
+  "scolipede": "venipede",
+  "scrafty": "scraggy",
+  "scraggy": "scraggy",
+  "seadra": "horsea",
+  "seaking": "goldeen",
+  "sealeo": "spheal",
+  "seel": "seel",
+  "seismitoad": "tympole",
+  "seviper": "seviper",
+  "sewaddle": "sewaddle",
+  "sharpedo": "carvanha",
+  "shellder": "shellder",
+  "shelmet": "shelmet",
+  "shieldon": "shieldon",
+  "shuckle": "shuckle",
+  "sigilyph": "sigilyph",
+  "skarmory": "skarmory",
+  "skitty": "skitty",
+  "skorupi": "skorupi",
+  "slaking": "slakoth",
+  "sneasel": "sneasel",
+  "snivy": "snivy",
+  "solosis": "solosis",
+  "solrock": "solrock",
+  "spheal": "spheal",
+  "spoink": "spoink",
+  "starmie": "staryu",
+  "staryu": "staryu",
+  "steelix": "onix",
+  "stoutland": "lillipup",
+  "stunfisk": "stunfisk",
+  "sunkern": "sunkern",
+  "swablu": "swablu",
+  "swadloon": "sewaddle",
+  "swanna": "ducklett",
+  "tangela": "tangela",
+  "tangrowth": "tangela",
+  "tepig": "tepig",
+  "terrakion": "terrakion",
+  "throh": "throh",
+  "timburr": "timburr",
+  "tirtouga": "tirtouga",
+  "toxicroak": "croagunk",
+  "tranquill": "pidove",
+  "trapinch": "trapinch",
+  "tropius": "tropius",
+  "trubbish": "trubbish",
+  "tynamo": "tynamo",
+  "tyranitar": "larvitar",
+  "unfezant": "pidove",
+  "uxie": "uxie",
+  "vanillish": "vanillite",
+  "vanilluxe": "vanillite",
+  "venipede": "venipede",
+  "venonat": "venonat",
+  "vespiquen": "combee",
+  "vibrava": "trapinch",
+  "vigoroth": "slakoth",
+  "virizion": "virizion",
+  "volcarona": "larvesta",
+  "vullaby": "vullaby",
+  "vulpix": "vulpix",
+  "wailmer": "wailmer",
+  "wailord": "wailmer",
+  "walrein": "spheal",
+  "watchog": "patrat",
+  "weezing": "koffing",
+  "whimsicott": "cottonee",
+  "whirlipede": "venipede",
+  "whiscash": "barboach",
+  "wigglytuff": "igglybuff",
+  "woobat": "woobat",
+  "yamask": "yamask",
+  "yanma": "yanma",
+  "yanmega": "yanma",
+  "zangoose": "zangoose",
+  "zebstrika": "blitzle",
+  "zekrom": "zekrom",
+  "zorua": "zorua",
+  "zubat": "zubat"
+ },
+ "places": [
+  {
+   "slug": "aspertia-city",
+   "name": "aspertia-city",
+   "label": "Aspertia City",
+   "order": 0,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "aspertia-city",
+     "label": "Aspertia City",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "snivy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tepig"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "oshawott"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "snivy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tepig"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "oshawott"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "unova-route-19",
+   "name": "unova-route-19",
+   "label": "Route 19",
+   "order": 1,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "unova-route-19",
+     "label": "Unova Route 19",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "purrloin"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "purrloin"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "floccesy-town",
+   "name": "floccesy-town",
+   "label": "Floccesy Town",
+   "order": 2,
+   "hasWild": false,
+   "areas": [
+    {
+     "name": "floccesy-town",
+     "label": "Floccesy Town",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "gible"
+        },
+        {
+         "min_level": 1
+        },
+        {
+         "max_level": 1
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "dratini"
+        },
+        {
+         "min_level": 1
+        },
+        {
+         "max_level": 1
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "unova-route-20",
+   "name": "unova-route-20",
+   "label": "Route 20",
+   "order": 3,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "unova-route-20",
+     "label": "Unova Route 20",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "sunkern"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 5,
+           "season-summer": 26,
+           "season-autumn": 5,
+           "season-winter": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 5,
+           "season-summer": 26,
+           "season-autumn": 5,
+           "season-winter": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 25,
+           "season-summer": 5,
+           "season-autumn": 25,
+           "season-winter": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 25,
+           "season-summer": 5,
+           "season-autumn": 25,
+           "season-winter": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sewaddle"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "purrloin"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 15,
+           "season-summer": 14,
+           "season-autumn": 15,
+           "season-winter": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 15,
+           "season-summer": 14,
+           "season-autumn": 15,
+           "season-winter": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "venipede"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "sunkern"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 5,
+           "season-summer": 26,
+           "season-autumn": 5,
+           "season-winter": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 5,
+           "season-summer": 26,
+           "season-autumn": 5,
+           "season-winter": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 25,
+           "season-summer": 5,
+           "season-autumn": 25,
+           "season-winter": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 25,
+           "season-summer": 5,
+           "season-autumn": 25,
+           "season-winter": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sewaddle"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "purrloin"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "season-spring": 15,
+           "season-summer": 14,
+           "season-autumn": 15,
+           "season-winter": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "season-spring": 15,
+           "season-summer": 14,
+           "season-autumn": 15,
+           "season-winter": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "venipede"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "floccesy-ranch",
+   "name": "floccesy-ranch",
+   "label": "Floccesy Ranch",
+   "order": 4,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "floccesy-ranch-hidden-grotto",
+     "label": "Floccesy Ranch Hidden Grotto",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 75
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "herdier"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 75
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "herdier"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "hidden-grotto",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "floccesy-ranch-inner",
+     "label": "Floccesy Ranch Inner",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "lillipup"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mareep"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "riolu"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "lillipup"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mareep"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dunsparce"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "riolu"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "floccesy-ranch-outer",
+     "label": "Floccesy Ranch Outer",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azumarill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "azurill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-red-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "basculin-blue-striped"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "politoed"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "pledge-grove",
+   "name": "pledge-grove",
+   "label": "Pledge Grove",
+   "order": 5,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "aspertia-gym",
+   "name": "aspertia-gym",
+   "label": "Aspertia Gym",
+   "order": 6,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "virbank-city",
+   "name": "virbank-city",
+   "label": "Virbank City",
+   "order": 7,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "virbank-city",
+     "label": "Virbank City",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "frillish-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jellicent-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "alomomola"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 95
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "frillish-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jellicent-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "alomomola"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 95
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "virbank-complex",
+   "name": "virbank-complex",
+   "label": "Virbank Complex",
+   "order": 8,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "virbank-complex-inner",
+     "label": "Virbank Complex Inner",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "magnemite"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "koffing"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "growlithe"
+        },
+        {
+         "min_level": 11
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "magnemite"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "koffing"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "elekid"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "growlithe"
+        },
+        {
+         "min_level": 11
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "dark-grass",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "virbank-complex-outer",
+     "label": "Virbank Complex Outer",
+     "encounters": {
+      "black-2": [
+       [
+        {
+         "name": "frillish-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jellicent-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "alomomola"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 95
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magnemite"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "black-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "white-2": [
+       [
+        {
+         "name": "frillish-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jellicent-male"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "alomomola"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "surf-spots",
+          "rates": {
+           "default": 95
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magnemite"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "elekid"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "patrat"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidove"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "audino"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "grass-spots",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 60
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod-spots",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 50
+        },
+        {
+         "max_level": 70
+        },
+        {
+         "game_name": "white-2"
+        },
+        {
+         "region_name": "unova"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "virbank-gym",
+   "name": "virbank-gym",
+   "label": "Virbank Gym",
+   "order": 9,
+   "hasWild": false,
+   "areas": []
+  }
+ ]
+}

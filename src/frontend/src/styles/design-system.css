@@ -1,0 +1,510 @@
+/**
+ * Pokemon-Style Design System
+ * CSS Variables and Base Styles
+ */
+
+/* Fonts (Press Start 2P + Rubik) are loaded via <link> tags in index.html so
+   they resolve in parallel with this stylesheet instead of blocking its parse. */
+
+:root {
+  /* Primary Colors */
+  --color-pokemon-red: #C85A5A; /* Conservative, muted red - for destructive actions only */
+  --color-pokemon-primary: #9333EA; /* Purple - primary action color */
+  --color-pokemon-blue: #3B82F6;
+  --color-pokemon-yellow: #FFD700;
+  --color-pokemon-green: #22C55E;
+  --color-fainted-text: #991B1B; /* Red text for Fainted notes */
+
+  /* Background Colors */
+  --color-bg-light: #F0EEF5;
+  --color-bg-card: #FAFAFE;
+  --color-bg-dark: #1A1A1A;
+  --color-bg-gameboy: #9BBC0F;
+
+  /* Text Colors */
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #5A6070;
+  --color-text-white: #FFFFFF;
+
+  /* Status Colors */
+  --color-hp-green: #4ADE80;
+  --color-hp-yellow: #FBBF24;
+  --color-hp-red: #F87171;
+  --color-fainted: #9CA3AF;
+
+  /* Pokemon Type Colors */
+  --color-type-normal: #A8A878;
+  --color-type-fire: #F08030;
+  --color-type-water: #6890F0;
+  --color-type-electric: #F8D030;
+  --color-type-grass: #78C850;
+  --color-type-ice: #98D8D8;
+  --color-type-fighting: #C03028;
+  --color-type-poison: #A040A0;
+  --color-type-ground: #E0C068;
+  --color-type-flying: #A890F0;
+  --color-type-psychic: #F85888;
+  --color-type-bug: #A8B820;
+  --color-type-rock: #B8A038;
+  --color-type-ghost: #705898;
+  --color-type-dragon: #7038F8;
+  --color-type-dark: #705848;
+  --color-type-steel: #B8B8D0;
+  --color-type-fairy: #EE99AC;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+  /* Transitions */
+  --transition-fast: 150ms;
+  --transition-medium: 300ms;
+  --transition-slow: 500ms;
+  
+  /* Border Colors */
+  --color-border: #B8B0C8;
+
+  /* Error Colors */
+  --color-error-bg: #FEE2E2;
+  --color-error-text: #991B1B;
+  --color-error-border: #F87171;
+
+  /* Fonts */
+  --font-pokemon: 'Press Start 2P', 'Courier New', monospace;
+  /* Body/UI font. Swap this one value to change every non-pixel surface. */
+  --font-body: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+  /* Red text for Fainted notes; the light theme's #991B1B is too dark here. */
+  --color-fainted-text: #EF4444;
+
+  /* Background Colors - Dark Mode */
+  --color-bg-light: #1A1A1A;
+  --color-bg-card: #1A1A1A;
+  
+  /* Text Colors - Dark Mode */
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  
+  /* Border Colors - Dark Mode */
+  --color-border: #3A3350;
+
+  /* Error Colors - Dark Mode */
+  --color-error-bg: #451A1A;
+  --color-error-text: #FCA5A5;
+  --color-error-border: #B91C1C;
+}
+
+/* Light Mode Variables */
+[data-theme="light"] {
+  /* Background Colors - Light Mode */
+  --color-bg-light: #F0EEF5;
+  --color-bg-card: #FAFAFE;
+
+  /* Text Colors - Light Mode */
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #5A6070;
+
+  /* Border Colors - Light Mode */
+  --color-border: #B8B0C8;
+
+  /* Error Colors - Light Mode */
+  --color-error-bg: #FEE2E2;
+  --color-error-text: #991B1B;
+  --color-error-border: #F87171;
+}
+
+/* Base Typography */
+html {
+  background-color: var(--color-bg-light);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-light);
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Form controls do not inherit font-family from body by default — the browser
+   substitutes its own UI font. Without this, inputs/selects ignore --font-body
+   entirely and render in Arial regardless of what the rest of the app uses. */
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid;
+  cursor: pointer;
+  transition: all var(--transition-fast) ease;
+  text-decoration: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--color-pokemon-primary);
+  color: var(--color-text-white);
+  border-color: #7E22CE;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #7E22CE;
+  transform: scale(1.02);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-danger {
+  background-color: var(--color-pokemon-red);
+  color: var(--color-text-white);
+  border-color: #B84A4A;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #B84A4A;
+  transform: scale(1.02);
+}
+
+.btn-danger:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background-color: var(--color-pokemon-blue);
+  color: var(--color-text-white);
+  border-color: #2563EB;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #2563EB;
+  transform: scale(1.02);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-pokemon-primary);
+  border-color: var(--color-pokemon-primary);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--color-pokemon-primary);
+  color: var(--color-text-white);
+}
+
+.btn-outline-danger {
+  background-color: transparent;
+  color: var(--color-pokemon-red);
+  border-color: var(--color-pokemon-red);
+}
+
+.btn-outline-danger:hover:not(:disabled) {
+  background-color: var(--color-pokemon-red);
+  color: var(--color-text-white);
+}
+
+/* Icon Button */
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast) ease;
+}
+
+.btn-icon-edit:hover {
+  color: var(--color-text-primary) !important;
+}
+
+.btn-icon-remove:hover {
+  color: var(--color-pokemon-red) !important;
+}
+
+/* Card Styles */
+.card {
+  background-color: var(--color-bg-card);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-medium) ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.card-pokemon {
+  text-align: center;
+  cursor: pointer;
+}
+
+.card-pokemon:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+/* Input Styles */
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  background-color: var(--color-bg-card);
+  color: var(--color-text-primary);
+  transition: border-color var(--transition-fast) ease;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-pokemon-blue);
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text-primary) !important;
+}
+
+.input::placeholder {
+  color: #9CA3AF;
+}
+
+/* Select dropdown styling */
+select.input {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+
+select.input:focus {
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text-primary) !important;
+}
+
+select.input option {
+  background-color: var(--color-bg-card);
+  color: var(--color-text-primary);
+}
+
+/* Badge Styles */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-type {
+  color: var(--color-text-white);
+}
+
+/* Pokemon Type Badge Colors */
+.type-normal { background-color: var(--color-type-normal) !important; }
+.type-fire { background-color: var(--color-type-fire) !important; }
+.type-water { background-color: var(--color-type-water) !important; }
+.type-electric { background-color: var(--color-type-electric) !important; }
+.type-grass { background-color: var(--color-type-grass) !important; }
+.type-ice { background-color: var(--color-type-ice) !important; }
+.type-fighting { background-color: var(--color-type-fighting) !important; }
+.type-poison { background-color: var(--color-type-poison) !important; }
+.type-ground { background-color: var(--color-type-ground) !important; }
+.type-flying { background-color: var(--color-type-flying) !important; }
+.type-psychic { background-color: var(--color-type-psychic) !important; }
+.type-bug { background-color: var(--color-type-bug) !important; }
+.type-rock { background-color: var(--color-type-rock) !important; }
+.type-ghost { background-color: var(--color-type-ghost) !important; }
+.type-dragon { background-color: var(--color-type-dragon) !important; }
+.type-dark { background-color: var(--color-type-dark) !important; }
+.type-steel { background-color: var(--color-type-steel) !important; }
+.type-fairy { background-color: var(--color-type-fairy) !important; }
+
+.badge-status-party {
+  background-color: var(--color-pokemon-green);
+  color: var(--color-text-white);
+}
+
+.badge-status-stored {
+  background-color: var(--color-pokemon-blue);
+  color: var(--color-text-white);
+}
+
+.badge-status-fainted {
+  background-color: var(--color-fainted);
+  color: var(--color-text-white);
+}
+
+/* Health Bar */
+.hp-bar {
+  width: 100%;
+  height: 12px;
+  background-color: #E5E7EB;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  position: relative;
+}
+
+.hp-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-sm);
+  transition: width var(--transition-medium) ease, background-color var(--transition-medium) ease;
+}
+
+.hp-bar-fill.hp-high {
+  background: linear-gradient(90deg, var(--color-hp-green) 0%, #22C55E 100%);
+}
+
+.hp-bar-fill.hp-medium {
+  background: linear-gradient(90deg, var(--color-hp-yellow) 0%, #F59E0B 100%);
+}
+
+.hp-bar-fill.hp-low {
+  background: linear-gradient(90deg, var(--color-hp-red) 0%, #EF4444 100%);
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+
+.p-sm { padding: var(--spacing-sm); }
+.p-md { padding: var(--spacing-md); }
+.p-lg { padding: var(--spacing-lg); }
+
+/* Responsive Grid */
+.grid {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(3, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .grid-4,
+  .grid-3,
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* Team Page */
+.team-action-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast) ease;
+}
+
+.team-action-btn:hover:not(:disabled) {
+  filter: brightness(1.2);
+  transform: scale(1.1);
+}
+
+.team-action-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.team-action-btn:disabled:hover {
+  transform: none;
+  filter: none;
+}
+
+.team-pokemon-row {
+  transition: border-color var(--transition-fast) ease;
+}
+
+.team-pokemon-row:hover {
+  border-color: var(--color-pokemon-primary);
+}
+
+@media (max-width: 640px) {
+  .team-pokemon-row {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+}
+

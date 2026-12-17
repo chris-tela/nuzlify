@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/gyms.schema.json",
+  "title": "Rom hack gyms (trainers/gyms.json)",
+  "type": "object",
+  "required": [
+    "game",
+    "gyms"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "gyms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "gym_number",
+          "location",
+          "trainer_name",
+          "leader_trainer_id",
+          "badge_name"
+        ],
+        "properties": {
+          "gym_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "location": {
+            "type": "string"
+          },
+          "location_key": {
+            "type": "string"
+          },
+          "trainer_name": {
+            "type": "string"
+          },
+          "leader_trainer_id": {
+            "type": "string",
+            "description": "The id of the leader's battle in trainers.json."
+          },
+          "badge_name": {
+            "type": "string"
+          },
+          "badge_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "badge_source": {
+            "type": "string"
+          },
+          "level_cap": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "difficulty": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

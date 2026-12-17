@@ -1,0 +1,161 @@
+# `/full-data` on a pull request: the maintainer's approval to run that pull
+# request's tests against the private data in chris-tela/nuzlify-data.
+#
+# issue_comment workflows always run this file from main, never from the pull
+# request. This job never checks out or runs the pull request's code: it reads
+# the PR's current head SHA from the API, screens that commit's diff with main's
+# scripts/screen_pr.py, and asks nuzlify-data's "Full-data tests" workflow to
+# test exactly that SHA (workflow_dispatch). Commits pushed afterwards are not
+# tested until the maintainer comments `/full-data` again. nuzlify-data posts
+# the results back on the pull request.
+#
+# Only the GitHub account chris-tela with author_association OWNER can start a
+# run (scripts/full_data_command.py); anyone else gets a polite refusal.
+# Untrusted text (the comment body) is passed through environment variables,
+# never interpolated into scripts.
+#
+# Needs the secret NUZLIFY_DATA_DISPATCH_TOKEN; see
+# docs/maintainers/full-data-pr-checks.md.
+name: Full-data command
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+env:
+  DATA_REPO: chris-tela/nuzlify-data
+  DATA_WORKFLOW: full-data-tests.yml
+  DATA_REF: main
+
+jobs:
+  full-data:
+    # Comments on pull requests whose text starts with /full-data. Others don't start a runner.
+    if: github.event.issue.pull_request && startsWith(github.event.comment.body, '/full-data')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write # react to the command and reply on the pull request
+      pull-requests: read # read the pull request's current head
+    concurrency:
+      group: full-data-command-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.issue.number }}
+      COMMENT_ID: ${{ github.event.comment.id }}
+    steps:
+      - name: Check out main (trusted scripts only; never the pull request)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Read the command and check who sent it
+        id: cmd
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          COMMENTER: ${{ github.event.comment.user.login }}
+          COMMENTER_TYPE: ${{ github.event.comment.user.type }}
+          ASSOCIATION: ${{ github.event.comment.author_association }}
+        run: python3 -I scripts/full_data_command.py --reply "$RUNNER_TEMP/reply.md"
+
+      - name: Refuse
+        if: steps.cmd.outputs.action == 'refuse'
+        run: |
+          gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=confused --silent
+          gh api -X POST "repos/$REPO/issues/$PR/comments" -F "body=@$RUNNER_TEMP/reply.md" --silent
+
+      - name: Acknowledge
+        if: steps.cmd.outputs.action == 'run'
+        run: gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=eyes --silent
+
+      - name: Record the pull request's current head
+        id: pr
+        if: steps.cmd.outputs.action == 'run'
+        env:
+          PINNED: ${{ steps.cmd.outputs.pinned_sha }}
+        run: |
+          read -r state head base base_ref <<< "$(gh api "repos/$REPO/pulls/$PR" --jq '[.state, .head.sha, .base.sha, .base.ref] | join(" ")')"
+          if ! [[ "$head" =~ ^[0-9a-f]{40}$ && "$base" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Unexpected pull request data: head '$head', base '$base'"; exit 1
+          fi
+          msg=""
+          if [ "$state" != open ]; then
+            msg="This pull request is $state, so nothing was started."
+          elif [ -n "$PINNED" ] && [[ "$head" != "$PINNED"* ]]; then
+            msg="The pull request's head is now \`$head\`, not \`$PINNED\`, so nothing was started. Review the new commits, then comment \`/full-data $head\`."
+          fi
+          { echo "head=$head"; echo "base=$base"; echo "base_ref=$base_ref"; } >> "$GITHUB_OUTPUT"
+          if [ -n "$msg" ]; then
+            printf '%s\n' "$msg" > "$RUNNER_TEMP/reply.md"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=confused --silent
+            gh api -X POST "repos/$REPO/issues/$PR/comments" -F "body=@$RUNNER_TEMP/reply.md" --silent
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Screen that commit's diff
+        id: screen
+        if: steps.pr.outputs.ok == 'true'
+        env:
+          HEAD_SHA: ${{ steps.pr.outputs.head }}
+          BASE_SHA: ${{ steps.pr.outputs.base }}
+        run: |
+          git fetch --no-tags origin "$BASE_SHA" "$HEAD_SHA" \
+            || git fetch --no-tags origin "$BASE_SHA" "+refs/pull/$PR/head:refs/remotes/pr/head"
+          python3 -I scripts/screen_pr.py --base "$BASE_SHA" --head "$HEAD_SHA" --json "$RUNNER_TEMP/screen.json"
+          jq -r '"verdict=" + .verdict, "high=" + (.counts.high|tostring), "medium=" + (.counts.medium|tostring)' \
+            "$RUNNER_TEMP/screen.json" >> "$GITHUB_OUTPUT"
+
+      - name: Ask nuzlify-data to test exactly that commit
+        id: dispatch
+        if: steps.pr.outputs.ok == 'true'
+        env:
+          DISPATCH_TOKEN: ${{ secrets.NUZLIFY_DATA_DISPATCH_TOKEN }}
+          HEAD_SHA: ${{ steps.pr.outputs.head }}
+        run: |
+          if [ -z "$DISPATCH_TOKEN" ]; then
+            echo "::error::The NUZLIFY_DATA_DISPATCH_TOKEN secret is not set, so the full-data tests can't be started. See docs/maintainers/full-data-pr-checks.md."
+            exit 1
+          fi
+          jq -n --arg ref "$DATA_REF" --arg sha "$HEAD_SHA" --arg pr "$PR" \
+            '{ref: $ref, inputs: {code_ref: $sha, pr_number: $pr}}' > "$RUNNER_TEMP/dispatch.json"
+          GH_TOKEN="$DISPATCH_TOKEN" gh api -X POST "repos/$DATA_REPO/actions/workflows/$DATA_WORKFLOW/dispatches" \
+            --input "$RUNNER_TEMP/dispatch.json" > "$RUNNER_TEMP/dispatch-response.json"
+          # Newer API versions answer with the run's URL; older ones with 204 and no body.
+          url=$(jq -r '.html_url // empty' "$RUNNER_TEMP/dispatch-response.json" 2>/dev/null || true)
+          echo "run_url=${url:-https://github.com/$DATA_REPO/actions/workflows/$DATA_WORKFLOW}" >> "$GITHUB_OUTPUT"
+
+      - name: Reply
+        if: steps.dispatch.outcome == 'success'
+        env:
+          HEAD_SHA: ${{ steps.pr.outputs.head }}
+          VERDICT: ${{ steps.screen.outputs.verdict }}
+          HIGH: ${{ steps.screen.outputs.high }}
+          MEDIUM: ${{ steps.screen.outputs.medium }}
+          RUN_URL: ${{ steps.dispatch.outputs.run_url }}
+        run: |
+          {
+            echo "<!-- nuzlify-full-data-command -->"
+            echo "Started the full-data tests on \`$HEAD_SHA\`."
+            echo
+            echo "- Data-safety screen of that commit: **$VERDICT** ($HIGH high, $MEDIUM medium findings)."
+            echo "- Results will be posted on this pull request when the run finishes ([run]($RUN_URL), maintainer only)."
+            echo "- Commits pushed after \`${HEAD_SHA:0:12}\` are not tested. Review them and comment \`/full-data\` again to test them."
+          } > "$RUNNER_TEMP/reply.md"
+          gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=rocket --silent
+          gh api -X POST "repos/$REPO/issues/$PR/comments" -F "body=@$RUNNER_TEMP/reply.md" --silent
+
+      - name: Report a failure to start
+        if: failure() && steps.cmd.outputs.action == 'run'
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          printf 'Could not start the full-data tests; nothing was run. See [the workflow run](%s) for why.\n' "$RUN_URL" > "$RUNNER_TEMP/reply.md"
+          gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=confused --silent
+          gh api -X POST "repos/$REPO/issues/$PR/comments" -F "body=@$RUNNER_TEMP/reply.md" --silent

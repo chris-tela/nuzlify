@@ -1,0 +1,60 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+myenv/
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+
+# Node / frontend build output
+node_modules/
+src/frontend/dist/
+src/frontend/dist-ssr/
+.vercel
+
+# Editors and local tools
+.vscode/
+.idea/
+.DS_Store
+.worktrees/
+.playwright-mcp/
+.superpowers/
+
+# Test-only downloads and local fixtures
+src/backend/tests/_pkhex/
+pokemon-saves/
+
+# Where `scripts/sync_data.py pull` last copied data from
+.data-source
+
+# >>> private data (generated from private-data.txt by scripts/sync_data.py gitignore) >>>
+/src/data/Gen*/**
+/src/data/rom_hacks/*/trainers/**
+/src/data/rom_hacks/*/locations/**
+/src/data/rom_hacks/*/species/**
+/src/data/rom_hacks/*/source/**
+/src/backend/data/trainer_routes/**
+/src/backend/data/location_crosswalk/**
+/src/backend/tests/data/route_names_*.json
+/scripts/route_map/location_lists.json
+/scripts/route_map/mock/lists.json
+/src/frontend/public/route-maps/**
+/src/frontend/public/map-data/**
+/src/frontend/guide-data/**
+/scripts/_*_audit/**
+/scripts/data/**
+/src/backend/scrape/trainer_data/**
+/src/data/sprites/**
+/src/data/badges/**
+/src/backend/assets/**
+/src/frontend/public/images/games/**
+/scripts/*_to_prod.py
+/scripts/verify_romhack_prod.py
+/src/backend/migrate_*.py
+# <<< private data <<<

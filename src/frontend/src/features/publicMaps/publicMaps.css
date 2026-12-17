@@ -1,0 +1,599 @@
+/* Public /maps pages. Colours and type come from the app's tokens; the map itself is routeMap.css. */
+.public-maps {
+  background: var(--color-bg-light);
+  min-height: 100vh;
+}
+.public-maps-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 24px 48px;
+  box-sizing: border-box;
+}
+.public-maps-narrow {
+  max-width: 800px;
+}
+.public-maps h1 {
+  font-family: var(--font-pokemon);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  margin: 0 0 8px;
+}
+.public-maps h2.public-maps-h2 {
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  margin: 32px 0 12px;
+}
+.public-maps-intro {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin: 0 0 16px;
+  max-width: 640px;
+}
+.public-maps-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  columns: 3 220px;
+  column-gap: 24px;
+}
+.public-maps-links li {
+  break-inside: avoid;
+  padding: 3px 0;
+}
+.public-maps a.public-maps-link,
+.public-maps-links a {
+  color: var(--color-purple);
+}
+.public-maps-cta {
+  margin-top: 40px;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+.public-maps-cta p {
+  margin: 0;
+  flex: 1 1 280px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+}
+.public-maps-cta .btn {
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .public-maps-main {
+    padding: 4px 16px 40px;
+  }
+}
+
+/* Place page: encounter table (one card per row under 600px) */
+.public-enc-area {
+  margin-top: 24px;
+}
+.public-enc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: var(--color-text-primary);
+}
+.public-enc-table caption {
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 8px 0 10px;
+}
+.public-enc-table th,
+.public-enc-table td {
+  text-align: left;
+  padding: 6px 10px 6px 0;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+.public-enc-table thead th {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+.public-enc-mon {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.public-enc-mon img {
+  width: 40px;
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 6px;
+  image-rendering: pixelated;
+}
+.public-enc-mon .place-row-tag {
+  margin-left: 6px;
+}
+.public-enc-name {
+  text-transform: capitalize;
+}
+.public-enc-method {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+/* The whole row is pressable (it asks the visitor to make an account), as rows are on a run's map */
+.public-enc-row {
+  position: relative;
+  transition: background-color 150ms ease;
+}
+.public-enc-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+  appearance: none;
+}
+.public-enc-hit:hover {
+  border: 0;
+}
+.public-enc-hit:focus-visible {
+  outline: 2px solid var(--color-pokemon-primary);
+  outline-offset: -2px;
+}
+.public-enc-table thead th:first-child,
+.public-enc-row > th:first-child {
+  padding-left: 8px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .public-enc-row:hover {
+    background: color-mix(in srgb, var(--color-pokemon-primary) 8%, transparent);
+  }
+}
+.public-enc-logall {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12px;
+  text-decoration: none;
+  flex: none;
+}
+@media (max-width: 600px) {
+  .public-enc-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .public-enc-table caption {
+    display: block;
+    width: 100%;
+  }
+  .public-enc-table,
+  .public-enc-table tbody,
+  .public-enc-table tr,
+  .public-enc-table th,
+  .public-enc-table td {
+    display: block;
+  }
+  .public-enc-table tr {
+    position: relative;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .public-enc-table th,
+  .public-enc-table td {
+    border: 0;
+    padding: 2px 0;
+  }
+  .public-enc-table td[data-label]::before {
+    content: attr(data-label) ': ';
+    color: var(--color-text-secondary);
+    font-size: 0.8rem;
+  }
+  .public-enc-mon {
+    white-space: normal;
+  }
+}
+
+/* Small map on a place page */
+.public-place-minimap {
+  max-width: 640px;
+}
+
+/* Previous / next / back */
+.public-story {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+.public-story a {
+  color: var(--color-purple);
+}
+
+/* Way back (above the h1) */
+.public-back {
+  /* colours, border and hover come from the app's .btn .btn-outline; only the size is compact here */
+  gap: 6px;
+  margin: 12px 0 16px;
+  padding: 8px 14px 8px 10px;
+  font-size: 0.85rem;
+}
+.public-back svg {
+  flex: none;
+}
+.public-back:focus-visible {
+  outline: 2px solid var(--color-pokemon-primary);
+  outline-offset: 2px;
+}
+
+/* Generation / region badges (as on the guide cards) */
+.public-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.public-badge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+}
+.public-badge-gen {
+  font-weight: 700;
+  background: var(--color-pokemon-primary);
+  border-color: var(--color-pokemon-primary);
+  color: #fff;
+}
+
+/* Map page heading */
+.public-map-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.public-map-head h1 {
+  margin-bottom: 6px;
+}
+.public-map-head-art {
+  width: auto;
+  height: 64px;
+  max-width: 96px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  flex: none;
+}
+
+/* Version picker: one box-art button per version */
+.public-versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 4px 0 20px;
+}
+.public-version {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 6px 16px 6px 6px;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-bg-card);
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease, transform 120ms ease;
+}
+.public-version img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 6px;
+  filter: grayscale(0.6);
+  opacity: 0.7;
+  transition: filter 150ms ease, opacity 150ms ease;
+}
+.public-version[aria-pressed='true'] {
+  border-color: var(--color-pokemon-primary);
+  background: color-mix(in srgb, var(--color-pokemon-primary) 10%, var(--color-bg-card));
+  color: var(--color-text-primary);
+  box-shadow: 0 2px 10px rgba(147, 51, 234, 0.2);
+}
+.public-version[aria-pressed='true'] img {
+  filter: none;
+  opacity: 1;
+}
+.public-version:active {
+  transform: scale(0.97);
+}
+.public-version:focus-visible {
+  outline: 2px solid var(--color-pokemon-primary);
+  outline-offset: 2px;
+}
+
+/* /maps index: a card per game, like /guides */
+.public-maps-index-main {
+  max-width: 1000px;
+}
+.public-maps-hero {
+  text-align: center;
+  padding: 32px 0 8px;
+}
+.public-maps-hero .public-maps-intro {
+  margin: 0 auto 8px;
+  max-width: 560px;
+}
+.public-map-grid {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+.public-map-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg, 12px);
+  background: var(--color-bg-card);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.public-map-card:focus-visible {
+  outline: 2px solid var(--color-pokemon-primary);
+  outline-offset: 2px;
+}
+.public-map-card-art {
+  position: relative;
+  border-bottom: 1px solid var(--color-border);
+}
+.public-map-preview {
+  aspect-ratio: 16 / 10;
+  background: var(--rm-sea);
+  overflow: hidden;
+}
+.public-map-preview svg {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.public-map-card-covers {
+  position: absolute;
+  left: 10px;
+  bottom: -18px;
+  display: flex;
+  gap: 6px;
+}
+.public-map-card-covers img {
+  height: 56px;
+  width: auto;
+  max-width: 56px;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px var(--color-bg-card), 0 4px 10px rgba(20, 12, 40, 0.25);
+  background: var(--color-bg-card);
+}
+.public-map-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 28px 14px 14px;
+}
+.public-maps .public-map-card-body h2 {
+  font-family: var(--font-pokemon);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .public-version:hover {
+    border-color: var(--color-pokemon-primary);
+    color: var(--color-text-primary);
+  }
+  .public-version:hover img {
+    filter: none;
+    opacity: 1;
+  }
+  .public-map-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(147, 51, 234, 0.25);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .public-map-card,
+  .public-version {
+    transition: none;
+  }
+  .public-map-card:hover {
+    transform: none;
+  }
+}
+.public-enc-table .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .public-map-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .public-map-card-covers img {
+    height: 44px;
+    max-width: 44px;
+  }
+  .public-map-card-body {
+    padding: 24px 10px 12px;
+  }
+}
+
+/* Public maps carry no run status, so the list markers stay quiet: a tinted number tag for towns and a small
+   neutral dot for everything else, instead of the run map's white status chips. */
+.public-maps .loc-num {
+  border: 0;
+  background: color-mix(in srgb, var(--color-text-secondary) 14%, transparent);
+  color: var(--color-text-secondary);
+}
+.public-maps .loc-dot {
+  width: 6px;
+  height: 6px;
+  margin: 0 10px;
+  border: 0;
+  background: color-mix(in srgb, var(--color-text-secondary) 55%, transparent);
+}
+.public-maps .loc-btn[aria-current='true'] .loc-num {
+  background: color-mix(in srgb, var(--rm-accent) 18%, transparent);
+  color: var(--color-text-primary);
+}
+.public-maps .loc-btn[aria-current='true'] .loc-dot {
+  background: var(--rm-accent);
+}
+
+/* The public key always has the same 12 entries, so lay them on a grid that divides them evenly, and end it where
+   the map ends (the place panel's column is 340px plus the 14px gap). 6 + 6 when the map is wide, 4 + 4 + 4 or
+   3 x 4 as it narrows, pairs on phones (where the key is behind its toggle). */
+.public-maps .route-map-key {
+  display: grid;
+  grid-template-columns: max-content repeat(6, max-content);
+  gap: 8px 20px;
+  justify-content: space-between;
+  margin-right: 354px;
+}
+.public-maps .route-map-key-title {
+  grid-row: span 2;
+  align-self: center;
+}
+@media (max-width: 1200px) {
+  .public-maps .route-map-key {
+    grid-template-columns: max-content repeat(4, max-content);
+  }
+  .public-maps .route-map-key-title {
+    grid-row: span 3;
+  }
+}
+@media (max-width: 1020px) {
+  .public-maps .route-map-key {
+    grid-template-columns: max-content repeat(3, max-content);
+  }
+  .public-maps .route-map-key-title {
+    grid-row: span 4;
+  }
+}
+@media (max-width: 900px) {
+  /* the panel drops below the map here, so the key runs the full width again */
+  .public-maps .route-map-key {
+    margin-right: 0;
+    grid-template-columns: max-content repeat(4, max-content);
+    justify-content: start;
+  }
+  .public-maps .route-map-key-title {
+    grid-row: span 3;
+  }
+}
+@media (max-width: 760px) {
+  .public-maps .route-map-key {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 16px;
+  }
+  .public-maps .route-map-key-title {
+    grid-row: auto;
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* "Make an account?" dialog for the Log actions */
+.public-signup {
+  width: 100%;
+  max-width: 400px;
+  padding: 24px;
+  text-align: center;
+  animation: public-signup-in 200ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.public-signup-overlay {
+  animation: public-signup-fade 200ms ease;
+}
+@keyframes public-signup-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+@keyframes public-signup-fade {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .public-signup {
+    animation-name: public-signup-fade;
+  }
+}
+.public-signup-sprite {
+  display: block;
+  margin: -8px auto 4px;
+  image-rendering: pixelated;
+}
+.public-signup-title {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+}
+.public-signup-name {
+  text-transform: capitalize;
+}
+.public-signup-body {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+.public-signup-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.public-signup-btn {
+  flex: 1;
+  font-size: 0.9rem;
+  padding: 10px 16px;
+  text-decoration: none;
+}
+.public-signup-btn:focus-visible {
+  outline: 2px solid var(--color-pokemon-primary);
+  outline-offset: 2px;
+}
+.public-signup-alt {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+}
+.public-signup-alt a {
+  color: var(--color-pokemon-primary);
+  font-weight: 600;
+}

@@ -1,0 +1,9960 @@
+{
+ "mapId": "gold-silver",
+ "title": "Gold & Silver",
+ "group": "Gen II",
+ "guide": "/guides/gold-silver",
+ "norates": false,
+ "versions": [
+  {
+   "name": "gold",
+   "label": "Gold"
+  },
+  {
+   "name": "silver",
+   "label": "Silver"
+  }
+ ],
+ "generatedAt": "2026-12-01",
+ "families": {
+  "abra": "abra",
+  "aerodactyl": "aerodactyl",
+  "aipom": "aipom",
+  "arbok": "ekans",
+  "ariados": "spinarak",
+  "beedrill": "weedle",
+  "bellsprout": "bellsprout",
+  "butterfree": "caterpie",
+  "caterpie": "caterpie",
+  "chansey": "happiny",
+  "chikorita": "chikorita",
+  "chinchou": "chinchou",
+  "clefairy": "cleffa",
+  "corsola": "corsola",
+  "cubone": "cubone",
+  "cyndaquil": "cyndaquil",
+  "delibird": "delibird",
+  "diglett": "diglett",
+  "ditto": "ditto",
+  "dodrio": "doduo",
+  "doduo": "doduo",
+  "donphan": "phanpy",
+  "dragonair": "dratini",
+  "dratini": "dratini",
+  "drowzee": "drowzee",
+  "dugtrio": "diglett",
+  "dunsparce": "dunsparce",
+  "eevee": "eevee",
+  "ekans": "ekans",
+  "electabuzz": "elekid",
+  "electrode": "voltorb",
+  "exeggcute": "exeggcute",
+  "farfetchd": "farfetchd",
+  "fearow": "spearow",
+  "flaaffy": "mareep",
+  "furret": "sentret",
+  "gastly": "gastly",
+  "geodude": "geodude",
+  "girafarig": "girafarig",
+  "gligar": "gligar",
+  "gloom": "oddish",
+  "golbat": "zubat",
+  "goldeen": "goldeen",
+  "golduck": "psyduck",
+  "graveler": "geodude",
+  "grimer": "grimer",
+  "growlithe": "growlithe",
+  "gyarados": "magikarp",
+  "haunter": "gastly",
+  "heracross": "heracross",
+  "ho-oh": "ho-oh",
+  "hoothoot": "hoothoot",
+  "hoppip": "hoppip",
+  "horsea": "horsea",
+  "houndour": "houndour",
+  "hypno": "drowzee",
+  "jigglypuff": "igglybuff",
+  "jynx": "smoochum",
+  "kadabra": "abra",
+  "kakuna": "weedle",
+  "kangaskhan": "kangaskhan",
+  "kingler": "krabby",
+  "koffing": "koffing",
+  "krabby": "krabby",
+  "lanturn": "chinchou",
+  "lapras": "lapras",
+  "larvitar": "larvitar",
+  "ledian": "ledyba",
+  "ledyba": "ledyba",
+  "lickitung": "lickitung",
+  "lugia": "lugia",
+  "machoke": "machop",
+  "machop": "machop",
+  "magikarp": "magikarp",
+  "magmar": "magby",
+  "magnemite": "magnemite",
+  "mankey": "mankey",
+  "mantine": "mantyke",
+  "mareep": "mareep",
+  "marill": "azurill",
+  "marowak": "cubone",
+  "meowth": "meowth",
+  "metapod": "caterpie",
+  "miltank": "miltank",
+  "misdreavus": "misdreavus",
+  "mr-mime": "mime-jr",
+  "muk": "grimer",
+  "murkrow": "murkrow",
+  "natu": "natu",
+  "nidoran-f": "nidoran-f",
+  "nidoran-m": "nidoran-m",
+  "nidorina": "nidoran-f",
+  "nidorino": "nidoran-m",
+  "noctowl": "hoothoot",
+  "oddish": "oddish",
+  "onix": "onix",
+  "paras": "paras",
+  "persian": "meowth",
+  "phanpy": "phanpy",
+  "pidgeotto": "pidgey",
+  "pidgey": "pidgey",
+  "pikachu": "pichu",
+  "pineco": "pineco",
+  "poliwag": "poliwag",
+  "poliwhirl": "poliwag",
+  "ponyta": "ponyta",
+  "porygon": "porygon",
+  "primeape": "mankey",
+  "psyduck": "psyduck",
+  "quagsire": "wooper",
+  "qwilfish": "qwilfish",
+  "rapidash": "ponyta",
+  "raticate": "rattata",
+  "rattata": "rattata",
+  "remoraid": "remoraid",
+  "rhydon": "rhyhorn",
+  "rhyhorn": "rhyhorn",
+  "sandshrew": "sandshrew",
+  "sandslash": "sandshrew",
+  "seadra": "horsea",
+  "seaking": "goldeen",
+  "seel": "seel",
+  "sentret": "sentret",
+  "shellder": "shellder",
+  "shuckle": "shuckle",
+  "skarmory": "skarmory",
+  "skiploom": "hoppip",
+  "slowbro": "slowpoke",
+  "slowpoke": "slowpoke",
+  "slugma": "slugma",
+  "smeargle": "smeargle",
+  "sneasel": "sneasel",
+  "snorlax": "munchlax",
+  "snubbull": "snubbull",
+  "spearow": "spearow",
+  "spinarak": "spinarak",
+  "stantler": "stantler",
+  "staryu": "staryu",
+  "sudowoodo": "bonsly",
+  "sunkern": "sunkern",
+  "swinub": "swinub",
+  "tangela": "tangela",
+  "tauros": "tauros",
+  "teddiursa": "teddiursa",
+  "tentacool": "tentacool",
+  "tentacruel": "tentacool",
+  "togepi": "togepi",
+  "totodile": "totodile",
+  "tyrogue": "tyrogue",
+  "unown": "unown",
+  "ursaring": "teddiursa",
+  "venomoth": "venonat",
+  "venonat": "venonat",
+  "voltorb": "voltorb",
+  "vulpix": "vulpix",
+  "weedle": "weedle",
+  "weepinbell": "bellsprout",
+  "wobbuffet": "wynaut",
+  "wooper": "wooper",
+  "yanma": "yanma",
+  "zubat": "zubat"
+ },
+ "places": [
+  {
+   "slug": "new-bark-town",
+   "name": "new-bark-town",
+   "label": "New Bark Town",
+   "order": 0,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "new-bark-town",
+     "label": "New Bark Town",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "chikorita"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cyndaquil"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "totodile"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellder"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "chinchou"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lanturn"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "chikorita"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cyndaquil"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "totodile"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellder"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "chinchou"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lanturn"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "johto-route-29",
+   "name": "johto-route-29",
+   "label": "Route 29",
+   "order": 1,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-29",
+     "label": "Johto Route 29",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 55,
+           "time-day": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 5,
+           "time-day": 5,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sentret"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 55,
+           "time-day": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 5,
+           "time-day": 5,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sentret"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "johto-route-46",
+   "name": "johto-route-46",
+   "label": "Route 46",
+   "order": 2,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-46",
+     "label": "Johto Route 46",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20,
+           "time-night": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 40,
+           "time-night": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jigglypuff"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20,
+           "time-night": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 40,
+           "time-night": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jigglypuff"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cherrygrove-city",
+   "name": "cherrygrove-city",
+   "label": "Cherrygrove City",
+   "order": 3,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "cherrygrove-city",
+     "label": "Cherrygrove City",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "staryu"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corsola"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 180
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "staryu"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corsola"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "johto-route-30",
+   "name": "johto-route-30",
+   "label": "Route 30",
+   "order": 4,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-30",
+     "label": "Johto Route 30",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 50,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spinarak"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 50,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "ledyba"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "mr-pokemons-house",
+   "name": "mr-pokémons-house",
+   "label": "Mr. Pokémon's House",
+   "order": 5,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "professor-elms-lab",
+   "name": "professor-elms-lab",
+   "label": "Professor Elms Lab",
+   "order": 6,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "johto-route-31",
+   "name": "johto-route-31",
+   "label": "Route 31",
+   "order": 7,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-31",
+     "label": "Johto Route 31",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bellsprout"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spinarak"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 15,
+           "time-day": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bellsprout"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "ledyba"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "violet-city",
+   "name": "violet-city",
+   "label": "Violet City",
+   "order": 8,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "violet-city",
+     "label": "Violet City",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "togepi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift-egg",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "togepi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "gift-egg",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "violet-city-southwest-house",
+     "label": "Violet City Southwest House",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sprout-tower",
+   "name": "sprout-tower",
+   "label": "Sprout Tower",
+   "order": 9,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sprout-tower-2f",
+     "label": "Sprout Tower 2F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 100,
+           "time-day": 100,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastly"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 100,
+           "time-day": 100,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastly"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "sprout-tower-3f",
+     "label": "Sprout Tower 3F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 100,
+           "time-day": 100,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastly"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 100,
+           "time-day": 100,
+           "time-night": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastly"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "violet-gym",
+   "name": "violet-gym",
+   "label": "Violet Gym",
+   "order": 10,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "johto-route-32",
+   "name": "johto-route-32",
+   "label": "Route 32",
+   "order": 11,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-32",
+     "label": "Johto Route 32",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 40,
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 1,
+           "time-night": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 4,
+           "time-night": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": true,
+          "special_condition": "swarm"
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": true,
+          "special_condition": "swarm"
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bellsprout"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 30,
+           "time-night": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mareep"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20,
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoppip"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "ekans"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 1,
+           "time-night": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 4,
+           "time-night": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "qwilfish"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": true,
+          "special_condition": "swarm"
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": true,
+          "special_condition": "swarm"
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 110
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 5,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bellsprout"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 30,
+           "time-night": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mareep"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20,
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoppip"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ruins-of-alph",
+   "name": "ruins-of-alph",
+   "label": "Ruins of Alph",
+   "order": 12,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "ruins-of-alph-interior-a",
+     "label": "Ruins Of Alph Interior A",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ruins-of-alph-interior-b",
+     "label": "Ruins Of Alph Interior B",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ruins-of-alph-interior-c",
+     "label": "Ruins Of Alph Interior C",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ruins-of-alph-interior-d",
+     "label": "Ruins Of Alph Interior D",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "unown"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "ruins-of-alph-outside",
+     "label": "Ruins Of Alph Outside",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "natu"
+        },
+        {
+         "min_level": 18
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "smeargle"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "natu"
+        },
+        {
+         "min_level": 18
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "smeargle"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "union-cave",
+   "name": "union-cave",
+   "label": "Union Cave",
+   "order": 13,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "union-cave-1f",
+     "label": "Union Cave 1F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sandshrew"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "union-cave-b1f",
+     "label": "Union Cave B1F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sandshrew"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wooper"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "union-cave-b2f",
+     "label": "Union Cave B2F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "staryu"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lapras"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "static",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corsola"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 21
+        },
+        {
+         "max_level": 21
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "raticate"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 23
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 180
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 19
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "staryu"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lapras"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "static",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "quagsire"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corsola"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 21
+        },
+        {
+         "max_level": 21
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "raticate"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 22
+        },
+        {
+         "max_level": 22
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 23
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "johto-route-33",
+   "name": "johto-route-33",
+   "label": "Route 33",
+   "order": 14,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "johto-route-33",
+     "label": "Johto Route 33",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 5,
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 40,
+           "time-day": 45,
+           "time-night": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoppip"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 5,
+           "time-night": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 15,
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 20,
+           "time-day": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoppip"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 35,
+           "time-day": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "ekans"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "azalea-town",
+   "name": "azalea-town",
+   "label": "Azalea Town",
+   "order": 15,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "azalea-town",
+     "label": "Azalea Town",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "butterfree"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "exeggcute"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "beedrill"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "exeggcute"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-low",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-normal",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "headbutt-high",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "slowpoke-well",
+   "name": "slowpoke-well",
+   "label": "Slowpoke Well",
+   "order": 16,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "slowpoke-well-1f",
+     "label": "Slowpoke Well 1F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "slowpoke-well-b1f",
+     "label": "Slowpoke Well B1F",
+     "encounters": {
+      "gold": [
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 19
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowbro"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 23
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "gold"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "silver": [
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 85
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 19
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 80
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowbro"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 24
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 23
+        },
+        {
+         "max_level": 23
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 40
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "silver"
+        },
+        {
+         "region_name": "johto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "azalea-gym",
+   "name": "azalea-gym",
+   "label": "Azalea Gym",
+   "order": 17,
+   "hasWild": false,
+   "areas": []
+  }
+ ]
+}

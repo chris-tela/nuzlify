@@ -1,0 +1,36 @@
+{
+  "game": "Pokemon Heart & Soul",
+  "display_name": "Heart & Soul",
+  "cover_art": "heart-and-soul.webp",
+  "slug": "heart-and-soul",
+  "version": "2.0.1",
+  "base_game": "Pokemon Emerald (pokeemerald-expansion)",
+  "region": "Johto & Kanto",
+  "generation_id": 11,
+  "region_id": 12,
+  "version_id": 101,
+  "starters": ["chikorita", "cyndaquil", "totodile"],
+  "species_generation": 9,
+  "difficulties": [],
+  "loader": {"default_nature": "Hardy", "fill_missing_ability": true, "trainer_stats_generation": null},
+  "sources": {
+    "repository": "https://github.com/PokemonHnS-Development/pokehns-expansion/tree/8cb27a9fb01a0f80063c6285fa5805ae9c594329",
+    "documentation": "https://pokemonhns-development.github.io/pokehns-expansion-documentation/index.html",
+    "source_files": [
+      "src/data/wild_encounters.json",
+      "src/data/trainers_hns.party",
+      "data/maps/*_hns/{map.json,scripts.inc}",
+      "src/battle_setup.c (gRematchTable)",
+      "graphics/trainers/front_pics"
+    ]
+  },
+  "pipeline": [
+    "parsers/extract_repo_data.py --repo <checkout>",
+    "locations/LOCATIONS_ORDERED.py",
+    "parsers/parse_wild_encounters.py [--docs-json <scraped encounters>]",
+    "parsers/parse_special_encounters.py",
+    "parsers/parse_trainers.py",
+    "parsers/extract_sprites.py --repo <checkout> --title-art <title.png>",
+    "src/backend/populate_heart_and_soul.py"
+  ]
+}

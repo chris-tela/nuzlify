@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <polygon id="hb" points="0,-76 65.8,-38 65.8,38 0,76 -65.8,38 -65.8,-38"/>
+    <polygon id="hy" points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30"/>
+  </defs>
+  <g fill="#9B6B42">
+    <use href="#hb" transform="translate(256,262)"/>
+    <use href="#hb" transform="translate(387.6,262)"/>
+    <use href="#hb" transform="translate(321.8,148)"/>
+    <use href="#hb" transform="translate(190.2,148)"/>
+    <use href="#hb" transform="translate(124.4,262)"/>
+    <use href="#hb" transform="translate(190.2,376)"/>
+    <use href="#hb" transform="translate(321.8,376)"/>
+  </g>
+  <g fill="#F5CE5C">
+    <use href="#hy" transform="translate(256,262)"/>
+    <use href="#hy" transform="translate(387.6,262)"/>
+    <use href="#hy" transform="translate(321.8,148)"/>
+    <use href="#hy" transform="translate(190.2,148)"/>
+    <use href="#hy" transform="translate(124.4,262)"/>
+    <use href="#hy" transform="translate(190.2,376)"/>
+    <use href="#hy" transform="translate(321.8,376)"/>
+  </g>
+</svg>

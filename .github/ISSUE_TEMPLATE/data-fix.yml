@@ -1,0 +1,44 @@
+name: Data fix
+description: A trainer, route, encounter, gym or walkthrough detail is wrong or missing.
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most game data lives in a private repository, so data fixes come in as issues and a maintainer applies them.
+        The more exact you are, the faster it gets fixed.
+  - type: input
+    id: game
+    attributes:
+      label: Game or rom hack
+      placeholder: Platinum, Run & Bun 1.07, ...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of data?
+      options:
+        - Trainer team (Pokémon, levels, moves, items)
+        - Trainer location or order
+        - Gym or level cap
+        - Wild encounters
+        - Gift, trade or static encounter
+        - Walkthrough order of routes
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong?
+      description: Where you saw it (page and place), what it shows now, and what it should show.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link or reference that shows the right value, such as the hack's docs, Bulbapedia or a decomp file. A screenshot from your own game works too.
+    validations:
+      required: true

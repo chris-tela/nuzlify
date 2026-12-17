@@ -1,0 +1,2519 @@
+{
+ "mapId": "emerald",
+ "title": "Emerald",
+ "group": "Gen III",
+ "guide": "/guides/emerald",
+ "norates": false,
+ "versions": [
+  {
+   "name": "emerald",
+   "label": "Emerald"
+  }
+ ],
+ "generatedAt": "2026-12-01",
+ "families": {
+  "abra": "abra",
+  "absol": "absol",
+  "aipom": "aipom",
+  "altaria": "swablu",
+  "anorith": "anorith",
+  "aron": "aron",
+  "bagon": "bagon",
+  "baltoy": "baltoy",
+  "banette": "shuppet",
+  "barboach": "barboach",
+  "beldum": "beldum",
+  "cacnea": "cacnea",
+  "carvanha": "carvanha",
+  "cascoon": "wurmple",
+  "castform": "castform",
+  "chikorita": "chikorita",
+  "chimecho": "chingling",
+  "chinchou": "chinchou",
+  "clamperl": "clamperl",
+  "claydol": "baltoy",
+  "corphish": "corphish",
+  "corsola": "corsola",
+  "cyndaquil": "cyndaquil",
+  "ditto": "ditto",
+  "dodrio": "doduo",
+  "doduo": "doduo",
+  "duskull": "duskull",
+  "electrike": "electrike",
+  "electrode": "voltorb",
+  "feebas": "feebas",
+  "geodude": "geodude",
+  "girafarig": "girafarig",
+  "gligar": "gligar",
+  "gloom": "oddish",
+  "golbat": "zubat",
+  "goldeen": "goldeen",
+  "golduck": "psyduck",
+  "graveler": "geodude",
+  "grimer": "grimer",
+  "groudon": "groudon",
+  "gulpin": "gulpin",
+  "gyarados": "magikarp",
+  "hariyama": "makuhita",
+  "heracross": "heracross",
+  "hoothoot": "hoothoot",
+  "horsea": "horsea",
+  "houndour": "houndour",
+  "illumise": "illumise",
+  "jigglypuff": "igglybuff",
+  "kecleon": "kecleon",
+  "koffing": "koffing",
+  "kyogre": "kyogre",
+  "lairon": "aron",
+  "ledyba": "ledyba",
+  "lileep": "lileep",
+  "linoone": "zigzagoon",
+  "lombre": "lotad",
+  "lotad": "lotad",
+  "loudred": "whismur",
+  "luvdisc": "luvdisc",
+  "machop": "machop",
+  "magikarp": "magikarp",
+  "magnemite": "magnemite",
+  "magneton": "magnemite",
+  "makuhita": "makuhita",
+  "manectric": "electrike",
+  "mareep": "mareep",
+  "marill": "azurill",
+  "mawile": "mawile",
+  "meowth": "meowth",
+  "mightyena": "poochyena",
+  "miltank": "miltank",
+  "minun": "minun",
+  "mudkip": "mudkip",
+  "natu": "natu",
+  "nincada": "nincada",
+  "nosepass": "nosepass",
+  "numel": "numel",
+  "nuzleaf": "seedot",
+  "octillery": "remoraid",
+  "oddish": "oddish",
+  "pelipper": "wingull",
+  "phanpy": "phanpy",
+  "pikachu": "pichu",
+  "pineco": "pineco",
+  "pinsir": "pinsir",
+  "plusle": "plusle",
+  "poochyena": "poochyena",
+  "psyduck": "psyduck",
+  "quagsire": "wooper",
+  "ralts": "ralts",
+  "rayquaza": "rayquaza",
+  "regice": "regice",
+  "regirock": "regirock",
+  "registeel": "registeel",
+  "relicanth": "relicanth",
+  "remoraid": "remoraid",
+  "rhyhorn": "rhyhorn",
+  "sableye": "sableye",
+  "sandshrew": "sandshrew",
+  "seaking": "goldeen",
+  "seedot": "seedot",
+  "seviper": "seviper",
+  "sharpedo": "carvanha",
+  "shroomish": "shroomish",
+  "shuckle": "shuckle",
+  "shuppet": "shuppet",
+  "silcoon": "wurmple",
+  "skarmory": "skarmory",
+  "skitty": "skitty",
+  "slakoth": "slakoth",
+  "slugma": "slugma",
+  "snorunt": "snorunt",
+  "snubbull": "snubbull",
+  "solrock": "solrock",
+  "spheal": "spheal",
+  "spinarak": "spinarak",
+  "spinda": "spinda",
+  "spoink": "spoink",
+  "stantler": "stantler",
+  "staryu": "staryu",
+  "sudowoodo": "bonsly",
+  "sunkern": "sunkern",
+  "swablu": "swablu",
+  "swellow": "taillow",
+  "taillow": "taillow",
+  "teddiursa": "teddiursa",
+  "tentacool": "tentacool",
+  "tentacruel": "tentacool",
+  "torchic": "torchic",
+  "torkoal": "torkoal",
+  "totodile": "totodile",
+  "trapinch": "trapinch",
+  "treecko": "treecko",
+  "tropius": "tropius",
+  "volbeat": "volbeat",
+  "voltorb": "voltorb",
+  "vulpix": "vulpix",
+  "wailmer": "wailmer",
+  "wailord": "wailmer",
+  "whiscash": "barboach",
+  "whismur": "whismur",
+  "wingull": "wingull",
+  "wobbuffet": "wynaut",
+  "wooper": "wooper",
+  "wurmple": "wurmple",
+  "wynaut": "wynaut",
+  "xatu": "natu",
+  "zigzagoon": "zigzagoon",
+  "zubat": "zubat"
+ },
+ "places": [
+  {
+   "slug": "littleroot-town",
+   "name": "littleroot-town",
+   "label": "Littleroot Town",
+   "order": 0,
+   "hasWild": false,
+   "areas": [
+    {
+     "name": "littleroot-town",
+     "label": "Littleroot Town",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "chikorita"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cyndaquil"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "totodile"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hoenn-route-101",
+   "name": "hoenn-route-101",
+   "label": "Route 101",
+   "order": 1,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-101",
+     "label": "Hoenn Route 101",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zigzagoon"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "treecko"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "torchic"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mudkip"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oldale-town",
+   "name": "oldale-town",
+   "label": "Oldale Town",
+   "order": 2,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "hoenn-route-103",
+   "name": "hoenn-route-103",
+   "label": "Route 103",
+   "order": 3,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-103",
+     "label": "Hoenn Route 103",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wingull"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zigzagoon"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wailmer"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pelipper"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sharpedo"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hoenn-route-102",
+   "name": "hoenn-route-102",
+   "label": "Route 102",
+   "order": 4,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-102",
+     "label": "Hoenn Route 102",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zigzagoon"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lotad"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "ralts"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 99
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corphish"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "petalburg-city",
+   "name": "petalburg-city",
+   "label": "Petalburg City",
+   "order": 5,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "petalburg-city",
+     "label": "Petalburg City",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "corphish"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hoenn-route-104",
+   "name": "hoenn-route-104",
+   "label": "Route 104",
+   "order": 6,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-104",
+     "label": "Hoenn Route 104",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "wingull"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 95
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "marill"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "taillow"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pelipper"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "petalburg-woods",
+   "name": "petalburg-woods",
+   "label": "Petalburg Woods",
+   "order": 7,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "petalburg-woods",
+     "label": "Petalburg Woods",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "silcoon"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cascoon"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "taillow"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shroomish"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slakoth"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rustboro-city",
+   "name": "rustboro-city",
+   "label": "Rustboro City",
+   "order": 8,
+   "hasWild": false,
+   "areas": [
+    {
+     "name": "rustboro-city",
+     "label": "Rustboro City",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lileep"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "anorith"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rustboro-gym",
+   "name": "rustboro-gym",
+   "label": "Rustboro Gym",
+   "order": 9,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "hoenn-route-116",
+   "name": "hoenn-route-116",
+   "label": "Route 116",
+   "order": 10,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-116",
+     "label": "Hoenn Route 116",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "poochyena"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 28
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "taillow"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nincada"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "whismur"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "abra"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "skitty"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 2
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rusturf-tunnel",
+   "name": "rusturf-tunnel",
+   "label": "Rusturf Tunnel",
+   "order": 11,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "rusturf-tunnel",
+     "label": "Rusturf Tunnel",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "whismur"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hoenn-route-105",
+   "name": "hoenn-route-105",
+   "label": "Route 105",
+   "order": 12,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-105",
+     "label": "Hoenn Route 105",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wingull"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wailmer"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pelipper"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "hoenn-route-106",
+   "name": "hoenn-route-106",
+   "label": "Route 106",
+   "order": 13,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "hoenn-route-106",
+     "label": "Hoenn Route 106",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wingull"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wailmer"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pelipper"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dewford-town",
+   "name": "dewford-town",
+   "label": "Dewford Town",
+   "order": 14,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "dewford-town",
+     "label": "Dewford Town",
+     "encounters": {
+      "emerald": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 70
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wingull"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wailmer"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 45
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pelipper"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "emerald"
+        },
+        {
+         "region_name": "hoenn"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dewford-gym",
+   "name": "dewford-gym",
+   "label": "Dewford Gym",
+   "order": 15,
+   "hasWild": false,
+   "areas": []
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/meta.schema.json",
+  "title": "Rom hack metadata (meta.json)",
+  "description": "Describes one rom hack: what it is, where its data comes from, how to build it, and how the app shows it (name, starters, mechanics generation, level caps, cover art). Public; lives at src/data/rom_hacks/<folder>/meta.json. The backend (src/backend/romhack_meta.py) and the frontend (src/frontend/src/utils/romhackMeta.ts) read it, so a hack needs no registration anywhere else.",
+  "type": "object",
+  "required": [
+    "game",
+    "version",
+    "base_game",
+    "region",
+    "species_generation"
+  ],
+  "properties": {
+    "game": {
+      "type": "string",
+      "description": "Display name, e.g. \"Pokemon Run & Bun\"."
+    },
+    "display_name": {
+      "type": "string",
+      "description": "Short name the app shows, e.g. \"Run & Bun\". Default: the slug in title case (\"emerald-kaizo\" -> \"Emerald Kaizo\"). Needed only when that's wrong, e.g. for an \"&\"."
+    },
+    "display_names": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "For hacks with two slugs: slug -> short name. Overrides display_name."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Game slug used in URLs and the database (game_name). Hacks with two versions use slugs instead."
+    },
+    "slugs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "minItems": 1
+    },
+    "version": {
+      "type": "string",
+      "description": "Hack version the data was taken from."
+    },
+    "base_game": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "region_name": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Lower-case region key stored on the version rows. Default: the first word of region, lower case (\"Johto & Kanto\" -> \"johto\")."
+    },
+    "generation_id": {
+      "type": "integer",
+      "description": "Row id in the generation table. Assigned by a maintainer when the hack is wired in."
+    },
+    "region_id": {
+      "type": "integer"
+    },
+    "version_id": {
+      "type": "integer",
+      "description": "Row id in the version table. Assigned by a maintainer."
+    },
+    "version_ids": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "description": "For hacks with two slugs: slug -> version row id. Assigned by a maintainer."
+    },
+    "species_generation": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9,
+      "description": "The generation whose battle mechanics and species data the hack uses (types, base stats, physical/special split, damage calc). Not the base ROM's generation: a Gen 3 decomp hack on Gen 8 mechanics is 8."
+    },
+    "starters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Starter slugs, offered when a run starts. Same slugs as lookup_name."
+    },
+    "difficulties": {
+      "type": "array"
+    },
+    "level_caps": {
+      "type": "array",
+      "description": "The hack's official level caps, in story order. Use the object form so the trainer pages can show each cap on its fight; the older [label, cap] pairs are still accepted but only documented.",
+      "items": {
+        "oneOf": [
+          {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          {
+            "type": "object",
+            "required": [
+              "boss",
+              "trainer_name",
+              "location",
+              "battle_order",
+              "cap"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "boss": {
+                "type": "string",
+                "description": "Label for the cap table, e.g. \"Leader Roxanne\"."
+              },
+              "trainer_name": {
+                "type": "string",
+                "description": "trainer_name of the capped fight in trainers.json."
+              },
+              "location": {
+                "type": "string",
+                "description": "location of the capped fight in trainers.json (as the source writes it)."
+              },
+              "battle_order": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "battle_order of the capped fight. For a fight with one team per starter, the last of them."
+              },
+              "cap": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100,
+                "description": "Highest level allowed for this fight."
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sources": {
+      "type": "object",
+      "description": "Where the data came from: links to the hack author's docs, sheets or repos, and the date you exported them."
+    },
+    "pipeline": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Scripts to run, in order, to rebuild the data from sources."
+    },
+    "cover_art": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      ],
+      "description": "File name of the box art in src/frontend/public/images/games/ (private art, not in this repository), or slug -> file name for two-slug hacks. Leave it out to show a neutral placeholder. Never commit the art itself."
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Species patches the player picks between, e.g. [\"complete\", \"classic\"]. With \"complete\", species/complete_overlay.json overrides types, abilities and base stats."
+    },
+    "default_variant": {
+      "type": "string"
+    },
+    "extra_species": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "lookup_name values that are not real species (props, dummy Pokémon) and that the validator should accept. They load with no stats."
+    },
+    "loader": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Options for src/backend/populate_romhack.py. Leave out to use the defaults.",
+      "properties": {
+        "default_nature": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Nature stored for trainer Pokémon with none. Default null (left blank)."
+        },
+        "fill_missing_ability": {
+          "type": "boolean",
+          "description": "Give trainer Pokémon with no ability their species' first ability. Default false."
+        },
+        "trainer_stats_generation": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 9,
+          "description": "Generation used for trainer Pokémon types and base stats. Default species_generation; null means the species' current data."
+        },
+        "add_trainer_locations": {
+          "type": "boolean",
+          "description": "Add an empty route row for each trainer location_key that has no encounters, so those trainers get a route. Default false."
+        }
+      }
+    }
+  },
+  "additionalProperties": true,
+  "anyOf": [
+    {
+      "required": [
+        "slug"
+      ]
+    },
+    {
+      "required": [
+        "slugs"
+      ]
+    },
+    {
+      "not": {
+        "required": [
+          "version_id"
+        ]
+      }
+    }
+  ]
+}

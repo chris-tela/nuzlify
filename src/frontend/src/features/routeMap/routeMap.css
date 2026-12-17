@@ -1,0 +1,427 @@
+/* Region map, ported from the map mock. Tokens are scoped to the map and prefixed --rm- so they never leak. */
+.route-map-frame,
+.route-map-scope {
+  --rm-card: #FAFAFE;
+  --rm-fg: #1A1A1A;
+  --rm-accent: #9333EA;
+  --rm-sea: #8FC3E6;
+  --rm-sea-deep: #78B2DA;
+  --rm-land: #B7D59C;
+  --rm-land-edge: #8FB477;
+  --rm-mountain: #B49A7A;
+  --rm-snow: #EEF2F6;
+  --rm-sand: #E7D7A4;
+  --rm-forest: #7FAE6A;
+  --rm-grid: rgba(20, 40, 60, 0.10);
+  --rm-ink: #2B2838;
+
+  --rm-st-caught: #2FA24F;
+  --rm-st-missed: #C85A5A;
+  --rm-st-seen: #F2C230;
+  --rm-st-unlogged: #FBFAF6;
+
+  --rm-k-cave: #8A5A3C;
+  --rm-k-lake: #2F7FC1;
+  --rm-k-forest: #2E7D4A;
+  --rm-k-landmark: #7A4FB8;
+  --rm-k-island: #16968A;
+  --rm-k-area: #D2781F;
+  --rm-victory: #C9A227; /* trophy gold: the road to the Pokémon League */
+
+  --rm-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+:root[data-theme="dark"] .route-map-frame,
+:root[data-theme="dark"] .route-map-scope {
+  --rm-card: #1F1C27;
+  --rm-fg: #EDEAF4;
+  --rm-accent: #B57BF5;
+  --rm-sea: #173A57;
+  --rm-sea-deep: #12304A;
+  --rm-land: #3D5A3A;
+  --rm-land-edge: #2F4A2D;
+  --rm-mountain: #6B5A47;
+  --rm-snow: #8C97A6;
+  --rm-sand: #7A6B45;
+  --rm-forest: #2F5230;
+  --rm-grid: rgba(255, 255, 255, 0.06);
+  --rm-ink: #0E0C13;
+  --rm-st-caught: #3FBF63;
+  --rm-st-missed: #E06E6E;
+  --rm-st-seen: #E9BD3A;
+  --rm-st-unlogged: #CFCADB;
+}
+
+.route-map-frame {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid var(--rm-ink);
+  background: var(--rm-sea);
+  box-shadow: 0 0 0 3px var(--rm-card), 0 8px 18px rgba(20, 12, 40, 0.14);
+}
+.route-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.route-map-frame.zoomed .route-map-svg { cursor: grab; }
+.route-map-frame.dragging .route-map-svg { cursor: grabbing; }
+
+.route-map-zoom { position: absolute; right: 8px; bottom: 8px; display: flex; gap: 6px; }
+.route-map-zoom-btn {
+  width: 36px; height: 36px; padding: 0; border-radius: 8px; border: 2px solid var(--rm-ink); background: var(--rm-card);
+  color: var(--rm-fg); cursor: pointer; display: grid; place-items: center;
+  transition: transform 160ms var(--rm-ease-out);
+}
+.route-map-zoom-btn:active { transform: scale(0.95); }
+
+.route-map-svg .terrain-sea { fill: var(--rm-sea); }
+.route-map-svg .terrain-land { fill: var(--rm-land); }
+.route-map-svg .terrain-edge { fill: var(--rm-land-edge); }
+.route-map-svg .terrain-mtn { fill: var(--rm-mountain); }
+.route-map-svg .terrain-snow { fill: var(--rm-snow); }
+.route-map-svg .terrain-sand { fill: var(--rm-sand); }
+.route-map-svg .terrain-forest { fill: var(--rm-forest); }
+.route-map-svg .terrain-lake { fill: var(--rm-sea-deep); }
+.route-map-svg .gridlines { stroke: var(--rm-grid); stroke-width: 0.03; }
+.route-map-svg .region-label {
+  font-family: 'Press Start 2P', monospace; font-size: 0.5px; fill: var(--rm-fg); opacity: 0.38;
+  letter-spacing: 0.04px; pointer-events: none;
+}
+
+/* faded places on the Town Map this game doesn't list */
+.route-map-svg .ghost { opacity: 0.38; pointer-events: none; }
+.route-map-svg .ghost polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.route-map-svg .ghost .outline { stroke: var(--rm-ink); }
+.route-map-svg .ghost .ink { stroke: var(--rm-card); }
+.route-map-svg .ghost .lane { stroke: var(--rm-sea); stroke-width: 0.1; }
+.route-map-svg .ghost-town { fill: var(--rm-card); stroke: var(--rm-ink); stroke-width: 0.12; }
+.route-map-svg .ghost-spot { fill: var(--rm-ink); }
+
+/* landmarks: fixed Town Map features this game doesn't track */
+.route-map-svg .landmark .lm-ink { fill: none; stroke: var(--rm-card); stroke-linecap: round; stroke-linejoin: round; }
+.route-map-svg .landmark .lm-ring { fill: var(--rm-card); stroke: var(--rm-ink); stroke-width: 0.1; }
+.route-map-svg .landmark .lm-body { fill: var(--rm-card); stroke: var(--rm-ink); stroke-width: 0.12; }
+.route-map-svg .landmark .lm-mark { font: 700 0.42px system-ui, sans-serif; fill: var(--rm-ink); pointer-events: none; }
+
+.route-map-svg .loc { cursor: pointer; outline: none; --glyph: #FFFFFF; }
+.route-map-svg .loc[data-status="caught"] { --c: var(--rm-st-caught); --ring: var(--rm-st-caught); }
+.route-map-svg .loc[data-status="missed"] { --c: var(--rm-st-missed); --ring: var(--rm-st-missed); }
+.route-map-svg .loc[data-status="seen"] { --c: var(--rm-st-seen); --ring: var(--rm-st-seen); }
+.route-map-svg .loc[data-status="unlogged"] { --c: var(--rm-st-unlogged); --ring: transparent; }
+.route-map-svg .loc .ink { stroke: var(--c); fill: none; stroke-linecap: round; stroke-linejoin: round; transition: stroke 160ms ease; }
+.route-map-svg .pass-ink { fill: none; stroke: var(--rm-victory); stroke-linecap: round; stroke-linejoin: round; }
+.route-map-svg .pass-dash { fill: none; stroke: #FFFFFF; opacity: 0.8; stroke-dasharray: 0.07 0.17; stroke-linecap: butt; pointer-events: none; }
+.route-map-svg .join { fill: var(--rm-card); stroke: var(--rm-ink); stroke-width: 0.09; }
+.route-map-svg .join.faint { opacity: 0.38; }
+.route-map-svg .casing { stroke: var(--rm-ink); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.route-map-svg .lane { stroke: var(--rm-sea-deep); fill: none; stroke-width: 0.13; stroke-dasharray: 0.3 0.24; stroke-linecap: butt; pointer-events: none; }
+.route-map-svg .loc[data-status="unlogged"] .lane { stroke: var(--rm-sea); }
+.route-map-svg .loc .body { fill: var(--c); stroke: var(--rm-ink); stroke-width: 0.12; transition: fill 160ms ease; }
+.route-map-svg .loc .badge { stroke: var(--rm-ink); stroke-width: 0.08; }
+.route-map-svg .loc .ring { fill: none; stroke: var(--ring); stroke-width: 0.16; transition: stroke 160ms ease; }
+.route-map-svg .loc .stub { stroke: var(--rm-ink); stroke-width: 0.08; fill: none; opacity: 0.4; stroke-linecap: round; }
+.route-map-svg .loc .stub.water { stroke-dasharray: 0.12 0.16; }
+.route-map-svg .loc .halo { fill: none; stroke: var(--rm-accent); opacity: 0; stroke-linecap: round; stroke-linejoin: round; }
+.route-map-svg .loc .hit { stroke: transparent; fill: none; stroke-width: 1.1; stroke-linecap: round; pointer-events: stroke; }
+.route-map-svg .loc .hit-area { fill: transparent; }
+.route-map-svg .loc.is-selected .halo,
+.route-map-svg .loc:focus-visible .halo { opacity: 0.9; }
+.route-map-svg .loc.is-hover .halo { opacity: 0.6; }
+@media (hover: hover) and (pointer: fine) {
+  .route-map-svg .loc:hover .halo { opacity: 0.45; }
+}
+.route-map-svg .town-num { font: 500 0.42px system-ui, sans-serif; fill: var(--rm-ink); pointer-events: none; font-variant-numeric: tabular-nums; }
+.route-map-svg .glyph-ink { fill: var(--glyph, var(--rm-ink)); }
+.route-map-svg .glyph-line { fill: none; stroke: var(--glyph, var(--rm-ink)); stroke-width: 0.2; stroke-linecap: round; stroke-linejoin: round; }
+
+.route-map-svg[data-focus] .loc,
+.route-map-svg[data-focus] .token { transition: opacity 150ms ease; }
+.route-map-svg[data-focus="caught"] .loc:not([data-status="caught"]),
+.route-map-svg[data-focus="missed"] .loc:not([data-status="missed"]),
+.route-map-svg[data-focus="seen"] .loc:not([data-status="seen"]),
+.route-map-svg[data-focus="unlogged"] .loc:not([data-status="unlogged"]) { opacity: 0.22; }
+.route-map-svg[data-focus]:not([data-focus="caught"]) .token { opacity: 0.2; }
+
+.route-map-svg .token { pointer-events: none; }
+.route-map-svg .token circle { fill: var(--rm-card); stroke-width: 0.13; stroke: var(--rm-st-caught); }
+
+@media (prefers-reduced-motion: reduce) {
+  .route-map-svg .loc .ink,
+  .route-map-svg .loc .body,
+  .route-map-svg .loc .ring,
+  .route-map-svg[data-focus] .loc,
+  .route-map-svg[data-focus] .token,
+  .route-map-zoom-btn { transition: none; }
+}
+
+/* Place panel: app surface tokens, map status colours */
+.place-panel {
+  background: var(--color-bg-card); color: var(--color-text-primary); border: 1px solid var(--color-border);
+  border-radius: 12px; padding: 16px; display: grid; gap: 14px; align-content: start; min-width: 0;
+}
+.place-panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.place-panel h2 { margin: 2px 0 0; font-family: var(--font-pokemon); font-size: 0.8rem; line-height: 1.5; text-wrap: balance; }
+.place-eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; font-weight: 600; color: var(--color-text-secondary); }
+.place-close {
+  flex: none; width: 36px; height: 36px; padding: 0; display: grid; place-items: center; border-radius: 8px;
+  border: 1px solid var(--color-border); background: transparent; color: var(--color-text-primary); cursor: pointer;
+  transition: transform 160ms var(--rm-ease-out), background-color 150ms ease;
+}
+.place-close svg { width: 14px; height: 14px; display: block; }
+.route-map-scope .place-close:hover { border-color: var(--color-border); }
+@media (hover: hover) and (pointer: fine) {
+  .place-close:hover { background: var(--color-bg-light); }
+}
+.place-close:active { transform: scale(0.95); }
+.place-section { display: grid; gap: 8px; padding-top: 12px; border-top: 1px solid var(--color-border); min-width: 0; }
+.place-section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
+.place-section h3 { margin: 0; font-size: 0.95rem; font-weight: 700; }
+.place-status-pill {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px 3px 5px; border-radius: 999px;
+  background: var(--color-bg-light); font-weight: 600; font-size: 12px; white-space: nowrap;
+}
+.place-status-sw { width: 11px; height: 11px; border-radius: 3px; border: 2px solid var(--rm-ink); background: var(--rm-st-unlogged); }
+.place-status-pill[data-status="caught"] .place-status-sw { background: var(--rm-st-caught); }
+.place-status-pill[data-status="missed"] .place-status-sw { background: var(--rm-st-missed); }
+.place-status-pill[data-status="seen"] .place-status-sw { background: var(--rm-st-seen); }
+.place-note { margin: 0; font-size: 13px; color: var(--color-text-secondary); }
+.place-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.place-row {
+  display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; background: var(--color-bg-light); min-width: 0;
+}
+.place-row-sprite { width: 48px; height: 48px; flex: none; object-fit: contain; image-rendering: pixelated; }
+.place-row-main { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.place-row-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.place-row-name { font-weight: 700; text-transform: capitalize; font-size: 14px; overflow-wrap: anywhere; }
+.place-row-level { font-size: 12px; color: var(--color-text-secondary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.place-row-methods { display: flex; flex-wrap: wrap; gap: 3px 10px; font-size: 12px; }
+.place-row-method { display: inline-flex; align-items: center; gap: 3px; min-width: 0; }
+.place-row-method img { width: 18px; height: 18px; object-fit: contain; flex: none; }
+.place-row-method img.place-row-cond { width: 16px; height: 16px; }
+.place-row-method-text, .place-row-cond-text { color: var(--color-text-secondary); text-transform: capitalize; font-size: 11px; }
+.place-row-rate { font-weight: 600; font-variant-numeric: tabular-nums; }
+.place-row-special { font-style: italic; color: var(--color-text-secondary); font-size: 11px; }
+.place-row-action { flex: none; }
+.place-special summary { cursor: pointer; color: var(--color-text-secondary); font-size: 13px; font-style: italic; padding: 4px 0; }
+.place-special .place-rows { margin-top: 6px; }
+.place-section-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (prefers-reduced-motion: reduce) { .place-close { transition: none; } }
+
+/* Map view layout */
+.route-map-view { display: grid; gap: 14px; min-width: 0; color: var(--color-text-primary); }
+.route-map-message { margin: 0; padding: 24px; text-align: center; color: var(--color-text-secondary); }
+.route-map-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.route-map-seg {
+  display: inline-flex; padding: 3px; border-radius: 10px; background: var(--color-bg-card); border: 1px solid var(--color-border);
+}
+.route-map-seg button {
+  font-weight: 600; font-size: 13px; font-family: inherit; color: var(--color-text-secondary); background: none; border: 0; border-radius: 7px;
+  padding: 8px 14px; min-height: 36px; cursor: pointer; transition: transform 160ms var(--rm-ease-out);
+}
+.route-map-seg button[aria-pressed="true"] { background: var(--rm-accent); color: #fff; }
+.route-map-seg button:active { transform: scale(0.97); }
+.route-map-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.route-map-chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px 6px 8px; min-height: 36px;
+  border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-bg-card); color: var(--color-text-primary);
+  font-weight: 500; font-size: 13px; font-family: inherit; cursor: pointer;
+  transition: transform 160ms var(--rm-ease-out), background-color 150ms ease, border-color 150ms ease;
+}
+.route-map-chip:active { transform: scale(0.97); }
+.route-map-chip[aria-pressed="true"] { border-color: var(--rm-accent); background: color-mix(in srgb, var(--rm-accent) 14%, var(--color-bg-card)); }
+.route-map-sw { width: 14px; height: 14px; border-radius: 3px; border: 2px solid var(--rm-ink); flex: none; background: var(--rm-st-unlogged); }
+.route-map-sw[data-status="caught"] { background: var(--rm-st-caught); }
+.route-map-sw[data-status="missed"] { background: var(--rm-st-missed); }
+.route-map-sw[data-status="seen"] { background: var(--rm-st-seen); }
+.route-map-n { font-variant-numeric: tabular-nums; color: var(--color-text-secondary); font-weight: 600; }
+
+.route-map-key {
+  display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 13px; color: var(--color-text-secondary);
+  padding: 10px 12px; border-radius: 10px; background: var(--color-bg-card); border: 1px solid var(--color-border);
+}
+.route-map-key-title {
+  background: none; border: 0; padding: 0; margin: 0; color: var(--color-text-primary); font-weight: 600; font-size: 11px; font-family: inherit;
+  text-transform: uppercase; letter-spacing: 0.08em; cursor: default;
+}
+.route-map-key-chev { display: none; }
+.route-map-key-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; --glyph: #FFFFFF; }
+.route-map-key-item svg { width: 22px; height: 22px; flex: none; overflow: visible; }
+.route-map-key-item .glyph-ink { fill: var(--glyph); }
+.route-map-key-item .glyph-line { fill: none; stroke: var(--glyph); stroke-width: 0.2; stroke-linecap: round; stroke-linejoin: round; }
+.route-map-key-note { flex-basis: 100%; font-size: 12px; }
+
+.route-map-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: start; }
+.route-map-stage { grid-template-columns: minmax(0, 1fr) 340px; position: relative; }
+/* the panel fills the map's row without adding height to it, so the list below never moves. When the map is taller
+   than the screen the panel pins while you scroll past the map; otherwise it is capped to the map's height and
+   scrolls inside itself (it scrolls away with the map) */
+.route-map-sheet { grid-column: 2; grid-row: 1; position: absolute; inset: 0; border-radius: 12px; }
+.route-map-sheet > .place-panel {
+  position: sticky; top: 96px; max-height: min(100%, calc(100vh - 112px)); overflow: auto; overscroll-behavior: contain;
+}
+
+.loc-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.loc-group h3 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-text-secondary); }
+.loc-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.loc-btn {
+  width: 100%; display: flex; align-items: center; gap: 10px; padding: 7px 8px; min-height: 40px; border-radius: 8px;
+  border: 1px solid transparent; background: none; color: var(--color-text-primary); font-weight: 500; font-size: 14px; font-family: inherit;
+  text-align: left; cursor: pointer; transition: background-color 150ms ease, transform 160ms var(--rm-ease-out);
+}
+.loc-btn:active { transform: scale(0.99); }
+.loc-btn[aria-current="true"] { border-color: var(--rm-accent); background: color-mix(in srgb, var(--rm-accent) 10%, transparent); }
+@media (hover: hover) and (pointer: fine) { .loc-btn:hover { background: var(--color-bg-card); } }
+.loc-num, .loc-dot { flex: none; display: grid; place-items: center; border: 2px solid var(--rm-ink); background: var(--rm-st-unlogged); color: var(--rm-ink); }
+.loc-num { min-width: 26px; height: 26px; padding: 0 4px; border-radius: 6px; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.loc-dot { width: 14px; height: 14px; margin: 0 6px; border-radius: 50%; }
+.loc-num[data-status="caught"], .loc-dot[data-status="caught"] { background: var(--rm-st-caught); }
+.loc-num[data-status="missed"], .loc-dot[data-status="missed"] { background: var(--rm-st-missed); }
+.loc-num[data-status="seen"], .loc-dot[data-status="seen"] { background: var(--rm-st-seen); }
+/* Routes are the longest group, so they take two columns of the list and sit two to a row */
+.loc-group:has(h3[id$='-routes']) .loc-items { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 8px; }
+@media (min-width: 1000px) {
+  .loc-group:has(h3[id$='-routes']) { grid-column: span 2; }
+}
+.loc-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.loc-gym { flex: none; display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; color: var(--color-text-secondary); }
+.loc-gym-icon { width: 18px; height: 18px; display: block; }
+.route-map-scope .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+@media (max-width: 900px) {
+  .route-map-stage { grid-template-columns: minmax(0, 1fr); }
+  .route-map-sheet-empty { display: none; }
+  .route-map-sheet {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 40; max-height: 72vh; max-height: 72dvh;
+    grid-column: auto; grid-row: auto; overflow: auto; overscroll-behavior: contain;
+    border-radius: 16px 16px 0 0; box-shadow: 0 -10px 30px rgba(20, 12, 40, 0.22);
+    padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--color-bg-card);
+    animation: route-map-sheet-in 300ms cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  .route-map-sheet .place-panel { border: 0; border-radius: 16px 16px 0 0; }
+  .route-map-sheet > .place-panel { position: static; max-height: none; overflow: visible; }
+}
+@keyframes route-map-sheet-in { from { transform: translateY(100%); } }
+@media (max-width: 600px) {
+  .route-map-svg { height: min(92vw, 62vh); }
+  .route-map-key-title { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 6px 2px; min-height: 36px; flex-basis: 100%; }
+  .route-map-key-chev {
+    display: inline-block; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-2px); transition: transform 200ms var(--rm-ease-out);
+  }
+  .route-map-key.open .route-map-key-chev { transform: rotate(225deg) translateY(-2px); }
+  .route-map-key:not(.open) .route-map-key-item, .route-map-key:not(.open) .route-map-key-note { display: none; }
+}
+@media (pointer: coarse) {
+  .route-map-svg .loc .hit { stroke-width: 1.5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-map-sheet { animation: none; }
+  .route-map-seg button, .route-map-chip, .loc-btn, .route-map-key-chev { transition: none; }
+}
+.route-map-stage { scroll-margin-top: 88px; }
+/* the app's global button:hover paints a blue border; keep these controls on their own borders */
+.route-map-scope .loc-btn:hover:not([aria-current="true"]) { border-color: transparent; }
+.route-map-scope .route-map-chip:hover:not([aria-pressed="true"]) { border-color: var(--color-border); }
+.route-map-seg button:hover { border-color: transparent; }
+
+/* Catching from the panel */
+.place-row { position: relative; }
+.place-row.is-catchable { cursor: pointer; transition: background-color 150ms ease, transform 160ms var(--rm-ease-out); }
+.place-row.is-catchable:active { transform: scale(0.99); }
+@media (hover: hover) and (pointer: fine) {
+  .place-row.is-catchable:hover { background: color-mix(in srgb, var(--rm-accent) 8%, transparent); }
+}
+.place-row.is-owned { opacity: 0.5; }
+.place-row-catch {
+  /* colours, border and hover come from the app's .btn .btn-outline; only the size is compact here */
+  flex: none; align-self: center; position: static; font-size: 13px; line-height: 1; padding: 8px 14px; min-height: 34px;
+}
+.place-row-catch::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.place-row-catch:focus-visible { outline: 2px solid var(--rm-accent); outline-offset: 2px; }
+.place-row-owned {
+  flex: none; align-self: center; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 5px;
+  border: 1px solid var(--color-border); color: var(--color-text-secondary);
+}
+/* public maps: no button, the whole row is pressable (an empty button laid over it) and asks for an account */
+.place-row.is-loggable { cursor: pointer; transition: background-color 150ms ease, transform 160ms var(--rm-ease-out); }
+.place-row.is-loggable:active { transform: scale(0.99); }
+@media (hover: hover) and (pointer: fine) {
+  .place-row.is-loggable:hover { background: color-mix(in srgb, var(--rm-accent) 8%, transparent); }
+}
+.place-row-hit {
+  position: absolute; inset: 0; width: 100%; margin: 0; padding: 0; border: 0; border-radius: inherit;
+  background: none; cursor: pointer; appearance: none;
+}
+.place-row-hit:hover { border: 0; }
+.place-row-hit:focus-visible { outline: 2px solid var(--rm-accent); outline-offset: 2px; }
+.place-row-tag {
+  font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 5px; white-space: nowrap;
+  border: 1px solid var(--color-border); color: var(--color-text-secondary);
+}
+.place-btn {
+  /* the app's .btn styles; only sized to share the panel's width */
+  flex: 1 1 140px; font-size: 14px; padding: 10px 14px; min-height: 42px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .place-row.is-catchable, .place-btn { transition: none; }
+}
+
+/* Mark as seen failure, under the section's buttons */
+.place-error {
+  margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; font-size: 13px; line-height: 1.4;
+  color: var(--color-error-text); background: var(--color-error-bg); border: 1px solid var(--color-error-border);
+}
+
+/* Area dropdown for places with floors or sub-areas */
+.place-area-picker { display: grid; gap: 6px; padding-top: 12px; border-top: 1px solid var(--color-border); }
+.place-area-picker label {
+  font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-text-secondary);
+}
+.place-area-picker select {
+  width: 100%; min-height: 40px; padding: 8px 10px; border-radius: 8px; font: inherit; font-size: 14px;
+  color: var(--color-text-primary); background: var(--color-bg-light); border: 1px solid var(--color-border);
+}
+.place-area-picker select:focus-visible { outline: 2px solid var(--rm-accent); outline-offset: 2px; }
+.place-area-picker + .place-section { border-top: 0; padding-top: 4px; }
+
+@media (min-width: 901px) {
+.route-map-sheet-empty {
+  display: grid; justify-items: center; align-content: start; padding: 48px 24px; text-align: center;
+  border: 1px dashed var(--color-border);
+  color: var(--color-text-secondary); font-size: 14px; line-height: 1.5;
+}
+.route-map-sheet-empty p { margin: 0; max-width: 24ch; text-wrap: balance; }
+}
+
+.route-map-zoom-btn svg { width: 14px; height: 14px; display: block; }
+
+/* NEXT pin: the next stop in story order */
+.route-map-svg .next-pin circle { fill: none; stroke: var(--rm-accent); stroke-width: 0.18; }
+.route-map-svg .next-pin rect { fill: var(--rm-accent); }
+.route-map-svg .next-pin text { font-family: var(--font-pokemon, system-ui); font-size: 0.26px; fill: #fff; }
+.route-map-next-chip { border-color: var(--rm-accent); color: var(--rm-accent); }
+
+/* Gym emblem: dark shield, light rim, white star; reads on every status colour */
+.gym-badge-shield { fill: var(--rm-ink); stroke: #FFFFFF; stroke-width: 0.14; stroke-linejoin: round; }
+.gym-badge-star { fill: #FFFFFF; }
+.route-map-svg .gym-badge { pointer-events: none; }
+
+/* Next stop tag in the place list */
+.loc-next {
+  flex: none; font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1;
+  padding: 4px 6px; border-radius: 6px; background: var(--rm-accent); color: #fff;
+}
+
+/* touch screens: the app's .btn hover fills and grows stick after a tap, so undo them inside the map */
+@media (hover: none) {
+  .route-map-scope .btn-primary:hover:not(:disabled) { background-color: var(--color-pokemon-primary); transform: none; }
+  .route-map-scope .btn-outline:hover:not(:disabled) { background-color: transparent; color: var(--color-pokemon-primary); }
+}

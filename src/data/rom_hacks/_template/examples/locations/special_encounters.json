@@ -1,0 +1,16 @@
+{
+ "game": "example-hack",
+ "source": "https://example.com/the-hack-authors-docs",
+ "encounters": [
+  {
+   "pokemon_name": "Treecko",
+   "slug": "treecko",
+   "category": "Gift",
+   "method": "gift",
+   "location": "littleroot town",
+   "location_raw": "Professor Birch's bag",
+   "level": 5,
+   "note": "Starter: Treecko, Torchic or Mudkip"
+  }
+ ]
+}

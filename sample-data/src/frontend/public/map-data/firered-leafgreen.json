@@ -1,0 +1,3927 @@
+{
+ "mapId": "firered-leafgreen",
+ "title": "FireRed & LeafGreen",
+ "group": "Gen III",
+ "guide": "/guides/firered-leafgreen",
+ "norates": false,
+ "versions": [
+  {
+   "name": "firered",
+   "label": "FireRed"
+  },
+  {
+   "name": "leafgreen",
+   "label": "LeafGreen"
+  }
+ ],
+ "generatedAt": "2026-12-01",
+ "families": {
+  "abra": "abra",
+  "aerodactyl": "aerodactyl",
+  "arbok": "ekans",
+  "articuno": "articuno",
+  "bellsprout": "bellsprout",
+  "bulbasaur": "bulbasaur",
+  "caterpie": "caterpie",
+  "chansey": "happiny",
+  "charmander": "charmander",
+  "clefairy": "cleffa",
+  "cubone": "cubone",
+  "dewgong": "seel",
+  "diglett": "diglett",
+  "ditto": "ditto",
+  "doduo": "doduo",
+  "dragonair": "dratini",
+  "dratini": "dratini",
+  "drowzee": "drowzee",
+  "dugtrio": "diglett",
+  "eevee": "eevee",
+  "ekans": "ekans",
+  "electabuzz": "elekid",
+  "electrode": "voltorb",
+  "exeggcute": "exeggcute",
+  "farfetchd": "farfetchd",
+  "fearow": "spearow",
+  "gastly": "gastly",
+  "geodude": "geodude",
+  "gloom": "oddish",
+  "golbat": "zubat",
+  "goldeen": "goldeen",
+  "golduck": "psyduck",
+  "graveler": "geodude",
+  "grimer": "grimer",
+  "growlithe": "growlithe",
+  "gyarados": "magikarp",
+  "haunter": "gastly",
+  "hitmonchan": "tyrogue",
+  "hitmonlee": "tyrogue",
+  "hoppip": "hoppip",
+  "horsea": "horsea",
+  "jigglypuff": "igglybuff",
+  "jynx": "smoochum",
+  "kabuto": "kabuto",
+  "kadabra": "abra",
+  "kakuna": "weedle",
+  "kangaskhan": "kangaskhan",
+  "kingler": "krabby",
+  "koffing": "koffing",
+  "krabby": "krabby",
+  "lapras": "lapras",
+  "lickitung": "lickitung",
+  "machoke": "machop",
+  "machop": "machop",
+  "magikarp": "magikarp",
+  "magnemite": "magnemite",
+  "magneton": "magnemite",
+  "mankey": "mankey",
+  "marill": "azurill",
+  "marowak": "cubone",
+  "meowth": "meowth",
+  "metapod": "caterpie",
+  "mewtwo": "mewtwo",
+  "mr-mime": "mime-jr",
+  "muk": "grimer",
+  "nidoran-f": "nidoran-f",
+  "nidoran-m": "nidoran-m",
+  "nidorina": "nidoran-f",
+  "nidorino": "nidoran-m",
+  "oddish": "oddish",
+  "omanyte": "omanyte",
+  "onix": "onix",
+  "paras": "paras",
+  "parasect": "paras",
+  "pidgeotto": "pidgey",
+  "pidgey": "pidgey",
+  "pikachu": "pichu",
+  "pinsir": "pinsir",
+  "poliwag": "poliwag",
+  "poliwhirl": "poliwag",
+  "porygon": "porygon",
+  "primeape": "mankey",
+  "psyduck": "psyduck",
+  "raticate": "rattata",
+  "rattata": "rattata",
+  "rhyhorn": "rhyhorn",
+  "sandshrew": "sandshrew",
+  "sandslash": "sandshrew",
+  "scyther": "scyther",
+  "seadra": "horsea",
+  "seaking": "goldeen",
+  "seel": "seel",
+  "shellder": "shellder",
+  "slowbro": "slowpoke",
+  "slowpoke": "slowpoke",
+  "snorlax": "munchlax",
+  "spearow": "spearow",
+  "squirtle": "squirtle",
+  "staryu": "staryu",
+  "tangela": "tangela",
+  "tauros": "tauros",
+  "tentacool": "tentacool",
+  "tentacruel": "tentacool",
+  "venomoth": "venonat",
+  "venonat": "venonat",
+  "voltorb": "voltorb",
+  "vulpix": "vulpix",
+  "weedle": "weedle",
+  "weepinbell": "bellsprout",
+  "weezing": "koffing",
+  "wobbuffet": "wynaut",
+  "wooper": "wooper",
+  "zapdos": "zapdos",
+  "zubat": "zubat"
+ },
+ "places": [
+  {
+   "slug": "pallet-town",
+   "name": "pallet-town",
+   "label": "Pallet Town",
+   "order": 0,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "pallet-town",
+     "label": "Pallet Town",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "bulbasaur"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "charmander"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "squirtle"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellder"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seadra"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 4
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "bulbasaur"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "charmander"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "squirtle"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 60
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "staryu"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 1
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kingler"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 4
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kanto-route-1",
+   "name": "kanto-route-1",
+   "label": "Route 1",
+   "order": 1,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "kanto-route-1",
+     "label": "Kanto Route 1",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 50
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "viridian-city",
+   "name": "viridian-city",
+   "label": "Viridian City",
+   "order": 2,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "viridian-city",
+     "label": "Viridian City",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "poliwag"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 60
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "poliwhirl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kanto-route-2",
+   "name": "kanto-route-2",
+   "label": "Route 2",
+   "order": 3,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "kanto-route-2-north-towards-pewter-city",
+     "label": "Kanto Route 2 North Towards Pewter City",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "mr-mime"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "mr-mime"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "kanto-route-2-south-towards-viridian-city",
+     "label": "Kanto Route 2 South Towards Viridian City",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "viridian-forest",
+   "name": "viridian-forest",
+   "label": "Viridian Forest",
+   "order": 4,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "viridian-forest",
+     "label": "Viridian Forest",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pikachu"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pikachu"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "pewter-city",
+   "name": "pewter-city",
+   "label": "Pewter City",
+   "order": 5,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "pewter-gym",
+   "name": "pewter-gym",
+   "label": "Pewter Gym",
+   "order": 6,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "kanto-route-3",
+   "name": "kanto-route-3",
+   "label": "Route 3",
+   "order": 7,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "kanto-route-3",
+     "label": "Kanto Route 3",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "jigglypuff"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nidoran-f"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nidoran-m"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 14
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mankey"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "jigglypuff"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pidgey"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 30
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nidoran-f"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 14
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nidoran-m"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 1
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mankey"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "kanto-route-3-pokemon-center",
+     "label": "Kanto Route 3 Pokemon Center",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "mt-moon",
+   "name": "mt-moon",
+   "label": "Mt. Moon",
+   "order": 8,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "mt-moon-1f",
+     "label": "Mt Moon 1F",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 69
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "clefairy"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 69
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "clefairy"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 1
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "mt-moon-b1f",
+     "label": "Mt Moon B1F",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "mt-moon-b2f",
+     "label": "Mt Moon B2F",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 49
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "clefairy"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 6
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 49
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 30
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "clefairy"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 6
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "paras"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "kanto-route-4",
+   "name": "kanto-route-4",
+   "label": "Route 4",
+   "order": 9,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "kanto-route-4",
+     "label": "Kanto Route 4",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 84
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "ekans"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 35
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mankey"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 60
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 84
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 20
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sandshrew"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "rattata"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "spearow"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mankey"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "rates": {
+           "default": 1
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "kanto-route-4-pokemon-center",
+     "label": "Kanto Route 4 Pokemon Center",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cerulean-city",
+   "name": "cerulean-city",
+   "label": "Cerulean City",
+   "order": 10,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "cerulean-city",
+     "label": "Cerulean City",
+     "encounters": {
+      "firered": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 84
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jynx"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "firered"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ],
+      "leafgreen": [
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "krabby"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 84
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "horsea"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "jynx"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "leafgreen"
+        },
+        {
+         "region_name": "kanto"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cerulean-gym",
+   "name": "cerulean-gym",
+   "label": "Cerulean Gym",
+   "order": 11,
+   "hasWild": false,
+   "areas": []
+  }
+ ]
+}

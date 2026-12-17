@@ -1,0 +1,1242 @@
+{
+ "yellow": {
+  "ordered": [
+   "pallet-town",
+   "kanto-route-1",
+   "viridian-city",
+   "pallet-town",
+   "kanto-route-2",
+   "viridian-forest",
+   "pewter-city",
+   "pewter-gym",
+   "kanto-route-3",
+   "mt-moon",
+   "kanto-route-4",
+   "cerulean-city",
+   "cerulean-gym",
+   "kanto-route-24",
+   "kanto-route-25",
+   "kanto-route-5",
+   "kanto-route-6",
+   "vermilion-city",
+   "ss-anne",
+   "vermilion-gym",
+   "kanto-route-11",
+   "digletts-cave",
+   "kanto-route-2",
+   "pewter-museum-of-science",
+   "kanto-route-9",
+   "kanto-route-10",
+   "rock-tunnel",
+   "kanto-route-10",
+   "lavender-town",
+   "kanto-route-8",
+   "kanto-route-7",
+   "celadon-city",
+   "celadon-gym",
+   "rocket-hideout",
+   "pokémon-tower",
+   "saffron-city",
+   "silph-co",
+   "saffron-gym",
+   "kanto-route-16",
+   "kanto-route-17",
+   "kanto-route-18",
+   "fuchsia-city",
+   "fuchsia-gym",
+   "safari-zone",
+   "kanto-route-12",
+   "kanto-route-13",
+   "kanto-route-14",
+   "kanto-route-15",
+   "kanto-route-19",
+   "kanto-route-20",
+   "seafoam-islands",
+   "kanto-route-20",
+   "cinnabar-island",
+   "pokémon-lab",
+   "pokémon-mansion",
+   "cinnabar-gym",
+   "kanto-route-21",
+   "power-plant",
+   "viridian-gym",
+   "kanto-route-22",
+   "kanto-route-23",
+   "kanto-victory-road",
+   "indigo-plateau",
+   "cerulean-cave"
+  ],
+  "routes": {
+   "pallet-town": {
+    "derives_from": "",
+    "methods": [
+     "gift",
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "pikachu",
+     "poliwag",
+     "staryu",
+     "tentacool"
+    ]
+   },
+   "kanto-route-1": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "pidgey",
+     "rattata"
+    ]
+   },
+   "viridian-city": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag"
+    ]
+   },
+   "kanto-route-2-south-towards-viridian-city": {
+    "derives_from": "kanto-route-2",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "nidoran-f",
+     "nidoran-m",
+     "pidgey",
+     "rattata"
+    ]
+   },
+   "kanto-route-2-north-towards-pewter-city": {
+    "derives_from": "kanto-route-2",
+    "methods": [
+     "npc-trade"
+    ],
+    "species": [
+     "mr-mime"
+    ]
+   },
+   "viridian-forest": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "caterpie",
+     "metapod",
+     "pidgeotto",
+     "pidgey"
+    ]
+   },
+   "kanto-route-3": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "mankey",
+     "rattata",
+     "sandshrew",
+     "spearow"
+    ]
+   },
+   "kanto-route-3-pokemon-center": {
+    "derives_from": "kanto-route-3",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "magikarp"
+    ]
+   },
+   "mt-moon-1f": {
+    "derives_from": "mt-moon",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "clefairy",
+     "geodude",
+     "sandshrew",
+     "zubat"
+    ]
+   },
+   "mt-moon-b1f": {
+    "derives_from": "mt-moon",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "clefairy",
+     "geodude",
+     "paras",
+     "zubat"
+    ]
+   },
+   "mt-moon-b2f": {
+    "derives_from": "mt-moon",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "clefairy",
+     "geodude",
+     "paras",
+     "zubat"
+    ]
+   },
+   "kanto-route-4": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "mankey",
+     "rattata",
+     "sandshrew",
+     "spearow"
+    ]
+   },
+   "kanto-route-4-pokemon-center": {
+    "derives_from": "kanto-route-4",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "magikarp"
+    ]
+   },
+   "cerulean-city": {
+    "derives_from": "",
+    "methods": [
+     "gift",
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "bulbasaur",
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "seaking"
+    ]
+   },
+   "kanto-route-24": {
+    "derives_from": "",
+    "methods": [
+     "gift",
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "charmander",
+     "goldeen",
+     "magikarp",
+     "oddish",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "seaking",
+     "venonat"
+    ]
+   },
+   "kanto-route-25": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "goldeen",
+     "kingler",
+     "krabby",
+     "magikarp",
+     "oddish",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "venonat"
+    ]
+   },
+   "kanto-route-5": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "abra",
+     "jigglypuff",
+     "pidgeotto",
+     "pidgey",
+     "rattata"
+    ]
+   },
+   "kanto-route-6": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "abra",
+     "goldeen",
+     "golduck",
+     "jigglypuff",
+     "magikarp",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "psyduck",
+     "rattata"
+    ]
+   },
+   "vermilion-city": {
+    "derives_from": "",
+    "methods": [
+     "gift",
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "horsea",
+     "magikarp",
+     "poliwag",
+     "squirtle",
+     "tentacool"
+    ]
+   },
+   "vermilion-city-ss-anne-dock": {
+    "derives_from": "vermilion-city",
+    "methods": [
+     "super-rod"
+    ],
+    "species": [
+     "shellder",
+     "staryu",
+     "tentacool"
+    ]
+   },
+   "kanto-route-11": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "npc-trade",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "drowzee",
+     "dugtrio",
+     "goldeen",
+     "horsea",
+     "magikarp",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "raticate",
+     "rattata",
+     "tentacool"
+    ]
+   },
+   "digletts-cave": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "diglett",
+     "dugtrio"
+    ]
+   },
+   "kanto-route-9": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "fearow",
+     "nidoran-f",
+     "nidoran-m",
+     "nidorina",
+     "nidorino",
+     "raticate",
+     "rattata",
+     "spearow"
+    ]
+   },
+   "kanto-route-10": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "goldeen",
+     "horsea",
+     "kingler",
+     "krabby",
+     "machop",
+     "magikarp",
+     "magnemite",
+     "nidoran-f",
+     "nidoran-m",
+     "poliwag",
+     "raticate",
+     "rattata"
+    ]
+   },
+   "rock-tunnel-b1f": {
+    "derives_from": "rock-tunnel",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "geodude",
+     "machop",
+     "zubat"
+    ]
+   },
+   "rock-tunnel-b2f": {
+    "derives_from": "rock-tunnel",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "geodude",
+     "machop",
+     "onix",
+     "zubat"
+    ]
+   },
+   "kanto-route-8": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "abra",
+     "jigglypuff",
+     "kadabra",
+     "pidgeotto",
+     "pidgey",
+     "rattata"
+    ]
+   },
+   "kanto-route-7": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "abra",
+     "jigglypuff",
+     "pidgeotto",
+     "pidgey",
+     "rattata"
+    ]
+   },
+   "celadon-city": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag"
+    ]
+   },
+   "celadon-city-celadon-mansion": {
+    "derives_from": "celadon-city",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "eevee"
+    ]
+   },
+   "celadon-city-prize-corner": {
+    "derives_from": "celadon-city",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "abra",
+     "pinsir",
+     "porygon",
+     "scyther",
+     "vulpix",
+     "wigglytuff"
+    ]
+   },
+   "saffron-city-fighting-dojo": {
+    "derives_from": "saffron-city",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "hitmonchan",
+     "hitmonlee"
+    ]
+   },
+   "kanto-route-16": {
+    "derives_from": "",
+    "methods": [
+     "pokeflute",
+     "walk"
+    ],
+    "species": [
+     "doduo",
+     "fearow",
+     "raticate",
+     "rattata",
+     "snorlax",
+     "spearow"
+    ]
+   },
+   "kanto-route-17": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "dodrio",
+     "doduo",
+     "fearow",
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "ponyta",
+     "shellder",
+     "tentacool"
+    ]
+   },
+   "kanto-route-18": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "npc-trade",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "doduo",
+     "fearow",
+     "goldeen",
+     "magikarp",
+     "parasect",
+     "poliwag",
+     "raticate",
+     "rattata",
+     "shellder",
+     "spearow",
+     "tentacool"
+    ]
+   },
+   "fuchsia-city": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "gyarados",
+     "magikarp",
+     "poliwag"
+    ]
+   },
+   "kanto-safari-zone-middle": {
+    "derives_from": "safari-zone",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "chansey",
+     "dragonair",
+     "dratini",
+     "exeggcute",
+     "goldeen",
+     "magikarp",
+     "nidoran-f",
+     "nidoran-m",
+     "nidorino",
+     "paras",
+     "parasect",
+     "poliwag",
+     "rhyhorn",
+     "tangela"
+    ]
+   },
+   "kanto-safari-zone-area-1-east": {
+    "derives_from": "safari-zone",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "chansey",
+     "cubone",
+     "dratini",
+     "exeggcute",
+     "goldeen",
+     "magikarp",
+     "marowak",
+     "nidoran-f",
+     "nidoran-m",
+     "nidorina",
+     "poliwag",
+     "scyther",
+     "tauros"
+    ]
+   },
+   "kanto-safari-zone-area-2-north": {
+    "derives_from": "safari-zone",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "cubone",
+     "dratini",
+     "exeggcute",
+     "goldeen",
+     "kangaskhan",
+     "magikarp",
+     "nidoran-f",
+     "nidoran-m",
+     "nidorina",
+     "pinsir",
+     "poliwag",
+     "rhyhorn",
+     "scyther"
+    ]
+   },
+   "kanto-safari-zone-area-3-west": {
+    "derives_from": "safari-zone",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "cubone",
+     "dratini",
+     "exeggcute",
+     "goldeen",
+     "magikarp",
+     "marowak",
+     "nidoran-f",
+     "nidoran-m",
+     "nidorino",
+     "pinsir",
+     "poliwag",
+     "tangela",
+     "tauros"
+    ]
+   },
+   "kanto-route-12": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "pokeflute",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "farfetchd",
+     "gloom",
+     "goldeen",
+     "horsea",
+     "magikarp",
+     "oddish",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "seadra",
+     "slowbro",
+     "slowpoke",
+     "snorlax",
+     "weepinbell"
+    ]
+   },
+   "kanto-route-13": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "farfetchd",
+     "gloom",
+     "goldeen",
+     "horsea",
+     "magikarp",
+     "oddish",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "seadra",
+     "slowbro",
+     "slowpoke",
+     "tentacool",
+     "weepinbell"
+    ]
+   },
+   "kanto-route-14": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "gloom",
+     "oddish",
+     "pidgeotto",
+     "venomoth",
+     "venonat",
+     "weepinbell"
+    ]
+   },
+   "kanto-route-15": {
+    "derives_from": "",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "bellsprout",
+     "gloom",
+     "oddish",
+     "pidgeotto",
+     "venomoth",
+     "venonat",
+     "weepinbell"
+    ]
+   },
+   "kanto-route-19": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "staryu",
+     "tentacool",
+     "tentacruel"
+    ]
+   },
+   "kanto-route-20": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "staryu",
+     "tentacool",
+     "tentacruel"
+    ]
+   },
+   "seafoam-islands-1f": {
+    "derives_from": "seafoam-islands",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "golbat",
+     "krabby",
+     "slowpoke",
+     "zubat"
+    ]
+   },
+   "seafoam-islands-b1f": {
+    "derives_from": "seafoam-islands",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "golbat",
+     "kingler",
+     "krabby",
+     "seel",
+     "slowpoke",
+     "zubat"
+    ]
+   },
+   "seafoam-islands-b2f": {
+    "derives_from": "seafoam-islands",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "golbat",
+     "kingler",
+     "krabby",
+     "seel",
+     "slowbro",
+     "slowpoke",
+     "zubat"
+    ]
+   },
+   "seafoam-islands-b3f": {
+    "derives_from": "seafoam-islands",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "dewgong",
+     "golbat",
+     "goldeen",
+     "kingler",
+     "krabby",
+     "magikarp",
+     "poliwag",
+     "seel",
+     "staryu",
+     "tentacool",
+     "zubat"
+    ]
+   },
+   "seafoam-islands-b4f": {
+    "derives_from": "seafoam-islands",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "static",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "articuno",
+     "dewgong",
+     "golbat",
+     "goldeen",
+     "kingler",
+     "krabby",
+     "magikarp",
+     "poliwag",
+     "seel",
+     "staryu",
+     "tentacool",
+     "zubat"
+    ]
+   },
+   "cinnabar-island": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "staryu",
+     "tentacool"
+    ]
+   },
+   "cinnabar-island-cinnabar-lab": {
+    "derives_from": "cinnabar-island",
+    "methods": [
+     "gift",
+     "npc-trade"
+    ],
+    "species": [
+     "aerodactyl",
+     "dewgong",
+     "kabuto",
+     "muk",
+     "omanyte",
+     "rhydon"
+    ]
+   },
+   "kanto-route-21": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "surf",
+     "walk"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "pidgeotto",
+     "pidgey",
+     "poliwag",
+     "raticate",
+     "rattata",
+     "staryu",
+     "tentacool",
+     "tentacruel"
+    ]
+   },
+   "power-plant": {
+    "derives_from": "",
+    "methods": [
+     "static",
+     "walk"
+    ],
+    "species": [
+     "electrode",
+     "grimer",
+     "magnemite",
+     "magneton",
+     "muk",
+     "voltorb",
+     "zapdos"
+    ]
+   },
+   "kanto-route-22": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "mankey",
+     "nidoran-f",
+     "nidoran-m",
+     "poliwag",
+     "poliwhirl",
+     "rattata",
+     "spearow"
+    ]
+   },
+   "kanto-route-23": {
+    "derives_from": "",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "fearow",
+     "goldeen",
+     "magikarp",
+     "mankey",
+     "nidorina",
+     "nidorino",
+     "poliwag",
+     "poliwhirl",
+     "primeape"
+    ]
+   },
+   "cerulean-cave-1f": {
+    "derives_from": "cerulean-cave",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "ditto",
+     "gloom",
+     "golbat",
+     "goldeen",
+     "graveler",
+     "magikarp",
+     "parasect",
+     "poliwag",
+     "sandslash",
+     "seaking",
+     "venomoth",
+     "weepinbell"
+    ]
+   },
+   "cerulean-cave-2f": {
+    "derives_from": "cerulean-cave",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "ditto",
+     "gloom",
+     "golbat",
+     "graveler",
+     "rhydon",
+     "rhyhorn",
+     "sandslash",
+     "weepinbell"
+    ]
+   },
+   "cerulean-cave-b1f": {
+    "derives_from": "cerulean-cave",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "static",
+     "super-rod",
+     "walk"
+    ],
+    "species": [
+     "chansey",
+     "ditto",
+     "golbat",
+     "goldeen",
+     "graveler",
+     "lickitung",
+     "magikarp",
+     "mewtwo",
+     "poliwag",
+     "rhydon",
+     "rhyhorn",
+     "seaking"
+    ]
+   },
+   "pokemon-tower-3f": {
+    "derives_from": "pokémon-tower",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "gastly",
+     "haunter"
+    ]
+   },
+   "pokemon-tower-4f": {
+    "derives_from": "pokémon-tower",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "gastly",
+     "haunter"
+    ]
+   },
+   "pokemon-tower-5f": {
+    "derives_from": "pokémon-tower",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "cubone",
+     "gastly",
+     "haunter"
+    ]
+   },
+   "pokemon-tower-6f": {
+    "derives_from": "pokémon-tower",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "cubone",
+     "gastly",
+     "haunter"
+    ]
+   },
+   "pokemon-tower-7f": {
+    "derives_from": "pokémon-tower",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "cubone",
+     "gastly",
+     "haunter"
+    ]
+   },
+   "pokémon-lab": {
+    "derives_from": "",
+    "methods": [
+     "gift",
+     "npc-trade"
+    ],
+    "species": [
+     "aerodactyl",
+     "dewgong",
+     "kabuto",
+     "muk",
+     "omanyte",
+     "rhydon"
+    ]
+   },
+   "cinnabar-island-area": {
+    "derives_from": "pokémon-lab",
+    "methods": [
+     "good-rod",
+     "old-rod",
+     "super-rod"
+    ],
+    "species": [
+     "goldeen",
+     "magikarp",
+     "poliwag",
+     "staryu",
+     "tentacool"
+    ]
+   },
+   "pokemon-mansion-1f": {
+    "derives_from": "pokémon-mansion",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "grimer",
+     "growlithe",
+     "raticate",
+     "rattata"
+    ]
+   },
+   "pokemon-mansion-2f": {
+    "derives_from": "pokémon-mansion",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "grimer",
+     "muk",
+     "raticate",
+     "rattata"
+    ]
+   },
+   "pokemon-mansion-3f": {
+    "derives_from": "pokémon-mansion",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "grimer",
+     "muk",
+     "raticate",
+     "rattata"
+    ]
+   },
+   "pokemon-mansion-b1f": {
+    "derives_from": "pokémon-mansion",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "ditto",
+     "grimer",
+     "muk",
+     "raticate"
+    ]
+   },
+   "kanto-victory-road-2-1f": {
+    "derives_from": "kanto-victory-road",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "geodude",
+     "graveler",
+     "onix",
+     "zubat"
+    ]
+   },
+   "kanto-victory-road-2-2f": {
+    "derives_from": "kanto-victory-road",
+    "methods": [
+     "static",
+     "walk"
+    ],
+    "species": [
+     "geodude",
+     "golbat",
+     "graveler",
+     "machoke",
+     "moltres",
+     "onix",
+     "zubat"
+    ]
+   },
+   "kanto-victory-road-2-3f": {
+    "derives_from": "kanto-victory-road",
+    "methods": [
+     "walk"
+    ],
+    "species": [
+     "geodude",
+     "golbat",
+     "graveler",
+     "machoke",
+     "onix"
+    ]
+   },
+   "saffron-city-silph-co-7f": {
+    "derives_from": "silph-co",
+    "methods": [
+     "gift"
+    ],
+    "species": [
+     "lapras"
+    ]
+   }
+  }
+ }
+}

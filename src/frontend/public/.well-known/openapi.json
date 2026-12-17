@@ -1,0 +1,41 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Nuzlify Search for Agents",
+    "version": "1.0.0",
+    "description": "Site-wide search over Nuzlify's public Pokémon Nuzlocke pages (guides, region maps, route encounter tables). Every result URL is also served as Markdown with Accept: text/markdown."
+  },
+  "servers": [{ "url": "https://nuzlify.com" }],
+  "externalDocs": { "url": "https://nuzlify.com/agents.md" },
+  "paths": {
+    "/.well-known/search": {
+      "get": {
+        "operationId": "searchSite",
+        "summary": "Search the site",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "description": "Keywords or a natural-language question, e.g. \"ralts emerald\".",
+            "schema": { "type": "string", "maxLength": 200 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Up to 10 results, starting with a \"# Search results for:\" heading.",
+            "content": { "text/markdown": { "schema": { "type": "string" } } }
+          },
+          "400": {
+            "description": "Missing q.",
+            "content": { "text/markdown": { "schema": { "type": "string" } } }
+          },
+          "503": {
+            "description": "Search index temporarily unavailable; see Retry-After.",
+            "content": { "text/markdown": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    }
+  }
+}

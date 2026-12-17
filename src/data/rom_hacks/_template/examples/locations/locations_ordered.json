@@ -1,0 +1,11 @@
+{
+ "game": "Pokemon Example Hack",
+ "source": "https://example.com/the-hack-authors-docs",
+ "total_locations": 4,
+ "locations": [
+  {"order": 1, "name": "littleroot town", "category": "town"},
+  {"order": 2, "name": "route 101", "category": "route"},
+  {"order": 3, "name": "route 102", "category": "route"},
+  {"order": 4, "name": "rustboro city", "category": "town"}
+ ]
+}

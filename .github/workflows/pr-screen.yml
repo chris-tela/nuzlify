@@ -1,0 +1,54 @@
+# Screens every pull request's diff for code that could leak the private data
+# when the maintainer runs it with the full data (see
+# docs/maintainers/full-data-pr-checks.md).
+#
+# This is the unprivileged half of the "pull_request + workflow_run" pattern
+# from GitHub Security Lab's "Preventing pwn requests": it has a read-only
+# token and no secrets, and it never runs the pull request's code. It checks
+# out the BASE commit, fetches the pull request's commits as plain git objects,
+# and runs the base branch's scripts/screen_pr.py over `git diff`. The result is
+# shown in the run summary and uploaded as an artifact; pr-screen-comment.yml
+# (triggered by workflow_run, from main) recomputes it and posts the comment.
+name: PR screen
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the base commit (the screening script comes from here, not the pull request)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+      - name: Fetch the pull request's commits as data (nothing is checked out or run)
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: git fetch --no-tags origin "$HEAD_SHA" || git fetch --no-tags origin "+refs/pull/$PR/head:refs/remotes/pr/head"
+      - name: Screen the diff
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/screen"
+          python3 -I scripts/screen_pr.py --base "$BASE_SHA" --head "$HEAD_SHA" --base-label "$BASE_REF" \
+            --json "$RUNNER_TEMP/screen/findings.json" --markdown "$GITHUB_STEP_SUMMARY"
+          # The PR number travels to pr-screen-comment.yml, which checks it against GitHub's records.
+          jq --argjson pr "$PR" '{pr_number: $pr, head_sha: .head_sha, verdict: .verdict, counts: .counts}' \
+            "$RUNNER_TEMP/screen/findings.json" > "$RUNNER_TEMP/screen/result.json"
+      - name: Upload the result for the comment workflow
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-screen
+          path: ${{ runner.temp }}/screen/
+          retention-days: 7

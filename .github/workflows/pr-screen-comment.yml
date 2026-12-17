@@ -1,0 +1,131 @@
+# Posts the data-safety screen as one comment on the pull request, and updates
+# that comment on later pushes instead of adding another.
+#
+# This is the privileged half of the "pull_request + workflow_run" pattern
+# (GitHub Security Lab, "Keeping your GitHub Actions and workflows secure Part 1:
+# Preventing pwn requests"). workflow_run always runs this file from main, so a
+# pull request can't change it, and it never checks out or runs the pull
+# request's code:
+#
+# * The artifact from the PR screen run is untrusted (the pull request can edit
+#   pr-screen.yml). Only a PR number is read from it, and that number is checked
+#   against GitHub's record of the run's head commit.
+# * The screen is recomputed here with main's scripts/screen_pr.py over
+#   `git diff`, so a pull request that edits the screen can't fake its verdict.
+# * The job that can write comments has no checkout at all; it only posts the
+#   text the read-only job produced.
+#
+# See docs/maintainers/full-data-pr-checks.md.
+name: PR screen comment
+
+on:
+  workflow_run:
+    workflows: [PR screen]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  group: pr-screen-comment-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: false
+
+jobs:
+  screen:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read # download the PR screen run's artifact
+      pull-requests: read # check which pull request the run belongs to
+    outputs:
+      pr: ${{ steps.pr.outputs.number }}
+    steps:
+      - name: Download the PR screen run's artifact (untrusted)
+        uses: actions/download-artifact@v4
+        continue-on-error: true # a pull request that breaks pr-screen.yml still gets screened below
+        with:
+          name: pr-screen
+          path: ${{ runner.temp }}/untrusted
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Find the pull request this run was for
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          UNTRUSTED: ${{ runner.temp }}/untrusted/result.json
+        run: |
+          hint=$(jq -r '.pr_number // empty | tostring | select(test("^[0-9]{1,7}$"))' "$UNTRUSTED" 2>/dev/null || true)
+          number=""
+          if [ -n "$hint" ] && [ "$(gh api "repos/$REPO/pulls/$hint" --jq '.head.sha + " " + .state')" = "$HEAD_SHA open" ]; then
+            number=$hint
+          else
+            number=$(gh api --paginate "repos/$REPO/pulls?state=open&per_page=100" \
+              --jq '.[] | select(.head.sha == env.HEAD_SHA) | .number' | head -n1)
+          fi
+          if ! [[ "$number" =~ ^[0-9]+$ ]]; then
+            echo "No open pull request has head $HEAD_SHA (it may have moved on); nothing to post."
+            exit 0
+          fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          gh api "repos/$REPO/pulls/$number" --jq '"base_sha=" + .base.sha, "base_ref=" + .base.ref' >> "$GITHUB_OUTPUT"
+      - name: Check out main (the trusted screening script)
+        if: steps.pr.outputs.number != ''
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - name: Screen the pull request with main's script
+        if: steps.pr.outputs.number != ''
+        env:
+          PR: ${{ steps.pr.outputs.number }}
+          BASE_SHA: ${{ steps.pr.outputs.base_sha }}
+          BASE_REF: ${{ steps.pr.outputs.base_ref }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git fetch --no-tags origin "$BASE_SHA" "$HEAD_SHA" \
+            || git fetch --no-tags origin "$BASE_SHA" "+refs/pull/$PR/head:refs/remotes/pr/head"
+          mkdir -p "$RUNNER_TEMP/out"
+          printf '%s\n' "$PR" > "$RUNNER_TEMP/out/pr_number"
+          python3 -I scripts/screen_pr.py --base "$BASE_SHA" --head "$HEAD_SHA" --base-label "$BASE_REF" \
+            --source "Computed by main's \`scripts/screen_pr.py\` in [this run]($RUN_URL), not by the pull request's copy." \
+            --markdown "$RUNNER_TEMP/out/comment.md"
+          cat "$RUNNER_TEMP/out/comment.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Hand the comment to the posting job
+        if: steps.pr.outputs.number != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-screen-comment
+          path: ${{ runner.temp }}/out/
+          retention-days: 1
+
+  comment:
+    needs: screen
+    if: needs.screen.outputs.pr != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write # create or update the screen comment
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pr-screen-comment
+          path: ${{ runner.temp }}/out
+      - name: Post or update the comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ needs.screen.outputs.pr }}
+          BODY: ${{ runner.temp }}/out/comment.md
+        run: |
+          id=$(gh api --paginate "repos/$REPO/issues/$PR/comments?per_page=100" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- nuzlify-pr-screen -->"))) | .id' \
+            | head -n1)
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$id" -F "body=@$BODY" --jq .html_url
+          else
+            gh api -X POST "repos/$REPO/issues/$PR/comments" -F "body=@$BODY" --jq .html_url
+          fi

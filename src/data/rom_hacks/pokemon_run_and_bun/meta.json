@@ -1,0 +1,59 @@
+{
+  "game": "Pokemon Run & Bun",
+  "display_name": "Run & Bun",
+  "cover_art": "run-and-bun.webp",
+  "slug": "run-and-bun",
+  "version": "1.07",
+  "base_game": "Pokemon Emerald",
+  "region": "Hoenn",
+  "generation_id": 15,
+  "region_id": 16,
+  "version_id": 106,
+  "starters": [
+    "treecko",
+    "torchic",
+    "mudkip"
+  ],
+  "difficulties": [],
+  "species_generation": 8,
+  "mechanics": "Generation 8 (Fairy type, physical/special split, Megas). No EVs. Trainer IVs 31 unless the calc lists overrides.",
+  "level_caps": [
+    {"boss": "Route 104 Aqua Grunt", "trainer_name": "Team Aqua Grunt Petalburg Woods", "location": "Route 104", "battle_order": 11, "cap": 12},
+    {"boss": "Museum Aqua Grunts", "trainer_name": "Team Aqua Grunt Museum #2", "location": "Slateport Museum", "battle_order": 22, "cap": 17},
+    {"boss": "Leader Brawly", "trainer_name": "Leader Brawly", "location": "Dewford Gym", "battle_order": 29, "cap": 21},
+    {"boss": "Leader Roxanne", "trainer_name": "Leader Roxanne", "location": "Rustboro Gym", "battle_order": 48, "cap": 25},
+    {"boss": "Route 117 Chelle", "trainer_name": "Pokémon Trainer Chelle", "location": "Route 117", "battle_order": 58, "cap": 32},
+    {"boss": "Leader Wattson", "trainer_name": "Leader Wattson", "location": "Mauville Gym", "battle_order": 69, "cap": 35},
+    {"boss": "Cycling Road Rival", "trainer_name": "Rival May/Brendan", "location": "Route 110", "battle_order": 79, "cap": 38},
+    {"boss": "Leader Norman", "trainer_name": "Leader Norman", "location": "Petalburg Gym", "battle_order": 95, "cap": 42},
+    {"boss": "Fallarbor Town Vito", "trainer_name": "Winstrate Vito", "location": "Fallarbor Town", "battle_order": 122, "cap": 48},
+    {"boss": "Mt. Chimney Maxie", "trainer_name": "Magma Leader Maxie", "location": "Mt. Chimney", "battle_order": 146, "cap": 54},
+    {"boss": "Leader Flannery", "trainer_name": "Leader Flannery", "location": "Lavaridge Gym", "battle_order": 160, "cap": 57},
+    {"boss": "Weather Institute Shelly", "trainer_name": "Aqua Admin Shelly", "location": "Weather Institute", "battle_order": 218, "cap": 65},
+    {"boss": "Route 119 Rival", "trainer_name": "Rival May/Brendan", "location": "Route 119", "battle_order": 221, "cap": 66},
+    {"boss": "Leader Winona", "trainer_name": "Leader Winona", "location": "Fortree Gym", "battle_order": 231, "cap": 69},
+    {"boss": "Lilycove City Rival", "trainer_name": "Rival May/Brendan", "location": "Lilycove City", "battle_order": 253, "cap": 73},
+    {"boss": "Mt. Pyre Archie", "trainer_name": "Aqua Leader Archie", "location": "Mt. Pyre", "battle_order": 270, "cap": 76},
+    {"boss": "Magma Hideout Maxie", "trainer_name": "Magma Leader Maxie", "location": "Magma Hideout", "battle_order": 286, "cap": 79},
+    {"boss": "Aqua Hideout Matt", "trainer_name": "Aqua Admin Matt", "location": "Aqua Hideout", "battle_order": 295, "cap": 81},
+    {"boss": "Leaders Tate & Liza", "trainer_name": "Leader Tate & Liza", "location": "Mossdeep Gym", "battle_order": 315, "cap": 85},
+    {"boss": "Seafloor Cavern Archie", "trainer_name": "Aqua Leader Archie", "location": "Seafloor Cavern", "battle_order": 350, "cap": 89},
+    {"boss": "Leader Juan", "trainer_name": "Leader Juan", "location": "Sootopolis Gym", "battle_order": 394, "cap": 91},
+    {"boss": "Victory Road Vito", "trainer_name": "Winstrate Vito", "location": "Victory Road", "battle_order": 409, "cap": 95},
+    {"boss": "Champion Wallace", "trainer_name": "Champion Wallace", "location": "Pokémon League", "battle_order": 436, "cap": 99}
+  ],
+  "sources": {
+    "drive_folder": "https://drive.google.com/drive/folders/1M-PdZrACBkGPpceTanCq_ltbGNT24lR8",
+    "trainer_battles": "https://docs.google.com/spreadsheets/d/1Ezdd8k-pDlVocd0NHUkGwZXcegfG-KTOraM_uZUsr6s/edit",
+    "pokemon_locations": "https://docs.google.com/spreadsheets/d/1Nxg2u7jMSntjBAyUbKks8BAS0CHjltygKDvrjRpejxU/edit",
+    "mechanic_changes": "https://drive.google.com/file/d/1NMIafT_5Gl2ebmuP3AnCwAMpW0YItysH/view",
+    "ai_document": "https://docs.google.com/document/d/1wLCj8IeMRzZhb9db1klvD1Y3hMKa_Pb4f2siD83GnKc/edit",
+    "damage_calc_source": "https://github.com/ForwardFeed/runbuncalc",
+    "damage_calc_note": "calc.runandbun.com now serves a parked-domain redirect; the calc's sets were taken from its source repo (identical to the archived 2025-06 copy).",
+    "export_date": "2026-12-05"
+  },
+  "pipeline": [
+    "parsers/parse_sources.py",
+    "src/backend/populate_run_and_bun.py"
+  ]
+}

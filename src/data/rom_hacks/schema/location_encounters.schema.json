@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/location_encounters.schema.json",
+  "title": "Rom hack wild encounters (locations/location_encounters.json)",
+  "description": "Wild Pokémon for each location. Each entry in data is a 6-item array kept in the same shape as the main games' route data: [{name}, {min_level}, {max_level}, {game_name}, {region_name}, [methods]].",
+  "type": "object",
+  "required": [
+    "game",
+    "routes"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "routes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "order",
+          "data"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "derives_from": {
+            "type": "string",
+            "description": "Parent location when this is a sub-area, else \"\"."
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "prefixItems": [
+                {
+                  "type": "object",
+                  "required": [
+                    "name"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "min_level"
+                  ],
+                  "properties": {
+                    "min_level": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "max_level"
+                  ],
+                  "properties": {
+                    "max_level": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "game_name"
+                  ],
+                  "properties": {
+                    "game_name": {
+                      "type": "string"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "region_name"
+                  ],
+                  "properties": {
+                    "region_name": {
+                      "type": "string"
+                    }
+                  }
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "method",
+                      "rates"
+                    ],
+                    "properties": {
+                      "method": {
+                        "type": "string",
+                        "description": "Encounter method slug, e.g. walk, surf, old-rod, headbutt, gift."
+                      },
+                      "rates": {
+                        "type": "object",
+                        "description": "Encounter rate in percent, by time of day or \"default\".",
+                        "additionalProperties": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        }
+                      },
+                      "special": {
+                        "type": "boolean"
+                      },
+                      "special_condition": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "additionalProperties": true
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,32 @@
+{
+  "game": "Pokemon Renegade Platinum",
+  "cover_art": "renegade-platinum.webp",
+  "slug": "renegade-platinum",
+  "version": "1.3.0",
+  "base_game": "Pokemon Platinum",
+  "region": "Sinnoh",
+  "generation_id": 12,
+  "region_id": 13,
+  "version_id": 102,
+  "species_generation": 7,
+  "starters": ["turtwig", "chimchar", "piplup"],
+  "default_variant": "complete",
+  "variants": ["complete", "classic"],
+  "difficulties": [],
+  "loader": {"default_nature": "Hardy", "fill_missing_ability": true, "trainer_stats_generation": null, "add_trainer_locations": true},
+  "sources": {
+    "sheet": "https://docs.google.com/spreadsheets/d/1G3MNevhLmW1sKYluM4WT9TM1RqrTAi1c4lIdTfeU-Jg",
+    "wild": "https://pastebin.com/BATgGpHa",
+    "trainers": "https://pastebin.com/zAQNcyLN",
+    "specials": "https://pastebin.com/aMyMVxBZ",
+    "pokemon_changes": "https://pastebin.com/uw0pkBWN",
+    "type_changes": "https://pastebin.com/hbD11iPH"
+  },
+  "pipeline": [
+    "parsers/parse_wild_encounters.py",
+    "parsers/parse_special_encounters.py",
+    "parsers/parse_trainers.py",
+    "parsers/parse_overlay.py",
+    "src/backend/populate_renegade_platinum.py"
+  ]
+}

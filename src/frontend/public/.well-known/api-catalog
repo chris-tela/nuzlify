@@ -1,0 +1,31 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://nuzlify.com/.well-known/search",
+      "service-desc": [
+        { "href": "https://nuzlify.com/.well-known/openapi.json", "type": "application/vnd.oai.openapi+json;version=3.1", "title": "OpenAPI description of Search for Agents" }
+      ],
+      "service-doc": [
+        { "href": "https://nuzlify.com/agents.md", "type": "text/markdown", "title": "Search for Agents: site-wide search returning Markdown" }
+      ]
+    },
+    {
+      "anchor": "https://nuzlify.com/mcp",
+      "service-desc": [
+        { "href": "https://nuzlify.com/.well-known/mcp/server-card.json", "type": "application/json", "title": "MCP server card (read-only tools: search_site, get_page)" }
+      ],
+      "service-doc": [
+        { "href": "https://nuzlify.com/agents.md", "type": "text/markdown", "title": "How agents can read and search Nuzlify" }
+      ]
+    },
+    {
+      "anchor": "https://nuzlify.com/",
+      "describedby": [
+        { "href": "https://nuzlify.com/llms.txt", "type": "text/plain", "title": "llms.txt: site overview for language models" }
+      ],
+      "service-doc": [
+        { "href": "https://nuzlify.com/agents.md", "type": "text/markdown", "title": "How agents can read and search Nuzlify" }
+      ]
+    }
+  ]
+}

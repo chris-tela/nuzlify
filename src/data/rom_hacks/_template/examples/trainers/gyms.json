@@ -1,0 +1,17 @@
+{
+ "game": "example-hack",
+ "notes": "One line on anything unusual, such as a changed badge order.",
+ "gyms": [
+  {
+   "gym_number": 1,
+   "location": "Rustboro City",
+   "location_key": "rustboro gym",
+   "trainer_name": "Roxanne",
+   "leader_trainer_id": "EX_LEADER_ROXANNE",
+   "badge_name": "Stone Badge",
+   "badge_type": "Rock type Pokémon",
+   "badge_source": "emerald_1",
+   "level_cap": 15
+  }
+ ]
+}

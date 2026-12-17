@@ -1,0 +1,22 @@
+{
+  "game": "Pokemon Example Hack",
+  "display_name": "Example Hack",
+  "slug": "example-hack",
+  "version": "1.0",
+  "base_game": "Pokemon Emerald",
+  "region": "Hoenn",
+  "species_generation": 8,
+  "starters": ["treecko", "torchic", "mudkip"],
+  "difficulties": [],
+  "mechanics": "One line on what the hack changes: type chart, physical/special split, EVs, level caps.",
+  "level_caps": [
+    {"boss": "Leader Roxanne", "trainer_name": "Roxanne", "location": "Rustboro Gym", "battle_order": 2, "cap": 15}
+  ],
+  "sources": {
+    "documentation": "https://example.com/the-hack-authors-docs",
+    "export_date": "2026-01-01"
+  },
+  "pipeline": [
+    "parsers/parse_all.py"
+  ]
+}

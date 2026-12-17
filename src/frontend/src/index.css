@@ -1,0 +1,266 @@
+:root {
+  font-family: var(--font-body, system-ui, Avenir, Helvetica, Arial, sans-serif);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  /* Background color is now controlled by design-system.css via CSS variables */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Background and color are now controlled by design-system.css */
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Color scheme is now controlled by design-system.css and ThemeContext */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.modal-overlay { position: fixed; inset: 0; background-color: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 200; padding: 16px; overflow-y: auto; }
+.modal-overlay > .card { margin: auto; }
+
+.ability-tooltip-wrap:hover .ability-tooltip { display: block !important; }
+
+.edit-tabs { display: flex; gap: 4px; background: #1a1a2e; border-radius: 8px; padding: 4px; margin-bottom: 16px; }
+.edit-tab { flex: 1; padding: 8px 16px; background: none; border: none; border-radius: 6px; color: #888; cursor: pointer; font-size: 14px; transition: all 0.15s ease; }
+.edit-tab:hover:not(.active) { color: #bbb; background: rgba(255,255,255,0.05); }
+.edit-tab.active { color: #fff; background: var(--color-pokemon-primary); font-weight: 600; }
+.iv-calculator-tab { padding: 8px 0; }
+.iv-info-banner { background: #2a2a3e; border-left: 3px solid #6c5ce7; padding: 10px 14px; margin-bottom: 16px; font-size: 13px; color: #aaa; }
+.iv-import-banner { background: #1e3a1e; border-left: 3px solid #4caf50; padding: 10px 14px; margin-bottom: 16px; font-size: 13px; color: #a5d6a7; }
+.iv-instructions { color: #aaa; font-size: 13px; margin: 0 0 16px 0; }
+.iv-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.iv-table th { color: #888; text-align: left; font-size: 12px; text-transform: uppercase; padding: 6px 8px; }
+.iv-table td { padding: 8px; border-bottom: 1px solid #2a2a3e; }
+.iv-input { background: #2a2a3e; border: 1px solid #444; border-radius: 4px; padding: 6px 10px; color: #fff; width: 70px; }
+.iv-range { padding: 4px 10px; border-radius: 4px; font-weight: 600; }
+.iv-derived { font-size: 11px; color: #888; }
+.iv-actions { display: flex; gap: 12px; margin-top: 16px; justify-content: center; }
+.iv-btn { padding: 8px 16px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; }
+.iv-btn-primary { background: #6c5ce7; color: white; }
+.iv-btn-secondary { background: #2a2a3e; color: #aaa; border: 1px solid #444; }
+.iv-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.iv-success { color: #4caf50; font-size: 13px; margin-top: 8px; }
+.iv-error { color: #ef5350; font-size: 13px; margin-top: 8px; }
+.stat-nature-up { color: #4caf50; font-size: 11px; }
+.stat-nature-down { color: #ef5350; font-size: 11px; }
+.stat-meta { color: #888; font-size: 12px; margin: 8px 0 0; }
+.stat-hint { color: #888; font-size: 12px; margin: 4px 0 0; }
+
+@media (max-width: 480px) {
+  .iv-input { width: 52px; padding: 6px 4px; font-size: 13px; }
+  .iv-table { font-size: 12px; }
+  .iv-table th { padding: 4px 4px; font-size: 11px; }
+  .iv-table td { padding: 6px 4px; }
+  .iv-actions { flex-wrap: wrap; }
+}
+
+/* Dashboard party: each slot opens the Pokémon's editor. Hover and focus
+   take the Pokémon's own type colour (--slot-accent, set inline). */
+.party-slot { transition: border-color 120ms ease, background-color 120ms ease; }
+.party-slot:hover, .party-slot:focus-visible {
+  border-color: var(--slot-accent) !important;
+  background-color: color-mix(in srgb, var(--slot-accent) 8%, var(--color-bg-card)) !important;
+}
+.party-slot:focus-visible { outline: 2px solid var(--slot-accent); outline-offset: 2px; }
+.party-slot-edit {
+  position: absolute; top: 6px; right: 6px; width: 22px; height: 22px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-text-secondary); background: var(--color-bg-light);
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.party-slot:hover .party-slot-edit, .party-slot:focus-visible .party-slot-edit {
+  color: #fff; background: var(--slot-accent);
+}
+@media (prefers-reduced-motion: reduce) { .party-slot, .party-slot-edit { transition: none; } }
+
+/* Save import window and its route timeline. */
+.save-preview { --sp-pad: 24px; }
+.save-preview-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: var(--sp-pad); padding-bottom: 20px; }
+
+/* Thin scrollbar that floats inside its box: a pill in the border colour,
+   no track, inset from the ends so it never meets a rounded corner. */
+.thin-scroll { scrollbar-gutter: stable; }
+.thin-scroll::-webkit-scrollbar { width: 12px; }
+.thin-scroll::-webkit-scrollbar-track { background: transparent; margin: 10px 0; }
+.thin-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-border); border-radius: 999px;
+  border: 4px solid transparent; background-clip: padding-box; min-height: 40px;
+}
+.thin-scroll::-webkit-scrollbar-thumb:hover { background-color: #A855F7; }
+.thin-scroll::-webkit-scrollbar-button { display: none; height: 0; }
+.thin-scroll::-webkit-scrollbar-corner { background: transparent; }
+/* Browsers without the pseudo-elements (Firefox) get the standard thin bar. */
+@supports not selector(::-webkit-scrollbar) {
+  .thin-scroll { scrollbar-width: thin; scrollbar-color: var(--color-border) transparent; }
+}
+/* "Your route so far" header: the whole title is the expand button. */
+.route-toggle {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px; margin-left: -6px;
+  background: none; border: none; border-radius: 6px; cursor: pointer;
+  color: var(--color-text-primary); font: inherit; font-size: 1.1rem; font-weight: 700;
+}
+.route-toggle:hover { color: #A855F7; }
+.route-toggle:focus { outline: none; }
+.route-toggle:focus-visible { outline: 2px solid #A855F7; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .route-toggle svg { transition: none !important; } }
+.timeline-row { display: grid; grid-template-columns: 14px minmax(110px, 180px) 1fr; }
+@media (max-width: 560px) {
+  .save-preview { --sp-pad: 16px; }
+  /* Phones: the details drop under the route name. */
+  .timeline-row { grid-template-columns: 14px minmax(0, 1fr); row-gap: 4px; }
+  .timeline-row .timeline-detail { grid-column: 2; }
+  .timeline-row .timeline-detail:empty { display: none; }
+  /* Two Pokémon per line on a crowded row. */
+  .timeline-mons { --mon-cell: 108px; gap: 8px 10px !important; }
+  .timeline-area { font-size: 12px !important; padding: 5px 20px 5px 6px !important; background-position: right 6px center !important; }
+  /* Level always on its own line, so cells in a row line up. */
+  .timeline-mon-name { flex-direction: column; align-items: flex-start !important; gap: 1px !important; }
+}
+@media (max-width: 560px) {
+  /* The pixel font is too wide for a third-of-a-phone card. */
+  .party-slot { padding: 8px 4px !important; }
+  .party-slot-name { font-family: inherit !important; font-size: 0.75rem !important; letter-spacing: -0.01em; }
+  .edit-tab { padding: 8px 4px; font-size: 13px; white-space: nowrap; }
+}
+
+/* Major release title box (What's New): styled after an in-game text box. */
+.release-box {
+  --rb-ink: var(--color-text-primary);
+  position: relative; margin: 4px 0 18px; padding: 18px 18px 16px;
+  border: 3px solid var(--rb-ink); border-radius: 10px;
+  box-shadow: inset 0 0 0 3px var(--color-bg-card), inset 0 0 0 5px #A855F7;
+  background: color-mix(in srgb, #7E22CE 10%, var(--color-bg-card));
+  font-family: 'Press Start 2P', monospace;
+}
+.release-box-version {
+  font-size: 44px; line-height: 1; color: #A855F7;
+  text-shadow: 4px 4px 0 #581C87;
+  margin-bottom: 16px;
+}
+.release-box-title {
+  margin: 0; font-size: 12px; line-height: 1.6; color: var(--rb-ink);
+  display: flex; align-items: flex-end; gap: 8px; white-space: nowrap;
+}
+.release-box-typed {
+  display: inline-block; overflow: hidden; width: calc(var(--chars) * 1ch);
+  animation: release-type calc(var(--chars) * 45ms) steps(var(--chars), end) 250ms both;
+}
+.release-box-arrow {
+  font-size: 9px; color: #A855F7; margin-left: auto;
+  animation: release-blink 0.9s steps(1, end) infinite;
+}
+@keyframes release-type { from { width: 0; } }
+@keyframes release-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .release-box-typed, .release-box-arrow { animation: none; }
+}
+@media (max-width: 400px) {
+  .release-box-version { font-size: 36px; }
+  .release-box-title { font-size: 10px; }
+}
+.release-highlights { margin: 0; display: grid; gap: 12px; }
+.release-highlights dt { font-weight: 700; font-size: 0.9rem; color: var(--color-text-primary); }
+.release-highlights dd { margin: 2px 0 0; font-size: 0.85rem; line-height: 1.55; color: var(--color-text-secondary); }
+
+/* Routes page header: title centred between Back and Icon Legend, List | Map switch centred below */
+.routes-header {
+  position: sticky; top: 20px; z-index: 10; background-color: var(--color-bg-light);
+  padding: 12px 0; margin-bottom: 8px; display: grid; justify-items: center; gap: 16px;
+}
+.routes-header-bar { width: 100%; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; }
+.routes-header-side { display: flex; min-width: 0; }
+.routes-header-side-end { justify-content: flex-end; }
+.routes-header-title {
+  margin: 0; font-family: var(--font-pokemon); font-size: 1.5rem; color: var(--color-text-primary); text-align: center;
+}
+.routes-header-btn { font-size: 0.9rem; padding: 8px 16px; white-space: nowrap; }
+
+/* List | Map: a big, obvious switch */
+.routes-view-switch {
+  display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; border-radius: 14px;
+  background: var(--color-bg-card); border: 1px solid var(--color-border); min-width: 320px;
+}
+.routes-view-switch button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: inherit; font-weight: 700; font-size: 15px; color: var(--color-text-secondary);
+  background: none; border: 0; border-radius: 10px; padding: 10px 20px; min-height: 46px; cursor: pointer;
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease, color 150ms ease;
+}
+.routes-view-switch svg {
+  width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.routes-view-switch button[aria-pressed="true"] {
+  background: var(--color-pokemon-primary); color: #fff; box-shadow: 0 2px 10px rgba(147, 51, 234, 0.35);
+}
+.routes-view-switch button:active { transform: scale(0.97); }
+.routes-view-switch button:hover { border-color: transparent; }
+@media (hover: hover) and (pointer: fine) {
+  .routes-view-switch button[aria-pressed="false"]:hover { color: var(--color-text-primary); background: var(--color-bg-light); }
+}
+.routes-view-new {
+  font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1;
+  padding: 4px 6px; border-radius: 6px; background: var(--color-pokemon-primary); color: #fff;
+}
+@media (prefers-reduced-motion: reduce) { .routes-view-switch button { transition: background-color 150ms ease, color 150ms ease; } }
+
+@media (max-width: 600px) {
+  /* the title takes the top row; the two buttons share the next; the switch spans the width */
+  .routes-header { padding: 12px 0; gap: 12px; }
+  .routes-header-bar { grid-template-columns: 1fr 1fr; }
+  .routes-header-title { grid-column: 1 / -1; grid-row: 1; }
+  .routes-header-side, .routes-header-side-end { justify-content: stretch; }
+  .routes-header-btn { width: 100%; font-size: 0.85rem; padding: 8px 10px; }
+  .routes-view-switch { width: 100%; min-width: 0; }
+}
+/* small phones: "<- Dashboard" so the label fits its half of the row */
+@media (max-width: 420px) {
+  .routes-back-long { display: none; }
+}

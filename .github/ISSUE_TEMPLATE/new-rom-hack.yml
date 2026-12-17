@@ -1,0 +1,29 @@
+name: New rom hack
+description: Propose adding a rom hack. Read docs/contributing/adding-a-rom-hack.md first.
+labels: [rom-hack]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Rom hack and version
+      placeholder: Pokémon Example Hack 1.2
+    validations:
+      required: true
+  - type: input
+    id: base
+    attributes:
+      label: Base game
+      placeholder: Emerald, Platinum, FireRed, ...
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where is the data documented?
+      description: Links to the author's trainer docs, encounter tables, spreadsheets, wiki or decomp repository.
+    validations:
+      required: true
+  - type: checkboxes
+    id: who
+    attributes:
+      label: Who will write the parsers?
+      options:
+        - label: I'd like to write them (see docs/contributing/adding-a-rom-hack.md).

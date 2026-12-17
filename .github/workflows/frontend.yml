@@ -1,0 +1,38 @@
+name: Frontend
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: src/frontend
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: src/frontend/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Copy the sample data into place
+        working-directory: .
+        run: python scripts/sync_data.py pull
+      - run: npm ci
+      - name: Lint (reported, not yet enforced)
+        run: npm run lint
+        continue-on-error: true
+      - name: Tests
+        run: npx vitest run
+      - name: Build
+        run: npm run build

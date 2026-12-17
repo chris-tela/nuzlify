@@ -1,0 +1,7297 @@
+{
+ "mapId": "platinum",
+ "title": "Platinum",
+ "group": "Gen IV",
+ "guide": "/guides/platinum",
+ "norates": false,
+ "versions": [
+  {
+   "name": "platinum",
+   "label": "Platinum"
+  }
+ ],
+ "generatedAt": "2026-12-01",
+ "families": {
+  "abomasnow": "snover",
+  "abra": "abra",
+  "absol": "absol",
+  "aerodactyl": "aerodactyl",
+  "aipom": "aipom",
+  "anorith": "anorith",
+  "arbok": "ekans",
+  "ariados": "spinarak",
+  "aron": "aron",
+  "azelf": "azelf",
+  "azumarill": "azurill",
+  "azurill": "azurill",
+  "bagon": "bagon",
+  "baltoy": "baltoy",
+  "banette": "shuppet",
+  "barboach": "barboach",
+  "beautifly": "wurmple",
+  "beldum": "beldum",
+  "bellsprout": "bellsprout",
+  "bibarel": "bidoof",
+  "bidoof": "bidoof",
+  "bonsly": "bonsly",
+  "bronzong": "bronzor",
+  "bronzor": "bronzor",
+  "budew": "budew",
+  "buizel": "buizel",
+  "buneary": "buneary",
+  "burmy": "burmy",
+  "cacnea": "cacnea",
+  "cacturne": "cacnea",
+  "camerupt": "numel",
+  "carnivine": "carnivine",
+  "carvanha": "carvanha",
+  "cascoon": "wurmple",
+  "castform": "castform",
+  "caterpie": "caterpie",
+  "chansey": "happiny",
+  "chatot": "chatot",
+  "cherubi": "cherubi",
+  "chimchar": "chimchar",
+  "chimecho": "chingling",
+  "chinchou": "chinchou",
+  "chingling": "chingling",
+  "clefairy": "cleffa",
+  "cleffa": "cleffa",
+  "combee": "combee",
+  "corphish": "corphish",
+  "corsola": "corsola",
+  "cranidos": "cranidos",
+  "crawdaunt": "corphish",
+  "croagunk": "croagunk",
+  "cubone": "cubone",
+  "darkrai": "darkrai",
+  "delibird": "delibird",
+  "dewgong": "seel",
+  "dialga": "dialga",
+  "diglett": "diglett",
+  "ditto": "ditto",
+  "doduo": "doduo",
+  "dragonair": "dratini",
+  "drapion": "skorupi",
+  "dratini": "dratini",
+  "drifloon": "drifloon",
+  "drowzee": "drowzee",
+  "dugtrio": "diglett",
+  "dunsparce": "dunsparce",
+  "dusclops": "duskull",
+  "duskull": "duskull",
+  "dustox": "dustox",
+  "eevee": "eevee",
+  "ekans": "ekans",
+  "electabuzz": "elekid",
+  "electrike": "electrike",
+  "exeggcute": "exeggcute",
+  "farfetchd": "farfetchd",
+  "fearow": "spearow",
+  "feebas": "feebas",
+  "finneon": "finneon",
+  "flaaffy": "mareep",
+  "floatzel": "buizel",
+  "gabite": "gible",
+  "gastly": "gastly",
+  "gastrodon": "shellos",
+  "gengar": "gastly",
+  "geodude": "geodude",
+  "gible": "gible",
+  "girafarig": "girafarig",
+  "giratina-altered": "giratina-altered",
+  "gligar": "gligar",
+  "gloom": "oddish",
+  "golbat": "zubat",
+  "goldeen": "goldeen",
+  "golduck": "psyduck",
+  "graveler": "geodude",
+  "grimer": "grimer",
+  "growlithe": "growlithe",
+  "gulpin": "gulpin",
+  "gyarados": "magikarp",
+  "happiny": "happiny",
+  "haunter": "gastly",
+  "heatran": "heatran",
+  "heracross": "heracross",
+  "hippopotas": "hippopotas",
+  "hippowdon": "hippopotas",
+  "hoothoot": "hoothoot",
+  "hoppip": "hoppip",
+  "horsea": "horsea",
+  "houndour": "houndour",
+  "igglybuff": "igglybuff",
+  "illumise": "illumise",
+  "jigglypuff": "igglybuff",
+  "jynx": "smoochum",
+  "kabuto": "kabuto",
+  "kadabra": "abra",
+  "kakuna": "weedle",
+  "kangaskhan": "kangaskhan",
+  "kecleon": "kecleon",
+  "kirlia": "ralts",
+  "koffing": "koffing",
+  "krabby": "krabby",
+  "kricketot": "kricketot",
+  "kricketune": "kricketot",
+  "lapras": "lapras",
+  "larvitar": "larvitar",
+  "ledian": "ledyba",
+  "lickitung": "lickitung",
+  "lileep": "lileep",
+  "lombre": "lotad",
+  "lotad": "lotad",
+  "loudred": "whismur",
+  "lumineon": "finneon",
+  "lunatone": "lunatone",
+  "luvdisc": "luvdisc",
+  "luxio": "shinx",
+  "machoke": "machop",
+  "machop": "machop",
+  "magcargo": "slugma",
+  "magikarp": "magikarp",
+  "magmar": "magby",
+  "magnemite": "magnemite",
+  "magneton": "magnemite",
+  "makuhita": "makuhita",
+  "mankey": "mankey",
+  "mantyke": "mantyke",
+  "mareep": "mareep",
+  "marill": "azurill",
+  "masquerain": "surskit",
+  "mawile": "mawile",
+  "medicham": "meditite",
+  "meditite": "meditite",
+  "meowth": "meowth",
+  "metapod": "caterpie",
+  "miltank": "miltank",
+  "mime-jr": "mime-jr",
+  "minun": "minun",
+  "mr-mime": "mime-jr",
+  "munchlax": "munchlax",
+  "natu": "natu",
+  "nidoran-f": "nidoran-f",
+  "nidoran-m": "nidoran-m",
+  "nidorina": "nidoran-f",
+  "nidorino": "nidoran-m",
+  "nincada": "nincada",
+  "noctowl": "hoothoot",
+  "nosepass": "nosepass",
+  "numel": "numel",
+  "nuzleaf": "seedot",
+  "octillery": "remoraid",
+  "oddish": "oddish",
+  "omanyte": "omanyte",
+  "onix": "onix",
+  "pachirisu": "pachirisu",
+  "palkia": "palkia",
+  "paras": "paras",
+  "pelipper": "wingull",
+  "phanpy": "phanpy",
+  "pichu": "pichu",
+  "pidgey": "pidgey",
+  "pikachu": "pichu",
+  "piloswine": "swinub",
+  "pineco": "pineco",
+  "pinsir": "pinsir",
+  "piplup": "piplup",
+  "plusle": "plusle",
+  "poliwag": "poliwag",
+  "poliwhirl": "poliwag",
+  "ponyta": "ponyta",
+  "poochyena": "poochyena",
+  "porygon": "porygon",
+  "primeape": "mankey",
+  "psyduck": "psyduck",
+  "quagsire": "wooper",
+  "qwilfish": "qwilfish",
+  "ralts": "ralts",
+  "raticate": "rattata",
+  "rattata": "rattata",
+  "regigigas": "regigigas",
+  "relicanth": "relicanth",
+  "remoraid": "remoraid",
+  "rhydon": "rhyhorn",
+  "rhyhorn": "rhyhorn",
+  "riolu": "riolu",
+  "roselia": "budew",
+  "rotom": "rotom",
+  "sableye": "sableye",
+  "sandshrew": "sandshrew",
+  "sandslash": "sandshrew",
+  "scyther": "scyther",
+  "seadra": "horsea",
+  "seaking": "goldeen",
+  "sealeo": "spheal",
+  "seedot": "seedot",
+  "sentret": "sentret",
+  "seviper": "seviper",
+  "shellder": "shellder",
+  "shellos": "shellos",
+  "shieldon": "shieldon",
+  "shinx": "shinx",
+  "shroomish": "shroomish",
+  "shuckle": "shuckle",
+  "silcoon": "wurmple",
+  "skarmory": "skarmory",
+  "skitty": "skitty",
+  "skorupi": "skorupi",
+  "slakoth": "slakoth",
+  "slowpoke": "slowpoke",
+  "slugma": "slugma",
+  "smeargle": "smeargle",
+  "smoochum": "smoochum",
+  "sneasel": "sneasel",
+  "snorunt": "snorunt",
+  "snover": "snover",
+  "snubbull": "snubbull",
+  "solrock": "solrock",
+  "spearow": "spearow",
+  "spinda": "spinda",
+  "spiritomb": "spiritomb",
+  "spoink": "spoink",
+  "stantler": "stantler",
+  "staravia": "starly",
+  "starly": "starly",
+  "staryu": "staryu",
+  "steelix": "onix",
+  "sudowoodo": "bonsly",
+  "sunkern": "sunkern",
+  "surskit": "surskit",
+  "swablu": "swablu",
+  "swellow": "taillow",
+  "swinub": "swinub",
+  "tangela": "tangela",
+  "tauros": "tauros",
+  "teddiursa": "teddiursa",
+  "tentacool": "tentacool",
+  "tentacruel": "tentacool",
+  "togepi": "togepi",
+  "torkoal": "torkoal",
+  "toxicroak": "croagunk",
+  "tropius": "tropius",
+  "turtwig": "turtwig",
+  "tyrogue": "tyrogue",
+  "unown": "unown",
+  "ursaring": "teddiursa",
+  "uxie": "uxie",
+  "venomoth": "venonat",
+  "venonat": "venonat",
+  "volbeat": "volbeat",
+  "voltorb": "voltorb",
+  "vulpix": "vulpix",
+  "wailmer": "wailmer",
+  "wailord": "wailmer",
+  "weedle": "weedle",
+  "weepinbell": "bellsprout",
+  "weezing": "koffing",
+  "whiscash": "barboach",
+  "wingull": "wingull",
+  "wobbuffet": "wynaut",
+  "wooper": "wooper",
+  "wurmple": "wurmple",
+  "yanma": "yanma",
+  "zangoose": "zangoose",
+  "zigzagoon": "zigzagoon",
+  "zubat": "zubat"
+ },
+ "places": [
+  {
+   "slug": "twinleaf-town",
+   "name": "twinleaf-town",
+   "label": "Twinleaf Town",
+   "order": 0,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "twinleaf-town",
+     "label": "Twinleaf Town",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 35
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sinnoh-route-201",
+   "name": "sinnoh-route-201",
+   "label": "Route 201",
+   "order": 1,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sinnoh-route-201",
+     "label": "Sinnoh Route 201",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "nidoran-f"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 11
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nidoran-m"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 11
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "growlithe"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 2
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "doduo"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 2
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "swarm"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 50,
+           "time-night": 40,
+           "time-morning": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 50,
+           "time-night": 50,
+           "time-morning": 40
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "turtwig"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "chimchar"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "piplup"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "gift",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lake-verity",
+   "name": "lake-verity",
+   "label": "Lake Verity",
+   "order": 2,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "lake-verity-after-galactic-intervention",
+     "label": "Lake Verity After Galactic Intervention",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wobbuffet"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 22
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lunatone"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "solrock"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "lake-verity-before-galactic-intervention",
+     "label": "Lake Verity Before Galactic Intervention",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 50,
+           "time-night": 40,
+           "time-morning": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 50,
+           "time-night": 60,
+           "time-morning": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wobbuffet"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 22
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lunatone"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "solrock"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 25
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sandgem-town",
+   "name": "sandgem-town",
+   "label": "Sandgem Town",
+   "order": 3,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "sinnoh-route-202",
+   "name": "sinnoh-route-202",
+   "label": "Route 202",
+   "order": 4,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sinnoh-route-202",
+     "label": "Sinnoh Route 202",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "growlithe"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 2
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sentret"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 22
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 20,
+           "time-night": 10,
+           "time-morning": 20
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 2
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 50,
+           "time-night": 50,
+           "time-morning": 40
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zigzagoon"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "swarm"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shinx"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 30
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jubilife-city",
+   "name": "jubilife-city",
+   "label": "Jubilife City",
+   "order": 5,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "sinnoh-route-203",
+   "name": "sinnoh-route-203",
+   "label": "Route 203",
+   "order": 6,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sinnoh-route-203",
+     "label": "Sinnoh Route 203",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "abra"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cubone"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 40
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "swarm"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 35,
+           "time-night": 25,
+           "time-morning": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 25,
+           "time-night": 15,
+           "time-morning": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shinx"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Emerald)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lotad"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oreburgh-gate",
+   "name": "oreburgh-gate",
+   "label": "Oreburgh Gate",
+   "order": 7,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "oreburgh-gate-1f",
+     "label": "Oreburgh Gate 1F",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 50
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "oreburgh-gate-b1f",
+     "label": "Oreburgh Gate B1F",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 30
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 60
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "barboach"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "whiscash"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oreburgh-city",
+   "name": "oreburgh-city",
+   "label": "Oreburgh City",
+   "order": 8,
+   "hasWild": false,
+   "areas": [
+    {
+     "name": "oreburgh-city-north-west-house",
+     "label": "Oreburgh City North West House",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "abra"
+        },
+        {
+         "min_level": 1
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "oreburgh-city-oreburgh-mining-museum",
+     "label": "Oreburgh City Oreburgh Mining Museum",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "omanyte"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kabuto"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aerodactyl"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lileep"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "anorith"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cranidos"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shieldon"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 20
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oreburgh-mine",
+   "name": "oreburgh-mine",
+   "label": "Oreburgh Mine",
+   "order": 9,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "oreburgh-mine-1f",
+     "label": "Oreburgh Mine 1F",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 65
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 7
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "oreburgh-mine-b1f",
+     "label": "Oreburgh Mine B1F",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "geodude"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 65
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 6
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "onix"
+        },
+        {
+         "min_level": 7
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oreburgh-gym",
+   "name": "oreburgh-gym",
+   "label": "Oreburgh Gym",
+   "order": 10,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "sinnoh-route-204",
+   "name": "sinnoh-route-204",
+   "label": "Route 204",
+   "order": 11,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sinnoh-route-204-north-towards-floaroma-town",
+     "label": "Sinnoh Route 204 North Towards Floaroma Town",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 8
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "budew"
+        },
+        {
+         "min_level": 8
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 25,
+           "time-night": 15,
+           "time-morning": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "sunkern"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 22
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 9
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shinx"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (LeafGreen)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Emerald)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lotad"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "sinnoh-route-204-south-towards-jubilife-city",
+     "label": "Sinnoh Route 204 South Towards Jubilife City",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 3
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-night": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "budew"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 25,
+           "time-night": 15,
+           "time-morning": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 4
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "time-day": 10,
+           "time-morning": 10
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "starly"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 6
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 25
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shinx"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 15
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (LeafGreen)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Emerald)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lotad"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 5
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 8
+          },
+          "method": "walk",
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "goldeen"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seaking"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ravaged-path",
+   "name": "ravaged-path",
+   "label": "Ravaged Path",
+   "order": 12,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "ravaged-path",
+     "label": "Ravaged Path",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "zubat"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 65
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 30
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 4
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 35
+          },
+          "method": "walk",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 60
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "barboach"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golbat"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 5
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "whiscash"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "floaroma-town",
+   "name": "floaroma-town",
+   "label": "Floaroma Town",
+   "order": 13,
+   "hasWild": false,
+   "areas": []
+  },
+  {
+   "slug": "floaroma-meadow",
+   "name": "floaroma-meadow",
+   "label": "Floaroma Meadow",
+   "order": 14,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "floaroma-meadow",
+     "label": "Floaroma Meadow",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 10,
+           "honey-tree-group-b": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "burmy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 20,
+           "honey-tree-group-b": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "combee"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 40,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cherubi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 10,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "munchlax"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "valley-windworks",
+   "name": "valley-windworks",
+   "label": "Valley Windworks",
+   "order": 15,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "valley-windworks",
+     "label": "Valley Windworks",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 15,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "burmy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 40,
+           "honey-tree-group-a": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "combee"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 40,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cherubi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 20,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "munchlax"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "electrike"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": true,
+          "special_condition": "swarm"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pachirisu"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "buizel"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 25
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellos"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "mareep"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 22
+          },
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shinx"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "drifloon"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "static",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellder"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 50
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastrodon"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 9
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sinnoh-route-205",
+   "name": "sinnoh-route-205",
+   "label": "Route 205",
+   "order": 16,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "sinnoh-route-205-east-towards-eterna-city",
+     "label": "Sinnoh Route 205 East Towards Eterna City",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 15,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "burmy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 40,
+           "honey-tree-group-a": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "combee"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 40,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cherubi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 20,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "munchlax"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "barboach"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "budew"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 28,
+           "time-day": 38,
+           "time-night": 28
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lotad"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 8
+          },
+          "special": true,
+          "special_condition": "dual-slot (Sapphire)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slowpoke"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 22
+          },
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "silcoon"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cascoon"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "beautifly"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dustox"
+        },
+        {
+         "min_level": 15
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 90
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "whiscash"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "sinnoh-route-205-south-towards-floaroma-town",
+     "label": "Sinnoh Route 205 South Towards Floaroma Town",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "old-rod",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 55
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 15,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "burmy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 40,
+           "honey-tree-group-a": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "combee"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 40,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cherubi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 20,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "munchlax"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pachirisu"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellos"
+        },
+        {
+         "min_level": 9
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 65
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "surf",
+          "rates": {
+           "default": 60
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoppip"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 22
+          },
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 10
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "buizel"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "finneon"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "good-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacool"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "tentacruel"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "shellder"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 50
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 15
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastrodon"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "surf",
+          "rates": {
+           "default": 9
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 40
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "lumineon"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "super-rod",
+          "rates": {
+           "default": 45
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "eterna-forest",
+   "name": "eterna-forest",
+   "label": "Eterna Forest",
+   "order": 17,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "eterna-forest",
+     "label": "Eterna Forest",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "aipom"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 15,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "heracross"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "wurmple"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-day": 10
+          },
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "burmy"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 40,
+           "honey-tree-group-a": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "combee"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-a": 40,
+           "honey-tree-group-b": 20
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cherubi"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "honey-tree-group-b": 20,
+           "honey-tree-group-a": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "munchlax"
+        },
+        {
+         "min_level": 5
+        },
+        {
+         "max_level": 15
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "honey-tree",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "slakoth"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 11
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 40
+          },
+          "special": true,
+          "special_condition": "swarm"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kricketot"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 10,
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "budew"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-morning": 30,
+           "time-day": 40,
+           "time-night": 30
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "nincada"
+        },
+        {
+         "min_level": 11
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 22
+          },
+          "special": true,
+          "special_condition": "radar"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "buneary"
+        },
+        {
+         "min_level": 11
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 24
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "hoothoot"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "time-night": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "silcoon"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "cascoon"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 5
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "bidoof"
+        },
+        {
+         "min_level": 12
+        },
+        {
+         "max_level": 12
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 10
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "caterpie"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "metapod"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": true,
+          "special_condition": "dual-slot (FireRed)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "weedle"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": true,
+          "special_condition": "dual-slot (LeafGreen)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "kakuna"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": true,
+          "special_condition": "dual-slot (LeafGreen)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gastly"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 4
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "pineco"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 8
+          },
+          "special": true,
+          "special_condition": "dual-slot (Emerald)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "seedot"
+        },
+        {
+         "min_level": 13
+        },
+        {
+         "max_level": 13
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 8
+          },
+          "special": true,
+          "special_condition": "dual-slot (Ruby)"
+         }
+        ]
+       ],
+       [
+        {
+         "name": "beautifly"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "dustox"
+        },
+        {
+         "min_level": 14
+        },
+        {
+         "max_level": 14
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "walk",
+          "rates": {
+           "default": 1
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "eterna-city",
+   "name": "eterna-city",
+   "label": "Eterna City",
+   "order": 18,
+   "hasWild": true,
+   "areas": [
+    {
+     "name": "eterna-city",
+     "label": "Eterna City",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "magikarp"
+        },
+        {
+         "min_level": 3
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 100
+          },
+          "method": "old-rod",
+          "special": false,
+          "special_condition": null
+         },
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "barboach"
+        },
+        {
+         "min_level": 10
+        },
+        {
+         "max_level": 25
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "good-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "psyduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 30
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 90
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "golduck"
+        },
+        {
+         "min_level": 20
+        },
+        {
+         "max_level": 40
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 10
+          },
+          "method": "surf",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "gyarados"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 55
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ],
+       [
+        {
+         "name": "whiscash"
+        },
+        {
+         "min_level": 30
+        },
+        {
+         "max_level": 55
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "rates": {
+           "default": 45
+          },
+          "method": "super-rod",
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "eterna-city-eterna-condominiums",
+     "label": "Eterna City Eterna Condominiums",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "chatot"
+        },
+        {
+         "min_level": 1
+        },
+        {
+         "max_level": 100
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "npc-trade",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "name": "eterna-city-west-gate",
+     "label": "Eterna City West Gate",
+     "encounters": {
+      "platinum": [
+       [
+        {
+         "name": "togepi"
+        },
+        {
+         "min_level": 1
+        },
+        {
+         "max_level": 1
+        },
+        {
+         "game_name": "platinum"
+        },
+        {
+         "region_name": "sinnoh"
+        },
+        [
+         {
+          "method": "gift-egg",
+          "rates": {
+           "default": 100
+          },
+          "special": false,
+          "special_condition": null
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "eterna-gym",
+   "name": "eterna-gym",
+   "label": "Eterna Gym",
+   "order": 19,
+   "hasWild": false,
+   "areas": []
+  }
+ ]
+}

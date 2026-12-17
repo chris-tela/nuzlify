@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/special_encounters.schema.json",
+  "title": "Rom hack gifts, trades and static encounters (locations/special_encounters.json)",
+  "type": "object",
+  "required": [
+    "game",
+    "encounters"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "encounters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pokemon_name",
+          "slug",
+          "category",
+          "method",
+          "location"
+        ],
+        "properties": {
+          "pokemon_name": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "method": {
+            "type": "string"
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_raw": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "0 when the level depends on the player."
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "game_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

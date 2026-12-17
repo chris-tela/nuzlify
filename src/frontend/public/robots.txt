@@ -1,0 +1,29 @@
+# Content Signals (https://contentsignals.org): how this site's content may be used.
+# search: building a search index and showing links and excerpts. ai-input: using
+# content as input to AI answers (retrieval, grounding). ai-train: training AI models.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Allow: /damage-calculator
+Allow: /faq
+Allow: /login
+Allow: /info
+Allow: /guides
+Allow: /guides/
+
+Disallow: /api/
+Disallow: /auth/
+Disallow: /game-files
+Disallow: /dashboard
+Disallow: /team
+Disallow: /routes
+Disallow: /gyms
+Disallow: /trainer
+Disallow: /trainers
+Disallow: /starters
+Disallow: /icon-legend
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+Disallow: /*?*page=
+
+Sitemap: https://nuzlify.com/sitemap.xml

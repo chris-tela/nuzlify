@@ -1,0 +1,193 @@
+{
+ "generatedAt": "2026-12-01",
+ "maps": [
+  {
+   "mapId": "red-blue",
+   "title": "Red & Blue",
+   "group": "Gen I",
+   "versions": [
+    {
+     "name": "red",
+     "label": "Red"
+    },
+    {
+     "name": "blue",
+     "label": "Blue"
+    }
+   ],
+   "places": 61,
+   "pages": 44
+  },
+  {
+   "mapId": "yellow",
+   "title": "Yellow",
+   "group": "Gen I",
+   "versions": [
+    {
+     "name": "yellow",
+     "label": "Yellow"
+    }
+   ],
+   "places": 61,
+   "pages": 44
+  },
+  {
+   "mapId": "gold-silver",
+   "title": "Gold & Silver",
+   "group": "Gen II",
+   "versions": [
+    {
+     "name": "gold",
+     "label": "Gold"
+    },
+    {
+     "name": "silver",
+     "label": "Silver"
+    }
+   ],
+   "places": 18,
+   "pages": 14
+  },
+  {
+   "mapId": "crystal",
+   "title": "Crystal",
+   "group": "Gen II",
+   "versions": [
+    {
+     "name": "crystal",
+     "label": "Crystal"
+    }
+   ],
+   "places": 17,
+   "pages": 13
+  },
+  {
+   "mapId": "ruby-sapphire",
+   "title": "Ruby & Sapphire",
+   "group": "Gen III",
+   "versions": [
+    {
+     "name": "ruby",
+     "label": "Ruby"
+    },
+    {
+     "name": "sapphire",
+     "label": "Sapphire"
+    }
+   ],
+   "places": 16,
+   "pages": 11
+  },
+  {
+   "mapId": "emerald",
+   "title": "Emerald",
+   "group": "Gen III",
+   "versions": [
+    {
+     "name": "emerald",
+     "label": "Emerald"
+    }
+   ],
+   "places": 16,
+   "pages": 11
+  },
+  {
+   "mapId": "firered-leafgreen",
+   "title": "FireRed & LeafGreen",
+   "group": "Gen III",
+   "versions": [
+    {
+     "name": "firered",
+     "label": "FireRed"
+    },
+    {
+     "name": "leafgreen",
+     "label": "LeafGreen"
+    }
+   ],
+   "places": 12,
+   "pages": 9
+  },
+  {
+   "mapId": "diamond-pearl",
+   "title": "Diamond & Pearl",
+   "group": "Gen IV",
+   "versions": [
+    {
+     "name": "diamond",
+     "label": "Diamond"
+    },
+    {
+     "name": "pearl",
+     "label": "Pearl"
+    }
+   ],
+   "places": 25,
+   "pages": 17
+  },
+  {
+   "mapId": "platinum",
+   "title": "Platinum",
+   "group": "Gen IV",
+   "versions": [
+    {
+     "name": "platinum",
+     "label": "Platinum"
+    }
+   ],
+   "places": 20,
+   "pages": 14
+  },
+  {
+   "mapId": "heartgold-soulsilver",
+   "title": "HeartGold & SoulSilver",
+   "group": "Gen IV",
+   "versions": [
+    {
+     "name": "heartgold",
+     "label": "HeartGold"
+    },
+    {
+     "name": "soulsilver",
+     "label": "SoulSilver"
+    }
+   ],
+   "places": 17,
+   "pages": 13
+  },
+  {
+   "mapId": "black-white",
+   "title": "Black & White",
+   "group": "Gen V",
+   "versions": [
+    {
+     "name": "black",
+     "label": "Black"
+    },
+    {
+     "name": "white",
+     "label": "White"
+    }
+   ],
+   "places": 12,
+   "pages": 6
+  },
+  {
+   "mapId": "black-2-white-2",
+   "title": "Black 2 & White 2",
+   "group": "Gen V",
+   "versions": [
+    {
+     "name": "black-2",
+     "label": "Black 2"
+    },
+    {
+     "name": "white-2",
+     "label": "White 2"
+    }
+   ],
+   "places": 10,
+   "pages": 6
+  }
+ ]
+}

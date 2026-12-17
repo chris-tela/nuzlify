@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/locations_ordered.schema.json",
+  "title": "Rom hack walkthrough order (locations/locations_ordered.json)",
+  "description": "Every place in the hack, in the order a player reaches them. Drives route progress and the encounter list.",
+  "type": "object",
+  "required": [
+    "game",
+    "locations"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "total_locations": {
+      "type": "integer"
+    },
+    "locations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "order",
+          "name",
+          "category"
+        ],
+        "properties": {
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "description": "Lower-case location name, e.g. \"route 101\"."
+          },
+          "category": {
+            "type": "string"
+          },
+          "part": {
+            "type": "integer"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

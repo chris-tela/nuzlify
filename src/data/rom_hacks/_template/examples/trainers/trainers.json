@@ -1,0 +1,89 @@
+{
+ "game": "example-hack",
+ "source": "https://example.com/the-hack-authors-docs",
+ "trainers": [
+  {
+   "id": "EX_YOUNGSTER_CALVIN_ROUTE_102",
+   "trainer_name": "Calvin",
+   "trainer_class": "Youngster",
+   "sprite": "",
+   "pic": null,
+   "location": "Route 102",
+   "location_key": "route 102",
+   "map": null,
+   "is_double_battle": false,
+   "trainer_items": [],
+   "starter_filter": null,
+   "fight_label": null,
+   "is_post_game": false,
+   "is_rematch": false,
+   "battle_order": 1,
+   "pokemon": [
+    {
+     "name": "Zigzagoon",
+     "lookup_name": "zigzagoon",
+     "gender": null,
+     "level": 5,
+     "ability": "Pickup",
+     "item": null,
+     "nature": null,
+     "moves": ["Tackle", "Growl"],
+     "ivs": null,
+     "evs": null,
+     "shiny": false,
+     "tera_type": null,
+     "moves_default": false
+    }
+   ]
+  },
+  {
+   "id": "EX_LEADER_ROXANNE",
+   "trainer_name": "Roxanne",
+   "trainer_class": "Leader",
+   "sprite": "",
+   "pic": null,
+   "location": "Rustboro Gym",
+   "location_key": "rustboro gym",
+   "map": null,
+   "is_double_battle": false,
+   "trainer_items": ["Potion"],
+   "starter_filter": null,
+   "fight_label": "Roxanne",
+   "is_post_game": false,
+   "is_rematch": false,
+   "battle_order": 2,
+   "pokemon": [
+    {
+     "name": "Geodude",
+     "lookup_name": "geodude",
+     "gender": "f",
+     "level": 14,
+     "ability": "Sturdy",
+     "item": null,
+     "nature": "Adamant",
+     "moves": ["Tackle", "Defense Curl", "Rock Throw"],
+     "ivs": {"hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31},
+     "evs": null,
+     "shiny": false,
+     "tera_type": null,
+     "moves_default": false
+    },
+    {
+     "name": "Nosepass",
+     "lookup_name": "nosepass",
+     "gender": "f",
+     "level": 15,
+     "ability": "Sturdy",
+     "item": "Oran Berry",
+     "nature": "Bold",
+     "moves": ["Rock Tomb", "Harden", "Block"],
+     "ivs": {"hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31},
+     "evs": null,
+     "shiny": false,
+     "tera_type": null,
+     "moves_default": false
+    }
+   ]
+  }
+ ]
+}

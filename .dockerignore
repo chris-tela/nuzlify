@@ -1,0 +1,12 @@
+myenv/
+src/backend/myenv/
+src/frontend/node_modules/
+src/frontend/dist/
+docs/
+.env
+.env.example
+.git/
+.gitignore
+*.md
+__pycache__/
+*.pyc

@@ -1,0 +1,32 @@
+{
+  "protocolVersion": "2025-11-25",
+  "serverInfo": {
+    "name": "nuzlify",
+    "title": "Nuzlify",
+    "version": "1.0.0"
+  },
+  "description": "Read-only access to Nuzlify's public Pokémon Nuzlocke content: guides, region maps and route encounter tables, as Markdown.",
+  "documentation": "https://nuzlify.com/agents.md",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://nuzlify.com/mcp"
+  },
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "tools": [
+    {
+      "name": "search_site",
+      "title": "Search Nuzlify",
+      "description": "Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps), region maps and route pages listing every wild Pokémon with levels and rates, the damage calculator and the FAQ. Returns Markdown results with page URLs."
+    },
+    {
+      "name": "get_page",
+      "title": "Read a Nuzlify page",
+      "description": "Get a Nuzlify page as Markdown, such as a guide or a route’s encounter table. Pass a URL from search_site, or a path like /guides/emerald."
+    }
+  ]
+}

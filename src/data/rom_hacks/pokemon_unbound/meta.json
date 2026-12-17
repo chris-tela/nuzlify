@@ -1,0 +1,17 @@
+{
+  "game": "Pokemon Unbound",
+  "slug": "unbound",
+  "cover_art": "unbound.webp",
+  "version": "2.1.1.1",
+  "base_game": "Pokemon FireRed",
+  "region": "Borrius",
+  "species_generation": 8,
+  "starters": ["beldum", "larvitar", "gible"],
+  "difficulties": ["Regular", "Difficult", "Expert", "Insane"],
+  "source_files": [
+    "Pokémon Unbound 2.1.1.1 Trainers Doc - Regular Trainers [WIP].xlsx",
+    "Pokémon Unbound 2.1.1.1 Trainers Doc - Difficult Bosses [WIP].xlsx",
+    "Pokémon Unbound 2.1.1.1 Trainers Doc - Expert Bosses [WIP].xlsx",
+    "Pokémon Unbound 2.1.1.1 Trainers Doc - Insane Bosses [WIP].xlsx"
+  ]
+}
