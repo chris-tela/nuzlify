@@ -1,4 +1,17 @@
 import { DiscordIcon, DISCORD_INVITE_URL } from './DiscordIcon';
+import { GitHubIcon, GITHUB_REPO_URL } from './GitHubIcon';
+
+function GitHubLine({ marginTop }: { marginTop: string }) {
+  return (
+    <p style={{ margin: `${marginTop} 0 0`, fontSize: '0.8rem', color: 'var(--color-text-secondary)', textAlign: 'center' }}>
+      Nuzlify is open source.{' '}
+      <a className="app-footer-social" href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">
+        <GitHubIcon size={13} />
+        View it on GitHub
+      </a>
+    </p>
+  );
+}
 
 interface DiscordCardProps {
   variant: 'hero' | 'compact';
@@ -93,6 +106,7 @@ export function DiscordCard({ variant }: DiscordCardProps) {
           >
             Join Discord Server
           </a>
+          <GitHubLine marginTop="16px" />
         </div>
       </section>
     );
@@ -191,6 +205,7 @@ export function DiscordCard({ variant }: DiscordCardProps) {
         <DiscordIcon size={18} />
         Join Discord Server
       </a>
+      <GitHubLine marginTop="0" />
     </div>
   );
 }

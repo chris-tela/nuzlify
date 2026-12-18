@@ -1,6 +1,7 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { APP_VERSION, changelog, type ChangelogEntry } from '../data/changelog';
+import { ChangeText } from './ChangeText';
 
 const STORAGE_KEY = 'last_seen_version';
 const OPEN_EVENT = 'nuzlify:open-changelog';
@@ -93,7 +94,7 @@ export function ChangelogModal() {
             </h3>
             <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '0.8rem', lineHeight: 1.6, color: 'var(--color-text-secondary, #888)' }}>
               {currentEntry.changes.map((c, i) => (
-                <li key={i}>{c}</li>
+                <li key={i}><ChangeText text={c} /></li>
               ))}
             </ul>
           </div>
@@ -106,7 +107,7 @@ export function ChangelogModal() {
             </h3>
             <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '0.85rem', lineHeight: 1.7 }}>
               {currentEntry.changes.map((c, i) => (
-                <li key={i} style={{ color: 'var(--color-text-primary)' }}>{c}</li>
+                <li key={i} style={{ color: 'var(--color-text-primary)' }}><ChangeText text={c} /></li>
               ))}
             </ul>
           </div>
@@ -127,7 +128,7 @@ export function ChangelogModal() {
                 </div>
                 <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '0.8rem', lineHeight: 1.6, color: 'var(--color-text-secondary, #888)' }}>
                   {entry.changes.map((c, i) => (
-                    <li key={i}>{c}</li>
+                    <li key={i}><ChangeText text={c} /></li>
                   ))}
                 </ul>
               </div>

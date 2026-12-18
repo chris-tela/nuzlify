@@ -5,6 +5,7 @@
 import { Link } from 'react-router-dom';
 import { APP_VERSION } from '../data/changelog';
 import { DiscordIcon, DISCORD_INVITE_URL } from './DiscordIcon';
+import { GitHubIcon, GITHUB_REPO_URL } from './GitHubIcon';
 
 export function AppFooter() {
   return (
@@ -37,9 +38,14 @@ export function AppFooter() {
         FAQ
       </Link>
       <span style={{ margin: '0 6px' }}>·</span>
-      <a className="app-footer-discord" href={DISCORD_INVITE_URL} target="_blank" rel="noopener noreferrer">
+      <a className="app-footer-social" href={DISCORD_INVITE_URL} target="_blank" rel="noopener noreferrer">
         <DiscordIcon size={12} />
         Discord
+      </a>
+      <span style={{ margin: '0 6px' }}>·</span>
+      <a className="app-footer-social" href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">
+        <GitHubIcon size={12} />
+        GitHub
       </a>
       <div
         style={{

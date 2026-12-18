@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.2.0';
+export const APP_VERSION = '3.2.1';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,15 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.2.1',
+    date: '2026-12-17',
+    title: 'Nuzlify is Open Source',
+    changes: [
+      'Nuzlify\'s code is now public on GitHub: https://github.com/chris-tela/nuzlify',
+      'Report bugs, suggest features, or contribute code there. The Discord is still the best place to ask questions',
+    ],
+  },
   {
     version: '3.2.0',
     date: '2026-12-05',

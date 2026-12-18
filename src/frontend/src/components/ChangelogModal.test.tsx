@@ -1,6 +1,7 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { ChangelogModal, isMajorRelease } from './ChangelogModal';
+import { ChangeText } from './ChangeText';
 import { APP_VERSION, changelog } from '../data/changelog';
 
 vi.mock('react-router-dom', () => ({ useNavigate: () => vi.fn() }));
@@ -25,5 +26,12 @@ test('the current release lists all its changes; only a major release opens with
   } else {
     expect(screen.queryByTestId('release-title-box')).not.toBeInTheDocument();
   }
-  for (const c of current.changes) expect(screen.getByText(c)).toBeInTheDocument();
+  const items = screen.getAllByRole('listitem').map(li => li.textContent);
+  for (const c of current.changes) expect(items).toContain(c);
+});
+
+test('a URL in a release note is rendered as a link', () => {
+  render(<ul><li><ChangeText text="Code is on GitHub: https://github.com/chris-tela/nuzlify" /></li></ul>);
+  expect(screen.getByRole('link', { name: 'https://github.com/chris-tela/nuzlify' })).toHaveAttribute('href', 'https://github.com/chris-tela/nuzlify');
+  expect(screen.getByRole('listitem').textContent).toBe('Code is on GitHub: https://github.com/chris-tela/nuzlify');
 });
