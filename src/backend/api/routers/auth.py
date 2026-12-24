@@ -210,6 +210,7 @@ def register(
         guest_user.username = user_data.username.strip()
         guest_user.hashed_password = hashed_password
         guest_user.is_guest = False
+        guest_user.upgraded_at = datetime.now(timezone.utc)
         db.commit()
         db.refresh(guest_user)
         user = guest_user
@@ -405,7 +406,7 @@ def google_callback(
             kind="auth_code",
             payload={
                 "token": access_token,
-                "user": UserResponse.model_validate(user).model_dump(),
+                "user": UserResponse.model_validate(user).model_dump(mode="json"),
             },
             expires_at=expires_at,
         )
