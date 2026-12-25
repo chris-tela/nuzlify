@@ -9,6 +9,7 @@ from jose import JWTError, jwt
 from ..db import database, models
 from .config import SECRET_KEY, ALGORITHM
 from .schemas import TokenData
+from .user_activity import record_active_day
 
 security = HTTPBearer()
 
@@ -71,7 +72,8 @@ def get_current_user(
             detail="Could not validate credentials",
             headers={"WWW-Authenticate": "Bearer"},
         )
-    
+
+    record_active_day(db, token_data.user_id)
     return user
 
 def get_current_user_optional(

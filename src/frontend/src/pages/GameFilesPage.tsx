@@ -760,7 +760,7 @@ export const GameFilesPage = () => {
           color: 'var(--color-text-secondary)',
           fontSize: '14px',
         }}>
-          Last saved on {formatDate(currentGameFile.created_at)}
+          Created on {formatDate(currentGameFile.created_at)}
         </div>
       )}
 

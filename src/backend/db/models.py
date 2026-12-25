@@ -1,6 +1,6 @@
 import enum
 from sqlalchemy import Column, Integer, String, Text, Boolean, ARRAY, JSON, Enum, Date, UniqueConstraint
-from sqlalchemy import ForeignKey
+from sqlalchemy import ForeignKey, func
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql.sqltypes import TIMESTAMP
 from sqlalchemy.sql.expression import text
@@ -139,9 +139,20 @@ class User(Base):
     oauth_provider = Column(String, nullable=True)  # e.g., "google"
     oauth_provider_id = Column(String, nullable=True)  # OAuth provider's user ID
     is_guest = Column(Boolean, nullable=False, server_default="false")
+    # Null for accounts older than the column: their signup date was never recorded.
+    created_at = Column(TIMESTAMP(timezone=True), nullable=True, server_default=func.now())
+    upgraded_at = Column(TIMESTAMP(timezone=True), nullable=True)  # when a guest registered
 
     # A user can have many game files
     game_files = relationship("GameFiles", back_populates="user")
+
+
+class UserActivityDay(Base):
+    """One row per user per UTC day they made a signed-in request (api/user_activity.py)."""
+    __tablename__ = "user_activity_days"
+
+    user_id = Column(Integer, ForeignKey("user.id", ondelete="CASCADE"), primary_key=True)
+    day = Column(Date, primary_key=True)
 
 
 class OAuthTemp(Base):
@@ -169,6 +180,8 @@ class GameFiles(Base):
     route_progress = Column(ARRAY(JSON), nullable=True)
     last_save_progress = Column(JSON, nullable=True)  # {badge_count, tid, sid} from the last save import
     last_accessed = Column(TIMESTAMP(timezone=True), nullable=True, server_default=text('now()'))
+    # Null for files older than the column.
+    created_at = Column(TIMESTAMP(timezone=True), nullable=True, server_default=func.now())
     updated_at = Column(
         TIMESTAMP(timezone=True),
         nullable=False,

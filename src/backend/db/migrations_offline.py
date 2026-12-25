@@ -38,6 +38,15 @@ DDL = [
     "ALTER TABLE trainer ADD COLUMN IF NOT EXISTS version_filter VARCHAR",
     # Level-cap boss flag (Run & Bun), shown alongside the importance reason
     "ALTER TABLE trainer ADD COLUMN IF NOT EXISTS is_boss BOOLEAN NOT NULL DEFAULT false",
+    # Usage dates. The default is set separately so existing rows stay null
+    # instead of being stamped with the migration date.
+    'ALTER TABLE "user" ADD COLUMN IF NOT EXISTS created_at TIMESTAMPTZ',
+    'ALTER TABLE "user" ALTER COLUMN created_at SET DEFAULT now()',
+    'ALTER TABLE "user" ADD COLUMN IF NOT EXISTS upgraded_at TIMESTAMPTZ',
+    "ALTER TABLE game_files ADD COLUMN IF NOT EXISTS created_at TIMESTAMPTZ",
+    "ALTER TABLE game_files ALTER COLUMN created_at SET DEFAULT now()",
+    # create_all() makes the table; no policies, so only the backend can read it.
+    "ALTER TABLE user_activity_days ENABLE ROW LEVEL SECURITY",
 ]
 
 if __name__ == "__main__":
