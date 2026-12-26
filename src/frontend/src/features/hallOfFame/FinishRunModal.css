@@ -1,0 +1,46 @@
+.finish-run { width: 100%; max-width: 520px; max-height: 90vh; overflow-y: auto; padding: 24px; box-sizing: border-box; }
+.finish-run h2 { margin: 0 0 6px; font-family: var(--font-pokemon); font-size: 0.95rem; line-height: 1.5; color: var(--color-text-primary); }
+.finish-run h3 { margin: 16px 0 8px; font-size: 0.85rem; color: var(--color-text-secondary); }
+.finish-run p { margin: 0 0 16px; font-size: 0.9rem; color: var(--color-text-secondary); }
+
+.finish-run-outcomes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.finish-run-outcome { display: flex; flex-direction: column; gap: 6px; padding: 18px 12px; border: 2px solid var(--outcome); border-radius: 12px; background: var(--color-bg-light); color: var(--color-text-secondary); font: inherit; font-size: 0.8rem; text-align: center; cursor: pointer; }
+.finish-run-outcome strong { font-family: var(--font-pokemon); font-size: 0.9rem; font-weight: 400; color: var(--outcome); }
+
+.finish-run-mons { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+.finish-run-mon { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 6px 4px; border: 1px solid var(--color-border); border-radius: 10px; background: var(--color-bg-light); color: var(--color-text-primary); font: inherit; font-size: 0.75rem; cursor: pointer; }
+.finish-run-mon img { width: 56px; height: 56px; object-fit: contain; image-rendering: pixelated; }
+.finish-run-mon.is-fainted img { filter: grayscale(1); opacity: 0.75; }
+.finish-run-mon span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.finish-run-outcome:focus-visible, .finish-run-mon:focus-visible { outline: 2px solid var(--color-pokemon-primary); outline-offset: 2px; }
+@media (hover: hover) {
+  .finish-run-outcome:hover { background: var(--color-bg-card); }
+  .finish-run-mon:hover { border-color: var(--color-pokemon-primary); }
+}
+
+.finish-run-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+/* A long list of Pokemon keeps Back and Skip in reach. */
+.finish-run-actions.is-pinned { position: sticky; bottom: -24px; margin: 16px -24px -24px; padding: 12px 24px; border-top: 1px solid var(--color-border); background: var(--color-bg-card); }
+.finish-run-actions > :last-child { margin-left: auto; }
+
+/* Above the nav bar and the theme button: this is a screen of its own. */
+.run-screen { position: fixed; inset: 0; z-index: 2000; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; }
+.run-screen-picture { flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding: 8px 0; }
+/* The whole run fits the window, above the bar, without scrolling. */
+.run-screen-picture img { display: block; max-width: 100%; max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px - env(safe-area-inset-bottom)); }
+.run-screen-picture p { padding: 24px; color: var(--color-text-secondary); }
+.run-screen-bar { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--color-border); background: var(--color-bg-card); }
+.run-screen-bar .btn { padding: 10px 14px; font-size: 0.85rem; white-space: nowrap; }
+.run-screen-bar .edit-tabs { margin: 0; }
+.run-screen[data-theme='light'] .edit-tabs { background: #E4E0EC; }
+.run-screen[data-theme='light'] .edit-tab:not(.active) { color: var(--color-text-secondary); }
+.run-screen-bar .edit-tab { padding: 8px 12px; }
+.run-screen-close { display: flex; align-items: center; justify-content: center; flex: none; margin: 0; padding: 0 0 4px; width: 40px; height: 40px; border: none; border-radius: 8px; background: none; color: var(--color-text-secondary); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.run-screen-close:focus-visible { outline: 2px solid var(--color-pokemon-primary); }
+@media (max-width: 480px) {
+  .run-screen-bar { gap: 6px; padding-inline: 8px; }
+  .run-screen-bar .btn { padding: 10px; font-size: 0.78rem; }
+  .run-screen-bar .edit-tab { padding: 8px; font-size: 0.78rem; }
+  .run-screen-close { width: 32px; }
+}

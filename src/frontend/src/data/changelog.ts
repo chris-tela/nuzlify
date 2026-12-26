@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.2.1';
+export const APP_VERSION = '3.3.0';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,15 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.3.0',
+    date: '2026-12-24',
+    title: 'Hall of Fame',
+    changes: [
+      'Finished a run? Press Share run on the Dashboard to see your Hall of Fame and save it as a picture to share, with your champions, retired and fainted Pokemon and where you caught each one. Pick an MVP to give them the trophy',
+      'Wiped runs get a Game Over screen that shows the badges you earned. Both come in dark and light',
+    ],
+  },
   {
     version: '3.2.1',
     date: '2026-12-17',

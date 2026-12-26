@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useGameFile } from '../hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
@@ -14,6 +14,9 @@ import { mechanicsGeneration } from '../services/versionService';
 import { formatGameName } from '../utils/formatGameName';
 import { getTypeAccent } from '../utils/typeUtils';
 import type { GymProgressEntry, VersionGym } from '../types/gym';
+
+// Only needed once a run ends, so it loads on demand.
+const FinishRunModal = lazy(() => import('../features/hallOfFame/FinishRunModal').then((m) => ({ default: m.FinishRunModal })));
 
 const GAME_TO_GUIDE: Record<string, string> = {
   red: 'red-blue', blue: 'red-blue',
@@ -59,6 +62,7 @@ export const DashboardPage = () => {
   const addPokemonMutation = useAddPokemon(gameFileId);
 
   const [showAddPokemonModal, setShowAddPokemonModal] = useState(false);
+  const [showFinishRun, setShowFinishRun] = useState(false);
   const [editingId, setEditingId] = useState<number | null>(null);
 
   const nextGym = upcomingGymsResponse?.upcoming_gyms?.[0] ?? null;
@@ -633,14 +637,26 @@ export const DashboardPage = () => {
           >
             Party
           </h2>
-          <button
-            type="button"
-            className="btn btn-outline"
-            onClick={() => navigate(`/team?gameFileId=${gameFileId}`)}
-            style={{ fontSize: '0.8rem', padding: '6px 12px' }}
-          >
-            Manage Team
-          </button>
+          <div style={{ display: 'flex', gap: '8px' }}>
+            {allPokemon.length > 0 && (
+              <button
+                type="button"
+                className="btn btn-outline"
+                onClick={() => setShowFinishRun(true)}
+                style={{ fontSize: '0.8rem', padding: '6px 12px' }}
+              >
+                Share run
+              </button>
+            )}
+            <button
+              type="button"
+              className="btn btn-outline"
+              onClick={() => navigate(`/team?gameFileId=${gameFileId}`)}
+              style={{ fontSize: '0.8rem', padding: '6px 12px' }}
+            >
+              Manage Team
+            </button>
+          </div>
         </div>
 
         {isLoadingParty ? (
@@ -758,6 +774,12 @@ export const DashboardPage = () => {
           />
         ) : null;
       })()}
+
+      {showFinishRun && gameFileId && (
+        <Suspense fallback={null}>
+          <FinishRunModal gameFileId={gameFileId} gameName={currentGameFile.game_name} onClose={() => setShowFinishRun(false)} />
+        </Suspense>
+      )}
 
       {showAddPokemonModal && (
         <AddPokemonModal
