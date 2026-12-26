@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.2.1';
+export const APP_VERSION = '3.3.0';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,14 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.3.0',
+    date: '2026-12-25',
+    title: 'Share Your Run',
+    changes: [
+      'Finished runs can now be shared as a picture. Press Share run on the Dashboard',
+    ],
+  },
   {
     version: '3.2.1',
     date: '2026-12-17',

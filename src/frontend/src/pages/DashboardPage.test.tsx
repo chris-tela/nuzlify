@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, test, expect, vi } from 'vitest';
 import { DashboardPage } from './DashboardPage';
 
@@ -17,8 +17,13 @@ vi.mock('../hooks/useGameFile', () => ({
   }),
 }));
 
+const run = vi.hoisted(() => ({ pokemon: [] as unknown[] }));
+vi.mock('../features/hallOfFame/FinishRunModal', () => ({
+  FinishRunModal: () => <div role="dialog" aria-label="Share run" />,
+}));
+
 vi.mock('../hooks/usePokemon', () => ({
-  usePokemon: () => ({ data: [], isLoading: false }),
+  usePokemon: () => ({ data: run.pokemon, isLoading: false }),
   usePartyPokemon: () => ({ data: [], isLoading: false }),
   useUpdatePokemon: () => ({ mutateAsync: vi.fn() }),
   usePokemonInfo: () => ({ data: null }),
@@ -63,4 +68,17 @@ test('shows next gym trainer, type, and number', () => {
 test('shows a notes section under the run summary', () => {
   render(<DashboardPage />);
   expect(screen.getByText('Notes')).toBeInTheDocument();
+});
+
+test('Share run opens the end-of-run window', async () => {
+  run.pokemon = [{ id: 1, name: 'zubat', status: 'Party', types: [] }];
+  render(<DashboardPage />);
+  fireEvent.click(screen.getByRole('button', { name: 'Share run' }));
+  expect(await screen.findByRole('dialog', { name: 'Share run' })).toBeInTheDocument();
+});
+
+test('an empty run has nothing to finish', () => {
+  run.pokemon = [];
+  render(<DashboardPage />);
+  expect(screen.queryByRole('button', { name: 'Share run' })).toBeNull();
 });
