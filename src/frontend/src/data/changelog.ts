@@ -17,7 +17,7 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   {
     version: '3.3.0',
-    date: '2026-12-24',
+    date: '2026-12-25',
     title: 'Hall of Fame',
     changes: [
       'Finished a run? Press Share run on the Dashboard to see your Hall of Fame and save it as a picture to share, with your champions, retired and fainted Pokemon and where you caught each one. Pick an MVP to give them the trophy',
