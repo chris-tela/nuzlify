@@ -19,7 +19,7 @@ import {
 } from '../utils/pokemonFilter';
 import type { Trainer } from '../types/trainer';
 import { useKeyChange } from '../hooks/useKeyChange';
-import { DIFFICULTY_TIERS } from '../utils/romhackMeta';
+import { DIFFICULTY_TIERS, romhackFor } from '../utils/romhackMeta';
 
 const TRAINERS_PER_PAGE = 20;
 type ScopeMode = 'all' | 'important';
@@ -307,6 +307,7 @@ export const TrainersPage = () => {
           gridColumn: `${column} / span ${span}`,
         };
   const hasDifficulty = availableDifficulties != null;
+  const trainerNotes = romhackFor(gameName)?.trainerNotes;
   const hasProgress = gymCheckpoints.length > 0;
 
   const isLoading = isLoadingAll;
@@ -410,6 +411,12 @@ export const TrainersPage = () => {
             </div>
           )}
         </div>
+
+        {trainerNotes && (
+          <p role="note" className="card" style={{ margin: 0, fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+            {trainerNotes}
+          </p>
+        )}
 
         <div
           className="card"

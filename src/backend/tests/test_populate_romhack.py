@@ -252,3 +252,15 @@ def test_two_slug_hack_gets_a_version_per_slug(db, tmp_path):
     assert [r[0]["name"] for r in white_routes["route 101"].data] == ["zigzagoon", "wurmple"]
     assert set(black_trainers) == {"Calvin", "Roxanne"} and set(white_trainers) == {"Roxanne"}
     assert len(black_gyms) == len(white_gyms) == 1
+
+
+@needs_db
+def test_a_fights_own_tag_is_stored(db, tmp_path):
+    hack_dir = _example_hack(tmp_path)
+    path = hack_dir / "trainers" / "trainers.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    next(t for t in data["trainers"] if t["trainer_name"] == "Calvin")["importance"] = "sidequest"
+    path.write_text(json.dumps(data), encoding="utf-8")
+    loader.populate(db, hack_dir)
+    calvin = _rows(db, "example-hack")[3]["Calvin"]
+    assert calvin.importance_reason == "sidequest" and calvin.is_important and not calvin.is_boss

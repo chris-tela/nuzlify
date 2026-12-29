@@ -47,3 +47,8 @@ Pokémon character names are trademarks of Nintendo.
 - The authors of Pokémon Unbound, Heart & Soul, Emerald Kaizo, Run & Bun,
   Renegade Platinum and Blaze Black 2 / Volt White 2 Redux, for publishing
   their hacks' documentation.
+- PacoScarso and the contributors to
+  [Pokémon Odyssey](https://eeveeexpo.com/odyssey/), for the encounter, boss
+  and Pokédex workbooks and the sea map its data comes from. Everyone credited
+  on the hack's page is listed in
+  [its README](src/data/rom_hacks/pokemon_odyssey/README.md#credits).

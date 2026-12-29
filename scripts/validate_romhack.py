@@ -3,6 +3,7 @@
 Each rom hack lives in src/data/rom_hacks/<folder>/. This script checks its
 meta.json and, when they are present, the data files its parsers produce:
 
+    battle.json (optional)             battle.schema.json
     trainers/trainers.json             trainers.schema.json
     trainers/gyms.json                 gyms.schema.json
     locations/locations_ordered.json   locations_ordered.schema.json
@@ -45,6 +46,7 @@ SPECIES_SQL = ROOT / "sample-data" / "db" / "sample.sql"
 
 FILES = {
     "meta.json": "meta.schema.json",
+    "battle.json": "battle.schema.json",
     "trainers/trainers.json": "trainers.schema.json",
     "trainers/gyms.json": "gyms.schema.json",
     "locations/locations_ordered.json": "locations_ordered.schema.json",

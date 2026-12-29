@@ -19,7 +19,7 @@ import EVCalculatorTab from '../components/EVCalculatorTab';
 import StatsTab from '../components/StatsTab';
 import { MoveSearchInput } from '../components/MoveSearchInput';
 import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import { resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '../utils/spriteResolvers';
+import { hideMissingSprite, resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '../utils/spriteResolvers';
 import { handleTrainerSpriteError } from '../utils/trainerSpriteFallback';
 import { getGeneration } from '../utils/damageCalc';
 import { resolveTypes } from '../utils/typeUtils';
@@ -633,6 +633,7 @@ export function DamageCalculatorPage() {
                     >
                       {spriteUrl && (
                         <img
+                          {...hideMissingSprite}
                           src={spriteUrl}
                           alt={pkmn.name}
                           style={{
@@ -822,6 +823,7 @@ export function DamageCalculatorPage() {
                     >
                       {oppSprite && (
                         <img
+                          {...hideMissingSprite}
                           src={oppSprite}
                           alt={pkmn.name}
                           style={{
@@ -897,6 +899,7 @@ export function DamageCalculatorPage() {
                   party={party}
                   opponents={opponentTeam}
                   gen={gen}
+                  gameName={gameName}
                   selectedUserIdx={selectedUserIdx}
                   selectedOpponentIdx={selectedOpponentIdx}
                   onCellClick={handleCellClick}
@@ -1057,6 +1060,7 @@ export function DamageCalculatorPage() {
                         value={editMoves[i] ?? ''}
                         onChange={slug => { const u = [...editMoves]; u[i] = slug; setEditMoves(u); }}
                         generation={gen}
+                        gameName={gameName}
                         placeholder={`Move ${i + 1}`}
                         excludeNames={editMoves.filter((m, idx) => idx !== i && m)}
                       />
@@ -1084,6 +1088,7 @@ export function DamageCalculatorPage() {
           original={selectedTrainer.pokemon[editingOpponentIdx]}
           current={opponentTeam[editingOpponentIdx]}
           gen={gen}
+          gameName={gameName}
           onSave={(edited) => { setOpponentOverride(editingOpponentIdx, edited); setEditingOpponentIdx(null); }}
           onReset={() => { setOpponentOverride(editingOpponentIdx, null); setEditingOpponentIdx(null); }}
           onClose={() => setEditingOpponentIdx(null)}

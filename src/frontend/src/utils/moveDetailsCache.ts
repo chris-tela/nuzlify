@@ -8,6 +8,7 @@
  */
 import type { QueryClient } from '@tanstack/react-query';
 import { getTrainerMoveDetails } from '../services/trainerService';
+import { withHackMoveDetails } from './romhackBattle';
 import type { TrainerMoveDetail } from '../types/trainer';
 
 export const moveDetailKey = (name: string) =>
@@ -19,10 +20,14 @@ export const moveDetailKey = (name: string) =>
  * details are seeded back into the cache. If the network fails but some moves
  * were cached, the cached subset is returned instead of throwing, so an
  * offline trainer card degrades to partial data rather than an error.
+ *
+ * The cache holds official data, which every game shares. `gameName` swaps in a
+ * rom hack's own moves on the way out.
  */
 export async function fetchMoveDetailsCached(
   queryClient: QueryClient,
   names: string[],
+  gameName?: string | null,
 ): Promise<TrainerMoveDetail[]> {
   const wanted = Array.from(new Set(names.map((n) => n.trim()).filter(Boolean)));
   const hits: TrainerMoveDetail[] = [];
@@ -32,15 +37,15 @@ export async function fetchMoveDetailsCached(
     if (cached) hits.push(cached);
     else missing.push(name);
   }
-  if (missing.length === 0) return hits;
+  if (missing.length === 0) return withHackMoveDetails(gameName, hits);
   try {
     const fetched = await getTrainerMoveDetails(missing);
     for (const detail of fetched) {
       queryClient.setQueryData(moveDetailKey(detail.requested_name), detail);
     }
-    return [...hits, ...fetched];
+    return withHackMoveDetails(gameName, [...hits, ...fetched]);
   } catch (err) {
-    if (hits.length > 0) return hits; // offline: partial data beats an error
+    if (hits.length > 0) return withHackMoveDetails(gameName, hits); // offline: partial data beats an error
     throw err;
   }
 }

@@ -51,6 +51,7 @@
   --color-type-dark: #705848;
   --color-type-steel: #B8B8D0;
   --color-type-fairy: #EE99AC;
+  --color-type-aether: #5B7FD6; /* Pokemon Odyssey's type in place of Fairy */
 
   /* Spacing */
   --spacing-xs: 4px;
@@ -379,6 +380,7 @@ select.input option {
 .type-dark { background-color: var(--color-type-dark) !important; }
 .type-steel { background-color: var(--color-type-steel) !important; }
 .type-fairy { background-color: var(--color-type-fairy) !important; }
+.type-aether { background-color: var(--color-type-aether) !important; }
 
 .badge-status-party {
   background-color: var(--color-pokemon-green);

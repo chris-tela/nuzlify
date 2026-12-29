@@ -45,7 +45,8 @@ def test_template_examples_pass(example_hack):
     report = validate_romhack.validate(example_hack)
     assert report.errors == []
     assert report.warnings == []
-    assert len(report.checked) == len(validate_romhack.FILES)
+    # The template leaves out battle.json, which is only for hacks that change the rules.
+    assert set(validate_romhack.FILES) - set(report.checked) == {"battle.json"}
 
 
 def test_public_meta_files_pass():

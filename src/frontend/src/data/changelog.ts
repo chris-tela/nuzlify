@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.3.0';
+export const APP_VERSION = '3.4.0';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,15 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.4.0',
+    date: '2026-12-28',
+    title: 'Pokemon Odyssey',
+    changes: [
+      'Added Pokemon Odyssey (v4.1.1) by PacoScarso: 70 places with their wild, gift and F.O.E. encounters, the 50 boss fights with their Hard Mode teams, the level caps, and maps of the Sea of Galazeah and the Yggdrasil Labyrinth. Regular trainers aren\'t included, because their teams haven\'t been published',
+      'The Damage Calculator uses Odyssey\'s own rules: the Aether type and its type chart, the new and reworked moves, the new abilities, and the types and base stats of Etrian Variants',
+    ],
+  },
   {
     version: '3.3.0',
     date: '2026-12-25',

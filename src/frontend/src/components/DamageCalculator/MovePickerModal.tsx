@@ -12,6 +12,8 @@ interface MovePickerModalProps {
   onClose: () => void;
   onPick: (moveDbName: string) => void;
   generation: GenerationNum;
+  /** Adds a rom hack's own moves to the results. */
+  gameName?: string | null;
   excludeNames?: string[];
 }
 
@@ -20,6 +22,7 @@ export function MovePickerModal({
   onClose,
   onPick,
   generation,
+  gameName,
   excludeNames = [],
 }: MovePickerModalProps) {
   const { theme } = useTheme();
@@ -43,10 +46,10 @@ export function MovePickerModal({
   }, [q, open]);
 
   const { results, loading, failed } = useAsyncSearch(
-    `${generation}\x1f${excludeSig}\x1f${debouncedQ}`,
+    `${generation}\x1f${gameName ?? ''}\x1f${excludeSig}\x1f${debouncedQ}`,
     open,
     async () => {
-      const rows = await searchTrainerMoves(debouncedQ, generation);
+      const rows = await searchTrainerMoves(debouncedQ, generation, undefined, gameName);
       const ex = new Set(excludeSig.split('\x1e').map(n => n.trim().toLowerCase()).filter(Boolean));
       return rows.filter(r => !ex.has(r.name.toLowerCase()));
     },

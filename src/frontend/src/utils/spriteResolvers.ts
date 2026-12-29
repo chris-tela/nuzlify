@@ -64,10 +64,21 @@ export function resolveGymLeaderSpriteUrl(gym: {
   return resolveTrainerSpriteUrl(gym.trainer?.trainer_image || gym.trainer_image);
 }
 
+/**
+ * Spread onto a Pokémon <img>: hides the browser's broken-image box for hack-only species with no
+ * sprite, and shows the image again if the same element later gets one that loads.
+ */
+export const hideMissingSprite = {
+  onError: (e: { currentTarget: HTMLImageElement }) => { e.currentTarget.style.visibility = 'hidden'; },
+  onLoad: (e: { currentTarget: HTMLImageElement }) => { e.currentTarget.style.visibility = 'visible'; },
+};
+
 function normalizePokemonName(name: string): string {
   return name
     .trim()
     .toLowerCase()
+    // "Kecleon (Battle Bond)" is a boss's transformed Kecleon, drawn as the species
+    .replace(/\s*\([^)]*\)$/, '')
     .replace(/♀/g, '-f')
     .replace(/♂/g, '-m')
     // Farfetch'd -> farfetchd, as getPokemonSpritePath spells it
@@ -126,7 +137,7 @@ export function resolveBadgeImageUrl(gymPath?: string | null): string | null {
 const POKEMON_TYPES = new Set([
   'normal', 'fire', 'water', 'electric', 'grass', 'ice', 'fighting', 'poison',
   'ground', 'flying', 'psychic', 'bug', 'rock', 'ghost', 'dragon', 'dark',
-  'steel', 'fairy',
+  'steel', 'fairy', 'aether',
 ]);
 
 /**

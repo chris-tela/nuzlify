@@ -117,3 +117,9 @@ def test_rnb_bosses_by_role():
 def test_rnb_grunt_is_not_important_by_role():
     # populate_run_and_bun marks the [Boss]-tagged grunts important itself.
     assert _rnb("Team Aqua Grunt Museum #1", "Slateport Museum") == ("evil_team_grunt", False)
+
+
+def test_only_alola_captains_are_trial_captains():
+    assert classify_importance("Captain Ilima", "Verdant Cavern", set(), ("sun", "moon")) == ("trial_captain", True)
+    assert classify_importance("Captain Mallow", "Lush Jungle", set(), ("ultra-sun", "ultra-moon"))[0] == "trial_captain"
+    assert classify_importance("Captain Karin", "First Stratum", set(), ("odyssey",)) == (None, False)

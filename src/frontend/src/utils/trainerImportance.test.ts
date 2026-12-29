@@ -34,4 +34,12 @@ describe('importance with level-cap bosses', () => {
     expect(importanceSubtitle(roxanne)).toBe('Gym Leader');
     expect(importanceSubtitle(youngster)).toBeNull();
   });
+
+  it('a kind of boss is not also listed as Boss', () => {
+    const karin = trainer({ importance_reason: 'stratum_boss', is_boss: true });
+    const narmer = trainer({ importance_reason: 'lord_of_the_sea' });
+    expect(importanceSubtitle(karin)).toBe('Stratum Boss');
+    expect(importanceSubtitle(narmer)).toBe('Lord of the Sea');
+    expect(importanceOptions([karin, narmer]).map((o) => o.value)).toEqual(['lord of the sea', 'stratum boss']);
+  });
 });

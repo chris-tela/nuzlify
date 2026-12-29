@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import { resolvePokemonSpriteUrl } from '../../utils/spriteResolvers';
+import { hideMissingSprite, resolvePokemonSpriteUrl } from '../../utils/spriteResolvers';
 import type { Pokemon } from '../../types/pokemon';
 import type { TrainerPokemon } from '../../types/trainer';
 import type { GenerationNum } from '@smogon/calc';
@@ -17,6 +17,7 @@ interface MatchupGridProps {
   party: Pokemon[];
   opponents: TrainerPokemon[];
   gen: GenerationNum;
+  gameName: string;
   selectedUserIdx: number;
   selectedOpponentIdx: number;
   onCellClick: (userIdx: number, opponentIdx: number) => void;
@@ -33,6 +34,7 @@ export function MatchupGrid({
   party,
   opponents,
   gen,
+  gameName,
   selectedUserIdx,
   selectedOpponentIdx,
   onCellClick,
@@ -46,10 +48,10 @@ export function MatchupGrid({
     const failedP = new Set<number>();
     const failedO = new Set<number>();
     const smogonParty = party.map((p, i) => {
-      try { return ownedToSmogon(p, gen, true); } catch { failedP.add(i); return null; }
+      try { return ownedToSmogon(p, gen, true, undefined, null, { gameName }); } catch { failedP.add(i); return null; }
     });
     const smogonOpponents = opponents.map((p, i) => {
-      try { return trainerToSmogon(p, gen); } catch { failedO.add(i); return null; }
+      try { return trainerToSmogon(p, gen, { gameName }); } catch { failedO.add(i); return null; }
     });
     const partyMoves = party.map(p => p.moves ?? []);
     const opponentMoves = opponents.map(p => p.moves ?? []);
@@ -69,7 +71,7 @@ export function MatchupGrid({
       }),
     );
     return { grid: result, failedParty: failedP, failedOpponents: failedO };
-  }, [party, opponents, gen]);
+  }, [party, opponents, gen, gameName]);
 
   if (!grid.length) return null;
 
@@ -117,6 +119,7 @@ export function MatchupGrid({
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '2px' }}>
                     {oppSprite && (
                       <img
+                        {...hideMissingSprite}
                         src={oppSprite}
                         alt={opp.name}
                         style={{
@@ -152,6 +155,7 @@ export function MatchupGrid({
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                     {pkmnSprite && (
                       <img
+                        {...hideMissingSprite}
                         src={pkmnSprite}
                         alt={pkmn.name}
                         style={{

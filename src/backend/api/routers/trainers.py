@@ -10,6 +10,7 @@ from sqlalchemy import asc, or_
 
 from ...db import models
 from ...db.reference_cache import reference_data
+from ...romhack_battle import types_for
 from ...team_synergy import score_team_matchup
 from ..dependencies import get_current_user, get_db
 from ..daily_game_cap import guard_game_data
@@ -260,7 +261,9 @@ def get_trainer_matchup_synergy(
             detail="Type data not available.",
         )
 
-    result = score_team_matchup(team1, team2, version.generation_id, types_data)
+    result = score_team_matchup(
+        team1, team2, version.generation_id, types_for(game_file.game_name, types_data)
+    )
     return {"score_percent": result["score_percent"]}
 
 

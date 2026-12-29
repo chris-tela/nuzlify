@@ -62,7 +62,7 @@ under the [AGPL-3.0](LICENSE), and contributions are welcome: see
 | **Gen 6** | X, Y, Omega Ruby, Alpha Sapphire |
 | **Gen 7** | Sun, Moon, Ultra Sun, Ultra Moon |
 | **Gen 8** | Brilliant Diamond, Shining Pearl |
-| **Rom hacks** | Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 Redux, Volt White 2 Redux |
+| **Rom hacks** | Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 Redux, Volt White 2 Redux, Odyssey |
 
 Want another rom hack? You can add it yourself: see
 [Adding a rom hack](docs/contributing/adding-a-rom-hack.md).

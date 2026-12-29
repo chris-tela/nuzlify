@@ -27,6 +27,7 @@ export interface RomhackMeta {
   starters?: string[];
   level_caps?: Array<[string, number] | RomhackLevelCap>;
   cover_art?: string | Record<string, string>;
+  trainer_notes?: string;
 }
 
 interface RomhackEntry {
@@ -40,6 +41,8 @@ interface RomhackEntry {
   levelCaps: RomhackLevelCap[];
   /** File name under /images/games/, or undefined for the placeholder. */
   coverArt?: string;
+  /** What the trainer data leaves out, shown on the Trainers page. */
+  trainerNotes?: string;
 }
 
 function slugsOf(meta: RomhackMeta): string[] {
@@ -65,6 +68,7 @@ export function buildRomhackRegistry(files: Record<string, RomhackMeta>): Map<st
           (c): c is RomhackLevelCap => !Array.isArray(c) && typeof c === 'object',
         ),
         coverArt,
+        trainerNotes: meta.trainer_notes,
       });
     }
   }

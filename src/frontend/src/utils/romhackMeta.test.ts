@@ -50,6 +50,7 @@ describe('the bundled meta.json files', () => {
     expect(generations).toEqual({
       unbound: 8, 'heart-and-soul': 9, 'emerald-kaizo': 3, 'run-and-bun': 8,
       'renegade-platinum': 7, 'blaze-black-2-redux': 8, 'volt-white-2-redux': 8,
+      odyssey: 9,
     });
   });
 
