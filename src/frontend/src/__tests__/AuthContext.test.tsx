@@ -32,7 +32,9 @@ vi.mock('../services/authService', () => ({
 }));
 
 import { continueAsGuest as continueAsGuestService, register as registerService } from '../services/authService';
-import { setStoredToken } from '../services/api';
+import { getCurrentUser, login as loginService, logout as logoutService } from '../services/authService';
+import { getStoredToken, getStoredUser, removeStoredToken, setStoredToken } from '../services/api';
+import { clearPersistedQueryCache } from '../utils/queryPersister';
 
 const wrapper = ({ children }: { children: ReactNode }) => (
   <AuthProvider>{children}</AuthProvider>
@@ -89,5 +91,59 @@ describe('AuthContext - Guest', () => {
     });
     expect(result.current.isGuest).toBe(false);
     expect(result.current.user?.username).toBe('realname');
+  });
+});
+
+describe('AuthContext - changing who is signed in', () => {
+  const ash = { id: 1, username: 'ash', is_guest: false };
+  const signedIn = (user: typeof ash) => ({ access_token: `token-${user.id}`, token_type: 'bearer', user });
+
+  beforeEach(() => {
+    vi.clearAllMocks();
+    vi.mocked(getStoredToken).mockReturnValue('token-1');
+    vi.mocked(getStoredUser).mockReturnValue(ash);
+    vi.mocked(getCurrentUser).mockResolvedValue(ash);
+  });
+
+  const setup = async () => {
+    const onAccountChange = vi.fn();
+    const { result } = renderHook(() => useAuth(), {
+      wrapper: ({ children }: { children: ReactNode }) => <AuthProvider onAccountChange={onAccountChange}>{children}</AuthProvider>,
+    });
+    await act(async () => {});
+    return { result, onAccountChange };
+  };
+
+  it('signs out even when the server cannot be reached', async () => {
+    vi.mocked(logoutService).mockRejectedValue(new Error('Network Error'));
+    const { result, onAccountChange } = await setup();
+    await act(() => result.current.logout());
+    expect(result.current.isAuthenticated).toBe(false);
+    expect(removeStoredToken).toHaveBeenCalled();
+    expect(onAccountChange).toHaveBeenCalledOnce();
+  });
+
+  it('drops the last person’s data when another account takes over', async () => {
+    const { result, onAccountChange } = await setup();
+    vi.mocked(loginService).mockResolvedValue(signedIn({ ...ash, id: 2 }));
+    await act(() => result.current.login('x', 'y'));
+    expect(onAccountChange).toHaveBeenCalledOnce();
+    expect(clearPersistedQueryCache).toHaveBeenCalledOnce();
+  });
+
+  it('drops leftover data when the last session was rejected', async () => {
+    const { result } = await setup();
+    vi.mocked(getStoredUser).mockReturnValue(null);
+    vi.mocked(loginService).mockResolvedValue(signedIn({ ...ash, id: 2 }));
+    await act(() => result.current.login('x', 'y'));
+    expect(clearPersistedQueryCache).toHaveBeenCalledOnce();
+  });
+
+  it('keeps everything when a guest becomes a full account', async () => {
+    const { result, onAccountChange } = await setup();
+    vi.mocked(loginService).mockResolvedValue(signedIn({ ...ash, username: 'red' }));
+    await act(() => result.current.login('x', 'y'));
+    expect(onAccountChange).not.toHaveBeenCalled();
+    expect(clearPersistedQueryCache).not.toHaveBeenCalled();
   });
 });

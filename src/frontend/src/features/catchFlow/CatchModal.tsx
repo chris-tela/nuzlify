@@ -5,7 +5,7 @@ import type { CatchFlowState } from './useCatchFlow';
 
 /** The Log Encounter form. Internal to useCatchFlow. */
 export function CatchModal({ s }: { s: CatchFlowState }) {
-  const { ability, catchMode, effectiveCatchMode, encounters, error, gender, getMinLevelForPokemon, handleCloseCatchModal, handleSearchKeyDown, handleSubmitCatch, hasRouteEncounters, isClickingSuggestionRef, isSearching, level, levelInput, nature, nickname, pokemonInfo, pokemonSearchInput, pokemonSearchQuery, routeEncounters, searchResults, selectSearchPokemon, selectedPokemonName, selectedRoute, selectedSuggestionIndex, setAbility, setError, setGender, setLevelInput, setNature, setNickname, setPokemonSearchInput, setSelectedPokemonName, setSelectedSuggestionIndex, setShowSuggestions, setStatus, showCatchModal, showSuggestions, status, switchCatchMode, ownedPokemonNames, generation } = s;
+  const { ability, catchMode, effectiveCatchMode, encounters, error, gender, getMinLevelForPokemon, handleCloseCatchModal, handleSearchKeyDown, handleSubmitCatch, submitting, hasRouteEncounters, isClickingSuggestionRef, isSearching, level, levelInput, nature, nickname, pokemonInfo, pokemonSearchInput, pokemonSearchQuery, routeEncounters, searchResults, selectSearchPokemon, selectedPokemonName, selectedRoute, selectedSuggestionIndex, setAbility, setError, setGender, setLevelInput, setNature, setNickname, setPokemonSearchInput, setSelectedPokemonName, setSelectedSuggestionIndex, setShowSuggestions, setStatus, showCatchModal, showSuggestions, status, switchCatchMode, ownedPokemonNames, generation } = s;
   return (
     <>
     {/* Log Encounter Modal */}
@@ -447,6 +447,7 @@ export function CatchModal({ s }: { s: CatchFlowState }) {
               <button
                 type="submit"
                 className="btn btn-primary"
+                disabled={submitting}
                 style={{ fontSize: '0.85rem', padding: '8px 14px' }}
               >
                 Add Pokemon

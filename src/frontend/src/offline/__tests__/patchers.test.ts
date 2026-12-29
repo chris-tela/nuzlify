@@ -7,16 +7,22 @@ const mon = (id: number, status: string): Pokemon =>
 
 describe('patchers', () => {
   it('applyCatch adds to party when there is room', () => {
-    const res = applyCatch({ pokemon: [], party: [], stored: [] }, mon(-1, 'Party'));
+    const res = applyCatch({ pokemon: [], party: [], stored: [], fainted: [] }, mon(-1, 'Party'));
     expect(res.party.map((p) => p.id)).toEqual([-1]);
     expect(res.pokemon.map((p) => p.id)).toEqual([-1]);
   });
 
   it('applyCatch overflows to stored when party is full', () => {
     const party = Array.from({ length: PARTY_CAP }, (_, i) => mon(i + 1, 'Party'));
-    const res = applyCatch({ pokemon: [...party], party, stored: [] }, mon(-1, 'Party'));
+    const res = applyCatch({ pokemon: [...party], party, stored: [], fainted: [] }, mon(-1, 'Party'));
     expect(res.party).toHaveLength(PARTY_CAP);
     expect(res.stored.map((p) => p.id)).toEqual([-1]);
+  });
+
+  it('applyCatch keeps a Pokemon that was logged as fainted out of the box', () => {
+    const res = applyCatch({ pokemon: [], party: [], stored: [], fainted: [] }, mon(-1, 'Fainted'));
+    expect(res.fainted.map((p) => p.id)).toEqual([-1]);
+    expect(res.stored).toEqual([]);
   });
 
   it('applyStatusChange moves a mon from party to fainted', () => {

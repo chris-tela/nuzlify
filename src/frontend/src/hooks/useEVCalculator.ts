@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { calculateEVs, saveEVs } from '../services/pokemonService';
 import type { EVCalculateRequest, EVSaveRequest } from '../services/pokemonService';
-import { queryKeys } from './queryKeys';
+import { refreshPokemonLists } from './pokemonLists';
 
 export const useCalculateEVs = (gameFileId: number, pokemonId: number) => {
   return useMutation<{ system: string; values: Record<string, number> }, Error, EVCalculateRequest>({
@@ -14,10 +14,6 @@ export const useSaveEVs = (gameFileId: number, pokemonId: number) => {
 
   return useMutation<{ message: string; evs: { system: string; values: Record<string, number> } }, Error, EVSaveRequest>({
     mutationFn: (request) => saveEVs(gameFileId, pokemonId, request),
-    onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: queryKeys.partyPokemon(gameFileId) });
-      queryClient.invalidateQueries({ queryKey: queryKeys.storedPokemon(gameFileId) });
-      queryClient.invalidateQueries({ queryKey: queryKeys.faintedPokemon(gameFileId) });
-    },
+    onSuccess: () => refreshPokemonLists(queryClient, gameFileId),
   });
 };

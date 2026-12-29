@@ -15,6 +15,8 @@ export interface Operation {
   seq: number;
   type: OperationType;
   gameFileId: number;
+  /** Whose change this is. Missing on ones queued by older versions. */
+  userId?: number;
   payload: unknown;
   /** Temp (negative) id of the entity this op creates or targets, if any. */
   targetLocalId: number | null;
