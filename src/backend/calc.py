@@ -172,7 +172,7 @@ def _calculate_gen12_stat(base, dv, level, stat_exp=0, is_hp=False):
       HP:    floor(((base + dv) * 2 + floor(ceil(sqrt(stat_exp)) / 4)) * level / 100) + level + 10
       Other: floor(((base + dv) * 2 + floor(ceil(sqrt(stat_exp)) / 4)) * level / 100) + 5
     """
-    ev_bonus = math.floor(math.ceil(math.sqrt(stat_exp)) / 4)
+    ev_bonus = min(255, math.ceil(math.sqrt(stat_exp))) // 4  # the games stop at 255
     core = ((base + dv) * 2 + ev_bonus) * level // 100
     if is_hp:
         return core + level + 10

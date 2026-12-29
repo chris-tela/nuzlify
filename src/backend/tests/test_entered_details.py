@@ -135,3 +135,9 @@ def test_old_games_refuse_impossible_stats_too(game, generation, observed):
     response = work_out(game, {"special": observed}, {"special": 15})
     assert response.status_code == 422
     assert "Special" in response.json()["detail"]
+
+
+def test_full_stat_exp_gives_the_highest_stats_the_games_show():
+    """A level 100 Mewtwo tops out at 415 HP and 406 Special."""
+    assert _calculate_gen12_stat(106, 15, 100, 65535, is_hp=True) == 415
+    assert _calculate_gen12_stat(154, 15, 100, 65535) == 406
