@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://nuzlify.com/schema/romhack/battle.schema.json",
   "title": "Rom hack battle rules (battle.json)",
-  "description": "Optional and public; lives next to meta.json. Only for hacks that change the type chart, moves or abilities. The damage calculator and move details (src/frontend/src/utils/romhackBattle.ts) and team synergy (src/backend/romhack_battle.py) read it. Move and ability keys are kebab-case names.",
+  "description": "Optional and public; lives next to meta.json. Only for hacks that change the type chart, moves or abilities. The damage calculator and move details (src/shared/utils/romhackBattle.ts) and team synergy (src/backend/romhack_battle.py) read it. Move and ability keys are kebab-case names.",
   "type": "object",
   "required": ["replaces_type", "type_chart", "moves", "abilities"],
   "additionalProperties": false,

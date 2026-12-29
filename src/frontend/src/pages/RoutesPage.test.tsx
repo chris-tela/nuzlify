@@ -36,10 +36,10 @@ const page = vi.hoisted(() => ({
 }));
 
 vi.mock('react-router-dom', () => ({ useNavigate: () => vi.fn() }));
-vi.mock('../hooks/useGameFile', () => ({ useGameFile: () => ({ currentGameFile: page.gameFile }) }));
-vi.mock('../hooks/useVersions', () => ({ useVersion: () => ({ data: { version_id: 9, generation_id: 4 } }) }));
-vi.mock('../services/routeService', () => ({ getParentRoute: page.getParentRoute }));
-vi.mock('../hooks/useRoutes', () => ({
+vi.mock('@nuzlify/shared/hooks/useGameFile', () => ({ useGameFile: () => ({ currentGameFile: page.gameFile }) }));
+vi.mock('@nuzlify/shared/hooks/useVersions', () => ({ useVersion: () => ({ data: { version_id: 9, generation_id: 4 } }) }));
+vi.mock('@nuzlify/shared/services/routeService', () => ({ getParentRoute: page.getParentRoute }));
+vi.mock('@nuzlify/shared/hooks/useRoutes', () => ({
   useUpcomingRoutes: () => ({ data: page.upcoming, isLoading: false }),
   useRouteProgress: () => ({ data: page.progress, isLoading: false }),
   useRouteEncounters: (route: string | null) =>
@@ -51,7 +51,7 @@ vi.mock('../hooks/useRoutes', () => ({
   useDerivedRoutes: (_id: number | null, route: string | null) => ({ data: (route && page.derived[route]) || [] }),
   usePokemonRouteIndex: () => ({ data: undefined, isLoading: false, isError: false }),
 }));
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: page.owned }),
   useOwnedEvolutionFamilies: () => ({ data: page.families }),
   useOwnedFamilyMap: () => ({ data: undefined }),

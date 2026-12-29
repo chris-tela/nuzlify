@@ -4,15 +4,17 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node ../shared/scripts/bundle-romhacks.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build && vite build --ssr src/ssr/guides.tsx --outDir dist-ssr && node scripts/prerender.mjs",
-    "lint": "eslint .",
-    "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md}\"",
-    "format:check": "prettier --check \"src/**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "lint": "eslint . ../shared",
+    "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md}\" \"../shared/**/*.{ts,tsx,mjs,json}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,js,jsx,json,css,md}\" \"../shared/**/*.{ts,tsx,mjs,json}\"",
     "preview": "vite preview",
     "test": "vitest run"
   },
   "dependencies": {
+    "@nuzlify/shared": "0.0.0",
     "@smogon/calc": "^0.11.0",
     "@tanstack/react-query": "^5.0.0",
     "@tanstack/react-query-persist-client": "^5.101.2",

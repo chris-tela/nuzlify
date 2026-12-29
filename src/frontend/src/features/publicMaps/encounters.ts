@@ -1,4 +1,4 @@
-import { parseEncounters, type ParsedEncounter } from '../../utils/encounterIcons';
+import { parseEncounters, type ParsedEncounter } from '@nuzlify/shared/utils/encounterIcons';
 import type { SnapshotArea } from './types';
 
 export function rowsForVersion(area: SnapshotArea, version: string): ParsedEncounter[] {

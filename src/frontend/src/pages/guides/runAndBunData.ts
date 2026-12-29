@@ -1,4 +1,4 @@
-import { RUN_AND_BUN_CAPS } from '../../utils/levelCaps';
+import { RUN_AND_BUN_CAPS } from '@nuzlify/shared/utils/levelCaps';
 
 interface GuideSection {
   id: string;

@@ -1,26 +1,26 @@
 /**
  * Displays game files in a Pokemon-style save screen format
  */
-import { SAVE_FILE_ACCEPT, saveStateMessage } from '../utils/saveFileTypes';
+import { SAVE_FILE_ACCEPT, saveStateMessage } from '@nuzlify/shared/utils/saveFileTypes';
 import { useEffect, useState, useRef, useMemo } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useQueryClient } from '@tanstack/react-query';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { useGameFile } from '../hooks/useGameFile';
-import { usePartyPokemon } from '../hooks/usePokemon';
-import { useGymProgress } from '../hooks/useGyms';
-import { usePokemon } from '../hooks/usePokemon';
-import { useVersions } from '../hooks/useVersions';
-import { getGameFiles, deleteGameFile, accessGameFile } from '../services/gameFileService';
-import { parseSaveFile, createGameFileFromSave, updateGameFileFromSave, planUpdateFromSave } from '../services/saveFileService';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
+import { usePartyPokemon } from '@nuzlify/shared/hooks/usePokemon';
+import { useGymProgress } from '@nuzlify/shared/hooks/useGyms';
+import { usePokemon } from '@nuzlify/shared/hooks/usePokemon';
+import { useVersions } from '@nuzlify/shared/hooks/useVersions';
+import { getGameFiles, deleteGameFile, accessGameFile } from '@nuzlify/shared/services/gameFileService';
+import { parseSaveFile, createGameFileFromSave, updateGameFileFromSave, planUpdateFromSave } from '@nuzlify/shared/services/saveFileService';
 import { SaveFileUpload } from '../components/SaveFileUpload';
 import { SavePreviewModal } from '../components/SavePreviewModal';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { formatGameName } from '../utils/formatGameName';
-import { gameCoverPath } from '../utils/gameCovers';
-import type { MergePreview, ParsedSavePreview, Pokemon, SaveImportChoices } from '../types';
-import { getErrorDetail, getErrorDetailRaw } from '../utils/errorHandler';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
+import { gameCoverPath } from '@nuzlify/shared/utils/gameCovers';
+import type { MergePreview, ParsedSavePreview, Pokemon, SaveImportChoices } from '@nuzlify/shared/types';
+import { getErrorDetail, getErrorDetailRaw } from '@nuzlify/shared/utils/errorHandler';
 
 const GAME_TO_GUIDE: Record<string, string> = {
   red: 'red-blue', blue: 'red-blue',
@@ -793,7 +793,7 @@ export const GameFilesPage = () => {
 };
 
 interface GameFileCardProps {
-  gameFile: import('../types').GameFile;
+  gameFile: import('@nuzlify/shared/types').GameFile;
   isSelected: boolean;
   onSelect: () => void;
   onDelete: () => void;

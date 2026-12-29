@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { SavePreviewModal } from './SavePreviewModal';
-import type { MergePreview, ParsedPokemonPreview, ParsedSavePreview } from '../types';
+import type { MergePreview, ParsedPokemonPreview, ParsedSavePreview } from '@nuzlify/shared/types';
 
 afterEach(cleanup);
 

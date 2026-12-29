@@ -1,12 +1,12 @@
 import { cleanup, render, screen, within } from '@testing-library/react';
 import { useState } from 'react';
 import { afterEach, expect, test, vi } from 'vitest';
-import type { GameFile } from '../types';
+import type { GameFile } from '@nuzlify/shared/types';
 
 // The game list comes from the API's versions; a hack loaded with
 // populate_romhack.py is one more version. Its name and art come from meta.json.
-vi.mock('../utils/romhackMeta', async (importOriginal) => {
-  const actual = await importOriginal<typeof import('../utils/romhackMeta')>();
+vi.mock('@nuzlify/shared/utils/romhackMeta', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@nuzlify/shared/utils/romhackMeta')>();
   const extra = actual.buildRomhackRegistry({
     '../../../data/rom_hacks/pokemon_local_hack/meta.json': {
       game: 'Pokemon Local Hack', slug: 'local-hack', display_name: 'Local & Hack', species_generation: 6,
@@ -24,20 +24,20 @@ vi.mock('react-router-dom', () => ({
   useSearchParams: () => [new URLSearchParams()],
 }));
 vi.mock('@tanstack/react-query', () => ({ useQueryClient: () => ({ invalidateQueries: vi.fn() }) }));
-vi.mock('../hooks/useAuth', () => ({ useAuth: () => ({ logout: vi.fn(), isGuest: false }) }));
+vi.mock('@nuzlify/shared/hooks/useAuth', () => ({ useAuth: () => ({ logout: vi.fn(), isGuest: false }) }));
 vi.mock('../hooks/useDocumentTitle', () => ({ useDocumentTitle: () => undefined }));
-vi.mock('../hooks/useGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useGameFile', () => ({
   useGameFile: () => {
     const [gameFiles, setGameFiles] = useState<GameFile[]>([]);
     return { gameFiles, setGameFiles, currentGameFile: null, setCurrentGameFile: vi.fn() };
   },
 }));
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: [], isLoading: false }),
   usePartyPokemon: () => ({ data: [], isLoading: false }),
 }));
-vi.mock('../hooks/useGyms', () => ({ useGymProgress: () => ({ data: [], isLoading: false }) }));
-vi.mock('../hooks/useVersions', () => ({
+vi.mock('@nuzlify/shared/hooks/useGyms', () => ({ useGymProgress: () => ({ data: [], isLoading: false }) }));
+vi.mock('@nuzlify/shared/hooks/useVersions', () => ({
   useVersions: () => ({
     data: [
       { version_id: 106, version_name: 'run-and-bun', generation_id: 15 },
@@ -47,7 +47,7 @@ vi.mock('../hooks/useVersions', () => ({
     isLoading: false,
   }),
 }));
-vi.mock('../services/gameFileService', () => ({
+vi.mock('@nuzlify/shared/services/gameFileService', () => ({
   getGameFiles: () => Promise.resolve([]),
   deleteGameFile: vi.fn(),
   accessGameFile: vi.fn(),

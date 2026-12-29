@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import type { BoostsState } from '../../utils/damageCalc';
-import { DEFAULT_BOOSTS } from '../../utils/damageCalc';
+import type { BoostsState } from '@nuzlify/shared/utils/damageCalc';
+import { DEFAULT_BOOSTS } from '@nuzlify/shared/utils/damageCalc';
 
 interface StatStagesModalProps {
   open: boolean;

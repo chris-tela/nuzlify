@@ -3,10 +3,10 @@ import { afterEach, expect, test, vi } from 'vitest';
 import { MemoryRouter } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from '../contexts/ThemeContext';
-import { getAbilityDescriptions } from '../services/trainerService';
+import { getAbilityDescriptions } from '@nuzlify/shared/services/trainerService';
 import { TrainerCard } from './TrainerCard';
 
-vi.mock('../services/trainerService', () => ({
+vi.mock('@nuzlify/shared/services/trainerService', () => ({
   getTrainerMatchupSynergy: vi.fn(),
   getTrainerMoveDetails: vi.fn().mockResolvedValue([]),
   getAbilityDescriptions: vi.fn().mockResolvedValue([]),

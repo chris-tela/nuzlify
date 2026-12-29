@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { PokemonTypeBadge } from '../../components/PokemonTypeBadge';
-import { resolvePokemonSpriteUrl } from '../../utils/spriteResolvers';
+import { resolvePokemonSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
 import { MAP_FOR_GUIDE } from '../../features/publicMaps/guideMaps';
 
 export function BackToGuides() {

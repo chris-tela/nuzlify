@@ -1,7 +1,8 @@
 import 'fake-indexeddb/auto';
 import { describe, it, expect, beforeEach } from 'vitest';
-import { db, enqueue } from '../db';
-import { drainOnce } from '../syncEngine';
+import { db } from '../../platform/offlineDb';
+import { enqueue } from '@nuzlify/shared/offline/outbox';
+import { drainOnce } from '@nuzlify/shared/offline/syncEngine';
 
 async function reset() { await db.outbox.clear(); await db.idMap.clear(); }
 

@@ -12,7 +12,7 @@ const data = vi.hoisted(() => ({
   derived: {} as Record<string, string[]>,
 }));
 
-vi.mock('../../hooks/useRoutes', () => ({
+vi.mock('@nuzlify/shared/hooks/useRoutes', () => ({
   useRouteEncounters: (route: string | null) => ({
     data: route ? { data: data.encounters[route] ?? [] } : undefined,
     isLoading: false,

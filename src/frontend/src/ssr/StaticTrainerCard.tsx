@@ -2,7 +2,7 @@
 // (aliased in vite.config.ts when isSsrBuild). The real card fetches move
 // details and lays itself out with CSS; crawlers and the Markdown copy need the
 // team as plain data, so this renders a heading and a table instead.
-import type { Trainer } from '../types/trainer';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 
 const titleCase = (s: string) => s.replace(/(^|[\s-])([a-z])/g, (_, sep: string, c: string) => sep + c.toUpperCase());
 

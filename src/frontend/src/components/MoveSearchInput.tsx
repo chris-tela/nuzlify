@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTheme } from '../contexts/ThemeContext';
-import { useAsyncSearch } from '../hooks/useAsyncSearch';
-import { searchTrainerMoves } from '../services/trainerService';
-import { moveSlugToDisplayName } from '../utils/damageCalc';
+import { useAsyncSearch } from '@nuzlify/shared/hooks/useAsyncSearch';
+import { searchTrainerMoves } from '@nuzlify/shared/services/trainerService';
+import { moveSlugToDisplayName } from '@nuzlify/shared/utils/damageCalc';
 import { PokemonTypeBadge } from './PokemonTypeBadge';
 
 interface MoveSearchInputProps {

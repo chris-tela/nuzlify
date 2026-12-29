@@ -1,12 +1,12 @@
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { buildGuideBreadcrumb } from './guideBreadcrumb';
-import { useImportantTrainers } from '../../hooks/useTrainers';
+import { useImportantTrainers } from '@nuzlify/shared/hooks/useTrainers';
 import { nthTrainer } from './guideTrainers';
 import { StarterTypes, StarterVerdict } from './StarterBadges';
 import { PublicNav } from '../../components/PublicNav';
 import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
-import type { Trainer } from '../../types/trainer';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 import { TABLE_OF_CONTENTS } from './orasData';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';

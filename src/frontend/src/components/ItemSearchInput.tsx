@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTheme } from '../contexts/ThemeContext';
-import { useAsyncSearch } from '../hooks/useAsyncSearch';
-import { searchItems, getItemDescriptions } from '../services/trainerService';
-import { resolveItemSpriteUrl } from '../utils/spriteResolvers';
-import { useKeyChange } from '../hooks/useKeyChange';
+import { useAsyncSearch } from '@nuzlify/shared/hooks/useAsyncSearch';
+import { searchItems, getItemDescriptions } from '@nuzlify/shared/services/trainerService';
+import { resolveItemSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
 
 interface ItemSearchInputProps {
   value: string;

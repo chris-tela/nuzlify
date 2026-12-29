@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 import { usePageMeta } from '../hooks/usePageMeta';
 import routeMapShot from '../images/landing/route-map.webp';
 import saveImportShot from '../images/landing/save-import.webp';
@@ -18,7 +18,7 @@ import trainerShotLight from '../images/landing/trainer-light.webp';
 import calculatorShotLight from '../images/landing/calculator-light.webp';
 import { DiscordCard } from '../components/DiscordCard';
 import { AppFooter } from '../components/AppFooter';
-import { romhackFor } from '../utils/romhackMeta';
+import { romhackFor } from '@nuzlify/shared/utils/romhackMeta';
 import './LandingPage.css';
 
 /* ------------------------------------------------------------------ */

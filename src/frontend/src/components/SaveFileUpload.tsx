@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { SAVE_FILE_ACCEPT, saveStateMessage } from '../utils/saveFileTypes';
+import { SAVE_FILE_ACCEPT, saveStateMessage } from '@nuzlify/shared/utils/saveFileTypes';
 
 interface SaveFileUploadProps {
   onFileSelected: (file: File) => void;

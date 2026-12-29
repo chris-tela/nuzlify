@@ -3,8 +3,8 @@
  * Shown only while offline. Syncing happens silently in the background once
  * connectivity returns; server-rejected ops are dropped by the sync engine.
  */
-import { useOnlineStatus } from '../hooks/useOnlineStatus';
-import { useSyncStatus } from '../hooks/useSyncStatus';
+import { useOnlineStatus } from '@nuzlify/shared/hooks/useOnlineStatus';
+import { useSyncStatus } from '@nuzlify/shared/hooks/useSyncStatus';
 
 export const OfflineBanner = () => {
   const isOnline = useOnlineStatus();

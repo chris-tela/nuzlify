@@ -22,7 +22,7 @@ OVERLAY_FILES = romhack_meta.overlay_files()
 # Tracker generation_id for a hack is a catalog key (Unbound=10, HnS=11).
 # Damage calc, past_types, and past_base_stats need the mechanics generation,
 # which each hack's meta.json gives as "species_generation". The frontend reads
-# the same field (src/frontend/src/utils/romhackMeta.ts).
+# the same field (src/shared/utils/romhackMeta.ts).
 SPECIES_GENERATION = romhack_meta.species_generations()
 
 DEFAULT_VARIANT = romhack_meta.default_variants()

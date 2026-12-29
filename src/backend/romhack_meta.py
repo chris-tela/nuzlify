@@ -3,7 +3,7 @@
 Each hack folder under src/data/rom_hacks/ has a public meta.json (format:
 src/data/rom_hacks/schema/meta.schema.json). The app reads the hack's starters
 and mechanics generation from it, instead of a hand-kept list per hack. The
-frontend reads the same files at build time (src/frontend/src/utils/romhackMeta.ts).
+frontend reads the same files at build time (src/shared/utils/romhackMeta.ts).
 
 Folders whose name starts with "_" (the template) or that have no meta.json are
 skipped, as are meta files that don't name a slug.

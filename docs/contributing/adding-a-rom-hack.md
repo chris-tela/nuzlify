@@ -199,6 +199,7 @@ does need the full output, add it to `REQUIREMENTS` in
 Commit:
 
 - `src/data/rom_hacks/pokemon_my_hack/meta.json`, and `battle.json` if there is one
+- `src/shared/generated/romhackFiles.ts`, which `npm run dev` updates to list your hack
 - `src/data/rom_hacks/pokemon_my_hack/README.md` (what the hack is, where the
   data comes from, how to rebuild it)
 - `src/data/rom_hacks/pokemon_my_hack/parsers/`

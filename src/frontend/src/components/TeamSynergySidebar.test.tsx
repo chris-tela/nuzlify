@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { test, expect } from 'vitest';
 import { TeamSynergySidebar } from './TeamSynergySidebar';
-import type { Pokemon } from '../types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 
 const mockSynergy = {
   generation: 4,

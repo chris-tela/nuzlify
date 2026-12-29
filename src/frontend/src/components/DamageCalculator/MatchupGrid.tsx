@@ -1,8 +1,9 @@
 import { useMemo } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import { hideMissingSprite, resolvePokemonSpriteUrl } from '../../utils/spriteResolvers';
-import type { Pokemon } from '../../types/pokemon';
-import type { TrainerPokemon } from '../../types/trainer';
+import { resolvePokemonSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { hideMissingSprite } from '../../utils/imageErrors';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import type { TrainerPokemon } from '@nuzlify/shared/types/trainer';
 import type { GenerationNum } from '@smogon/calc';
 import {
   ownedToSmogon,
@@ -11,7 +12,7 @@ import {
   getKOLabel,
   getOffensiveColor,
   type MatchupGridCell,
-} from '../../utils/damageCalc';
+} from '@nuzlify/shared/utils/damageCalc';
 
 interface MatchupGridProps {
   party: Pokemon[];

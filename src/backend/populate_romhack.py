@@ -416,7 +416,7 @@ def _load_overlay(hack: Hack) -> dict[str, dict]:
 def boss_battles(hack: Hack) -> set[int]:
     """battle_orders of the capped fights in meta.json level_caps (object form).
 
-    Matches src/frontend/src/utils/levelCaps.ts: a cap covers the fights with
+    Matches src/shared/utils/levelCaps.ts: a cap covers the fights with
     its trainer_name and location after the previous cap, up to its battle_order.
     """
     caps = [c for c in hack.meta.get("level_caps") or [] if isinstance(c, dict)]

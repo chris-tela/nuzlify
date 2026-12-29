@@ -1,8 +1,8 @@
-import type { GymProgressEntry, Pokemon, VersionGym } from '../../types';
-import { formatGameName } from '../../utils/formatGameName';
-import { formatRouteName } from '../../utils/formatRouteName';
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
-import { normalizeTypeName, resolveBadgeImageUrl, resolveTypeIconUrl } from '../../utils/spriteResolvers';
+import type { GymProgressEntry, Pokemon, VersionGym } from '@nuzlify/shared/types';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { normalizeTypeName, resolveBadgeImageUrl, resolveTypeIconUrl } from '@nuzlify/shared/utils/spriteResolvers';
 
 export type RunOutcome = 'won' | 'wiped';
 

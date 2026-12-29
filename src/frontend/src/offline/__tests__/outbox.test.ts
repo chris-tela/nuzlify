@@ -1,6 +1,7 @@
 import 'fake-indexeddb/auto';
 import { describe, it, expect, beforeEach } from 'vitest';
-import { db, enqueue, listPending, markStatus, remove, countPending } from '../db';
+import { db } from '../../platform/offlineDb';
+import { enqueue, listPending, markStatus, remove, countPending } from '@nuzlify/shared/offline/outbox';
 
 async function reset() {
   await db.outbox.clear();

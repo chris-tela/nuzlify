@@ -10,10 +10,10 @@ const { renderCard, state } = vi.hoisted(() => ({
 // jsdom has no canvas, so the drawing itself is stubbed.
 vi.mock('./renderCard', () => ({ renderCard }));
 vi.mock('../../contexts/ThemeContext', () => ({ useTheme: () => ({ theme: 'dark' }) }));
-vi.mock('../../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: state.loading ? undefined : state.pokemon, isLoading: state.loading, isError: state.failed }),
 }));
-vi.mock('../../hooks/useGyms', () => ({
+vi.mock('@nuzlify/shared/hooks/useGyms', () => ({
   useGymProgress: () => ({ data: [{ gym_number: '1', location: '', badge_name: '' }], isLoading: false, isError: false }),
   useVersionGyms: () => ({ data: [{ gym_number: 1 }, { gym_number: 2 }], isLoading: false, isError: false }),
 }));

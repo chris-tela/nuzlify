@@ -1,8 +1,8 @@
 /** Account deletion, reachable signed out as well: Google Play links here from the store listing. */
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
-import { getErrorMessage } from '../utils/errorHandler';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
+import { getErrorMessage } from '@nuzlify/shared/utils/errorHandler';
 import legal from '../data/legal.json';
 import { LegalLayout } from '../components/LegalLayout';
 

@@ -3,8 +3,8 @@
  * Pokemon-style OAuth provider buttons
  */
 import { useState } from 'react';
-import { useAuth } from '../hooks/useAuth';
-import { getErrorMessage } from '../utils/errorHandler';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
+import { getErrorMessage } from '@nuzlify/shared/utils/errorHandler';
 
 interface OAuthLoginProps {
   mode?: 'login' | 'register';

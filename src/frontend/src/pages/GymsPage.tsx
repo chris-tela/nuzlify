@@ -3,21 +3,21 @@
  */
 import { useState, useEffect, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { useGymProgress, useUpcomingGyms, useAddGym, useVersionGyms } from '../hooks/useGyms';
+import { useGymProgress, useUpcomingGyms, useAddGym, useVersionGyms } from '@nuzlify/shared/hooks/useGyms';
 import { PokemonTypeBadge } from '../components/PokemonTypeBadge';
 import { TrainerCard } from '../components/TrainerCard';
-import { usePokemonInfoByName } from '../hooks/usePokemon';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { resolveGymLeaderSpriteUrl, resolveBadgeImageUrl, resolveTypeIconUrl } from '../utils/spriteResolvers';
-import { handleTrainerSpriteError } from '../utils/trainerSpriteFallback';
-import { resolveTypes, getTypeAccent } from '../utils/typeUtils';
-import { useVersion } from '../hooks/useVersions';
-import { getErrorDetail } from '../utils/errorHandler';
-import type { GymRosterEntry, GymSubtype, GymSummary } from '../types/gym';
-import type { Trainer } from '../types/trainer';
-import { DIFFICULTY_TIERS } from '../utils/romhackMeta';
+import { usePokemonInfoByName } from '@nuzlify/shared/hooks/usePokemon';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveGymLeaderSpriteUrl, resolveBadgeImageUrl, resolveTypeIconUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { handleTrainerSpriteError } from '../utils/imageErrors';
+import { resolveTypes, getTypeAccent } from '@nuzlify/shared/utils/typeUtils';
+import { useVersion } from '@nuzlify/shared/hooks/useVersions';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
+import type { GymRosterEntry, GymSubtype, GymSummary } from '@nuzlify/shared/types/gym';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
+import { DIFFICULTY_TIERS } from '@nuzlify/shared/utils/romhackMeta';
 
 interface GymData extends GymSummary {
   pokemon?: GymRosterEntry[];

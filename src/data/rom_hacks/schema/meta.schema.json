@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://nuzlify.com/schema/romhack/meta.schema.json",
   "title": "Rom hack metadata (meta.json)",
-  "description": "Describes one rom hack: what it is, where its data comes from, how to build it, and how the app shows it (name, starters, mechanics generation, level caps, cover art). Public; lives at src/data/rom_hacks/<folder>/meta.json. The backend (src/backend/romhack_meta.py) and the frontend (src/frontend/src/utils/romhackMeta.ts) read it, so a hack needs no registration anywhere else.",
+  "description": "Describes one rom hack: what it is, where its data comes from, how to build it, and how the app shows it (name, starters, mechanics generation, level caps, cover art). Public; lives at src/data/rom_hacks/<folder>/meta.json. The backend (src/backend/romhack_meta.py) and the frontend (src/shared/utils/romhackMeta.ts) read it, so a hack needs no registration anywhere else.",
   "type": "object",
   "required": [
     "game",

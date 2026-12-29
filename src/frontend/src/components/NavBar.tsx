@@ -5,12 +5,12 @@
  */
 import { useState, useEffect, type ReactNode } from 'react';
 import { useLocation, Link } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
-import { useAuth } from '../hooks/useAuth';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 import { ThemeToggle } from './ThemeToggle';
 import { DiscordIcon, DISCORD_INVITE_URL } from './DiscordIcon';
 import { GitHubIcon, GITHUB_REPO_URL } from './GitHubIcon';
-import { formatGameName } from '../utils/formatGameName';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
 
 const NAV_ITEMS = [
   { path: '/dashboard', label: 'Dashboard', shortLabel: 'Dash' },

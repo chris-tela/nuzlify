@@ -1,0 +1,8 @@
+{
+  "name": "nuzlify",
+  "private": true,
+  "workspaces": [
+    "src/frontend",
+    "src/shared"
+  ]
+}

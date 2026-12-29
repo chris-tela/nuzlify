@@ -39,21 +39,21 @@ vi.mock('react-router-dom', () => ({
   useSearchParams: () => [new URLSearchParams(page.params), vi.fn()],
 }));
 
-vi.mock('../hooks/useGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useGameFile', () => ({
   useGameFile: () => ({ currentGameFile: { id: 1, game_name: 'red' } }),
 }));
 
 vi.mock('../hooks/useDocumentTitle', () => ({ useDocumentTitle: () => {} }));
 
-vi.mock('../hooks/useTrainers', () => ({
+vi.mock('@nuzlify/shared/hooks/useTrainers', () => ({
   useTrainersByGame: () => ({ data: trainers, isLoading: false, isError: false }),
 }));
 
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePartyPokemon: () => ({ data: [], isLoading: false }),
 }));
 
-vi.mock('../hooks/useGyms', () => ({
+vi.mock('@nuzlify/shared/hooks/useGyms', () => ({
   useVersionGyms: () => ({ data: gyms, isLoading: false }),
   useGymProgress: () => ({ data: page.gymProgress, isSuccess: true }),
 }));

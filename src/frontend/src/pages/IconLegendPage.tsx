@@ -2,8 +2,8 @@
  * Displays all encounter method and condition icons with their meanings
  */
 import { useNavigate } from 'react-router-dom';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { getConditionIcon, getEncounterMethodIcon } from '../utils/encounterIcons';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { getConditionIcon, getEncounterMethodIcon } from '@nuzlify/shared/utils/encounterIcons';
 
 // All encounter methods to display
 const ENCOUNTER_METHODS = [

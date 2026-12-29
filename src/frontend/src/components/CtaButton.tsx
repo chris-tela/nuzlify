@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 
 interface CtaButtonProps {
   size?: 'default' | 'small';

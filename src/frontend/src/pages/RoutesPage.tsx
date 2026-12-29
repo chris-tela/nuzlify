@@ -3,22 +3,23 @@
  */
 import { useState, useEffect, useRef, useMemo, useCallback, memo, lazy, Suspense } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useNearTop } from '../hooks/useNearTop';
-import { useUpcomingRoutes, useRouteProgress, useRouteEncounters, useDerivedRoutes, usePokemonRouteIndex } from '../hooks/useRoutes';
-import { usePokemonInfoByName, usePokemon, useOwnedEvolutionFamilies, useOwnedFamilyMap } from '../hooks/usePokemon';
-import type { Pokemon } from '../types';
+import { useUpcomingRoutes, useRouteProgress, useRouteEncounters, useDerivedRoutes, usePokemonRouteIndex } from '@nuzlify/shared/hooks/useRoutes';
+import { usePokemonInfoByName, usePokemon, useOwnedEvolutionFamilies, useOwnedFamilyMap } from '@nuzlify/shared/hooks/usePokemon';
+import type { Pokemon } from '@nuzlify/shared/types';
 import { PokemonTypeBadge } from '../components/PokemonTypeBadge';
 import { LoadMoreSentinel } from '../components/LoadMoreSentinel';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { resolveTypes } from '../utils/typeUtils';
-import { formatRouteName } from '../utils/formatRouteName';
-import { buildRouteCaughtMap, caughtOffTable, caughtOnRoute, type FamilyMap } from '../utils/routeCaughtMap';
-import { useVersion } from '../hooks/useVersions';
-import { dataErrorMessage } from '../services/rateLimit';
-import { useCatchFlow, ownedNameSet } from '../features/catchFlow/useCatchFlow';
-import { formatConditionLabel, getConditionIcon, getEncounterMethodIcon, hasVisibleMethods, parseEncounters } from '../utils/encounterIcons';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
+import { buildRouteCaughtMap, caughtOffTable, caughtOnRoute, type FamilyMap } from '@nuzlify/shared/utils/routeCaughtMap';
+import { useVersion } from '@nuzlify/shared/hooks/useVersions';
+import { dataErrorMessage } from '@nuzlify/shared/services/rateLimit';
+import { ownedNameSet } from '@nuzlify/shared/hooks/useCatchFlowState';
+import { useCatchFlow } from '../features/catchFlow/useCatchFlow';
+import { formatConditionLabel, getConditionIcon, getEncounterMethodIcon, hasVisibleMethods, parseEncounters } from '@nuzlify/shared/utils/encounterIcons';
 import { versionToMapId } from '../features/routeMap/mapIds';
 
 const RouteMapView = lazy(() => import('../features/routeMap/RouteMapView'));
@@ -62,8 +63,8 @@ const writeMapTried = () => {
     // storage blocked: the tag just shows again next time
   }
 };
-import { findExactPokemon, formatPokemonName, MIN_SUGGEST_LENGTH, normalizePokemonName, suggestPokemon } from '../utils/pokemonRouteFilter';
-import { useKeyChange } from '../hooks/useKeyChange';
+import { findExactPokemon, formatPokemonName, MIN_SUGGEST_LENGTH, normalizePokemonName, suggestPokemon } from '@nuzlify/shared/utils/pokemonRouteFilter';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
 
 // Lazy loading image component using Intersection Observer
 const LazyImage = ({ 

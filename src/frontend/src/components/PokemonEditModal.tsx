@@ -1,14 +1,14 @@
 import { useEffect, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react';
-import { useUpdatePokemon, usePokemonInfo } from '../hooks/usePokemon';
+import { useUpdatePokemon, usePokemonInfo } from '@nuzlify/shared/hooks/usePokemon';
 import IVCalculatorTab from './IVCalculatorTab';
 import EVCalculatorTab from './EVCalculatorTab';
 import StatsTab from './StatsTab';
 import { MoveSearchInput } from './MoveSearchInput';
 import { ItemSearchInput } from './ItemSearchInput';
-import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import type { Pokemon } from '../types/pokemon';
-import { getGeneration } from '../utils/damageCalc';
-import { getErrorDetail } from '../utils/errorHandler';
+import { Nature, Status, type NatureValue, type StatusValue } from '@nuzlify/shared/types/enums';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import { getGeneration } from '@nuzlify/shared/utils/damageCalc';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 /**
  * Edit a Pokémon in place (General, IVs/DVs, EVs/Stat Exp, Stats), the same

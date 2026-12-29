@@ -166,7 +166,7 @@ def unique_slugs(names: list[str]) -> list[str]:
 
 
 def format_route_name(name: str) -> str:
-    """Mirror of src/frontend/src/utils/formatRouteName.ts."""
+    """Mirror of src/shared/utils/formatRouteName.ts."""
     words = [w for w in re.split(r"[-\s]+", name or "") if w]
     return " ".join(w.upper() if re.fullmatch(r"b?\d+f", w, re.I) else w[:1].upper() + w[1:] for w in words)
 

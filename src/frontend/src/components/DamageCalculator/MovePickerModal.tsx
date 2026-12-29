@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import { useAsyncSearch } from '../../hooks/useAsyncSearch';
-import { searchTrainerMoves } from '../../services/trainerService';
-import { moveSlugToDisplayName } from '../../utils/damageCalc';
+import { useAsyncSearch } from '@nuzlify/shared/hooks/useAsyncSearch';
+import { searchTrainerMoves } from '@nuzlify/shared/services/trainerService';
+import { moveSlugToDisplayName } from '@nuzlify/shared/utils/damageCalc';
 import { PokemonTypeBadge } from '../PokemonTypeBadge';
 import type { GenerationNum } from '@smogon/calc';
-import { useKeyChange } from '../../hooks/useKeyChange';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
 
 interface MovePickerModalProps {
   open: boolean;

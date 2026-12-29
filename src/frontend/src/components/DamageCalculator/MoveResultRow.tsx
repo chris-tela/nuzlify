@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
 import { PokemonTypeBadge } from '../PokemonTypeBadge';
-import type { DamageResult } from '../../utils/damageCalc';
-import type { TrainerMoveDetail } from '../../types/trainer';
-import { formatDamageRange, getKOLabel, getOffensiveColor, getDefensiveColor } from '../../utils/damageCalc';
+import type { DamageResult } from '@nuzlify/shared/utils/damageCalc';
+import type { TrainerMoveDetail } from '@nuzlify/shared/types/trainer';
+import { formatDamageRange, getKOLabel, getOffensiveColor, getDefensiveColor } from '@nuzlify/shared/utils/damageCalc';
 
 interface MoveResultRowProps {
   result: DamageResult;

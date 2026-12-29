@@ -1,5 +1,5 @@
-import type { CatchFlowState } from './useCatchFlow';
-import { getErrorDetail } from '../../utils/errorHandler';
+import type { CatchFlowState } from '@nuzlify/shared/hooks/useCatchFlowState';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 /** Asks whether logging a sub-area should log its parent area too. Internal to useCatchFlow. */
 export function LogFullAreaModal({ s }: { s: CatchFlowState }) {

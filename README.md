@@ -208,11 +208,11 @@ nuzlify/
 │   │   │   ├── pages/            one file per page, plus guides/ and maps/
 │   │   │   ├── features/         larger features: route map, public maps, catch flow
 │   │   │   ├── components/       shared UI
-│   │   │   ├── hooks/, services/ data fetching (TanStack Query) and the API client
-│   │   │   ├── offline/          guest mode and offline storage
-│   │   │   └── utils/            damage calc glue, level caps, sprites, game names
+│   │   │   └── platform/         browser storage, network and sign-in for the shared code
 │   │   ├── edge/, middleware.ts  Vercel edge functions: site search, MCP server, Markdown pages
 │   │   └── scripts/              build steps: prerendering guides and maps
+│   ├── shared/                 logic for the web app and the coming mobile app, with no browser code:
+│   │                             API client, data hooks, offline sync, damage calc, level caps, sprites
 │   └── data/
 │       └── rom_hacks/          one folder per rom hack: meta.json, README.md, parsers/
 │           ├── _template/        start here to add a rom hack

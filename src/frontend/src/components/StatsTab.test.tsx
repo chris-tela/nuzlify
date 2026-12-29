@@ -1,11 +1,11 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import StatsTab from './StatsTab';
-import type { Pokemon, StatSpread, StatSpreadValue } from '../types/pokemon';
+import type { Pokemon, StatSpread, StatSpreadValue } from '@nuzlify/shared/types/pokemon';
 
 let spread: StatSpread;
 
-vi.mock('../hooks/usePokemonStats', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemonStats', () => ({
   usePokemonStats: () => ({ data: spread, isLoading: false, isError: false }),
 }));
 

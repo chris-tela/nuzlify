@@ -45,7 +45,7 @@ const state = vi.hoisted(() => ({
   parentLookupFails: false,
 }));
 
-vi.mock('../../hooks/useRoutes', () => ({
+vi.mock('@nuzlify/shared/hooks/useRoutes', () => ({
   useRoutes: () => ({ data: state.routes }),
   useRouteProgress: () => ({ data: state.progress }),
   useUpcomingRoutes: () => ({ data: state.upcoming }),
@@ -60,11 +60,11 @@ vi.mock('../../hooks/useRoutes', () => ({
   }),
   useDerivedRoutes: (_id: number, route: string) => ({ data: route === 'mt-coronet' ? ['mt-coronet-1f', 'mt-coronet-2f'] : [] }),
 }));
-vi.mock('../../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: state.owned }),
   useOwnedEvolutionFamilies: () => ({ data: state.families }),
 }));
-vi.mock('../../services/routeService', () => ({
+vi.mock('@nuzlify/shared/services/routeService', () => ({
   getParentRoute: async (_id: number, name: string) => {
     if (state.parentLookupFails) throw new Error('Network Error');
     return name.startsWith('mt-coronet-') ? { parent_route: 'mt-coronet', is_derived: true } : { parent_route: null, is_derived: false };

@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { bestRate, hasVisibleMethods } from '../../utils/encounterIcons';
+import { bestRate, hasVisibleMethods } from '@nuzlify/shared/utils/encounterIcons';
 import type { MapNode } from '../routeMap/types';
 import { KIND_LABEL } from '../routeMap/kindLabel';
 import { useSignUpPrompt } from './SignUpPrompt';

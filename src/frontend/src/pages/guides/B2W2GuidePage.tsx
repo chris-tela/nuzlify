@@ -1,6 +1,6 @@
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { buildGuideBreadcrumb } from './guideBreadcrumb';
-import { useImportantTrainers } from '../../hooks/useTrainers';
+import { useImportantTrainers } from '@nuzlify/shared/hooks/useTrainers';
 import { nthTrainer } from './guideTrainers';
 import { StarterTypes, StarterVerdict } from './StarterBadges';
 import { PublicNav } from '../../components/PublicNav';

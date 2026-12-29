@@ -1,11 +1,11 @@
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
 import {
   bestRate,
   formatConditionLabel,
   getConditionIcon,
   getEncounterMethodIcon,
   type ParsedEncounter,
-} from '../../utils/encounterIcons';
+} from '@nuzlify/shared/utils/encounterIcons';
 
 interface Line {
   key: string;

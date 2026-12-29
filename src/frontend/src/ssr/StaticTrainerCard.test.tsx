@@ -1,6 +1,6 @@
 import { renderToString } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import type { Trainer } from '../types/trainer';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 import { TrainerCard } from './StaticTrainerCard';
 
 const trainer = {

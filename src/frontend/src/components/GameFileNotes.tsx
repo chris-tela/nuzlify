@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useUpdateGameFile } from '../hooks/useUpdateGameFile';
-import { useKeyChange } from '../hooks/useKeyChange';
+import { useUpdateGameFile } from '@nuzlify/shared/hooks/useUpdateGameFile';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
 
 const DEBOUNCE_MS = 600;
 const NOTES_MAX_LENGTH = 4000;

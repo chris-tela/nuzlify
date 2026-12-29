@@ -3,7 +3,7 @@
  */
 import { useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 
 export const AuthCallbackPage = () => {
   const navigate = useNavigate();

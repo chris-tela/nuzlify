@@ -1,13 +1,14 @@
+import './platform/web'; // first: the shared code reads it
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import { ThemeProvider } from './contexts/ThemeContext';
-import { AuthProvider } from './contexts/AuthContext';
-import { GameFileProvider, STORAGE_KEY as CURRENT_GAME_FILE_KEY } from './contexts/GameFileContext';
-import { createIDBPersister, APP_CACHE_VERSION } from './utils/queryPersister';
-import { createAppQueryClient } from './appQueryClient';
-import { startSyncEngine } from './offline/syncEngine';
+import { AuthProvider } from '@nuzlify/shared/contexts/AuthContext';
+import { GameFileProvider, STORAGE_KEY as CURRENT_GAME_FILE_KEY } from '@nuzlify/shared/contexts/GameFileContext';
+import { createCachePersister, APP_CACHE_VERSION } from '@nuzlify/shared/utils/queryPersister';
+import { createAppQueryClient } from '@nuzlify/shared/appQueryClient';
+import { startSyncEngine } from '@nuzlify/shared/offline/syncEngine';
 import { registerWebMcpTools } from './utils/webMcp';
 import './index.css';
 import './styles/design-system.css';
@@ -31,7 +32,7 @@ const PERSISTED_KEY_PREFIXES = new Set([
 
 const queryClient = createAppQueryClient();
 
-const persister = createIDBPersister({
+const persister = createCachePersister({
   // The open run's data is kept on disk; other runs' data is pruned.
   getCurrentGameFileId: () => {
     try {

@@ -5,20 +5,20 @@ import type {
   TrainerMoveDetail,
   TrainerPokemon,
   TrainerPokemonStats,
-} from '../types/trainer';
+} from '@nuzlify/shared/types/trainer';
 import {
   resolvePokemonSpriteUrl,
   resolveTrainerSpriteUrl,
   resolveItemSpriteUrl,
-} from '../utils/spriteResolvers';
+} from '@nuzlify/shared/utils/spriteResolvers';
 import { PokemonTypeBadge } from './PokemonTypeBadge';
-import { getTrainerMatchupSynergy, getAbilityDescriptions, getItemDescriptions } from '../services/trainerService';
+import { getTrainerMatchupSynergy, getAbilityDescriptions, getItemDescriptions } from '@nuzlify/shared/services/trainerService';
 import { useQueryClient } from '@tanstack/react-query';
-import { fetchMoveDetailsCached } from '../utils/moveDetailsCache';
-import { resolveTrainerSpriteFallbackUrl } from '../utils/trainerSpriteFallback';
+import { fetchMoveDetailsCached } from '@nuzlify/shared/utils/moveDetailsCache';
+import { resolveTrainerSpriteFallbackUrl } from '@nuzlify/shared/utils/trainerSpriteFallback';
 import { useTheme } from '../contexts/ThemeContext';
-import { importanceSubtitle } from '../utils/trainerImportance';
-import { levelCapFor } from '../utils/levelCaps';
+import { importanceSubtitle } from '@nuzlify/shared/utils/trainerImportance';
+import { levelCapFor } from '@nuzlify/shared/utils/levelCaps';
 const STAT_BAR_DISPLAY_MAX = 170;
 
 const IMPORTANCE_BADGES: Record<string, { color: string; label: string }> = {

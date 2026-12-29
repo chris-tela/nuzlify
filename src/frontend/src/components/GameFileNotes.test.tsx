@@ -4,7 +4,7 @@ import { GameFileNotes } from './GameFileNotes';
 
 const mutateAsync = vi.fn().mockResolvedValue({ id: 1, notes: 'dupes clause' });
 
-vi.mock('../hooks/useUpdateGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useUpdateGameFile', () => ({
   useUpdateGameFile: () => ({ mutateAsync, isPending: false }),
 }));
 

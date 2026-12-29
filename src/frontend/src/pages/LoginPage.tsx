@@ -3,9 +3,9 @@
  */
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
 import { OAuthLogin } from '../components/OAuthLogin';
-import { getErrorMessage } from '../utils/errorHandler';
+import { getErrorMessage } from '@nuzlify/shared/utils/errorHandler';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { safeReturnPath } from '../utils/returnTo';
 

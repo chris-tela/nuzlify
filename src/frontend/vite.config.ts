@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { fileURLToPath } from 'node:url'
 import { createReadStream, existsSync, readdirSync, statSync } from 'node:fs'
 import { extname, resolve, sep } from 'node:path'
-import { searchForWorkspaceRoot, type Plugin, type ProxyOptions } from 'vite'
+import { type Plugin, type ProxyOptions } from 'vite'
 
 // Pokémon sprites, badges and box art are not in the public repository (see
 // NOTICE.md). In `npm run dev`, each art file is served from disk when it's
@@ -57,11 +57,14 @@ function localArtFirst(): Plugin {
 }
 
 const ROMHACKS_DIR = fileURLToPath(new URL('../data/rom_hacks', import.meta.url))
-const ROMHACK_META_FILES = existsSync(ROMHACKS_DIR)
+const ROMHACK_PUBLIC_FILES = existsSync(ROMHACKS_DIR)
   ? readdirSync(ROMHACKS_DIR)
-      .map((folder) => `${ROMHACKS_DIR}/${folder}/meta.json`)
+      .flatMap((folder) => ['meta.json', 'battle.json'].map((name) => `${ROMHACKS_DIR}/${folder}/${name}`))
       .filter((file) => existsSync(file))
   : []
+
+// Not the workspace root, which holds the private data.
+const SERVED_DIRS = ['.', '../shared', '../../node_modules'].map((dir) => fileURLToPath(new URL(dir, import.meta.url)))
 
 // https://vite.dev/config/
 // isSsrBuild: the build-time guide renderer (src/ssr/guides.tsx) needs no service worker.
@@ -148,13 +151,15 @@ export default defineConfig(({ isSsrBuild }) => ({
   test: {
     environment: 'jsdom',
     setupFiles: './src/test/setup.ts',
+    // The shared package's tests run here, against the website's platform code.
+    include: ['**/*.{test,spec}.?(c|m)[jt]s?(x)', '../shared/**/*.test.{ts,tsx}'],
   },
   server: {
-    // Rom hack meta.json files are bundled from outside the frontend folder
-    // (src/utils/romhackMeta.ts), so the dev server may read them too. Only
-    // the meta files: the hacks' generated data next to them stays unserved.
+    // Rom hack meta.json and battle.json files are bundled from outside the
+    // frontend folder, so the dev server may read them too. Only those files:
+    // the hacks' generated data next to them stays unserved.
     fs: {
-      allow: [searchForWorkspaceRoot(process.cwd()), ...ROMHACK_META_FILES],
+      allow: [...SERVED_DIRS, ...ROMHACK_PUBLIC_FILES],
     },
     proxy: {
       '/api': {

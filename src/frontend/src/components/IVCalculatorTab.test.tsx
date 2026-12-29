@@ -1,12 +1,12 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import IVCalculatorTab from './IVCalculatorTab';
-import type { Pokemon } from '../types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 
 const calcMutate = vi.fn();
 const saveMutate = vi.fn();
 
-vi.mock('../hooks/useIVCalculator', () => ({
+vi.mock('@nuzlify/shared/hooks/useIVCalculator', () => ({
   useCalculateIVs: () => ({ mutate: calcMutate, isPending: false, isError: false, data: undefined }),
   useSaveIVs: () => ({ mutate: saveMutate, isPending: false, isSuccess: false }),
 }));

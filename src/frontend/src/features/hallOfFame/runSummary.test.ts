@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { buildRunSummary, formatCaughtOn, type RunSummaryInput } from './runSummary';
-import type { Pokemon } from '../../types';
+import type { Pokemon } from '@nuzlify/shared/types';
 
 const mon = (id: number, status: string, extra: Partial<Pokemon> = {}) =>
   ({ id, name: 'zubat', nickname: `N${id}`, status, types: ['poison', 'flying'], level: 5, caught_on: null, ...extra }) as Pokemon;

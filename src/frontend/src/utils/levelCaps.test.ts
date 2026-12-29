@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { RUN_AND_BUN_CAPS, levelCapFor } from './levelCaps';
+import { RUN_AND_BUN_CAPS, levelCapFor } from '@nuzlify/shared/utils/levelCaps';
 
 interface RawTrainer {
   trainer_name: string;

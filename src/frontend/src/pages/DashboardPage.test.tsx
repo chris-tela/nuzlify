@@ -6,7 +6,7 @@ vi.mock('react-router-dom', () => ({
   useNavigate: () => vi.fn(),
 }));
 
-vi.mock('../hooks/useGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useGameFile', () => ({
   useGameFile: () => ({
     currentGameFile: {
       id: 1,
@@ -22,7 +22,7 @@ vi.mock('../features/hallOfFame/FinishRunModal', () => ({
   FinishRunModal: () => <div role="dialog" aria-label="Share run" />,
 }));
 
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: run.pokemon, isLoading: false }),
   usePartyPokemon: () => ({ data: [], isLoading: false }),
   useUpdatePokemon: () => ({ mutateAsync: vi.fn() }),
@@ -32,7 +32,7 @@ vi.mock('../hooks/usePokemon', () => ({
   useSearchPokemon: () => ({ data: [], isLoading: false }),
 }));
 
-vi.mock('../hooks/useGyms', () => ({
+vi.mock('@nuzlify/shared/hooks/useGyms', () => ({
   useUpcomingGyms: () => ({
     data: {
       upcoming_gyms: [
@@ -49,11 +49,11 @@ vi.mock('../hooks/useGyms', () => ({
   useVersionGyms: () => ({ data: [], isLoading: false }),
 }));
 
-vi.mock('../hooks/useVersions', () => ({
+vi.mock('@nuzlify/shared/hooks/useVersions', () => ({
   useVersion: () => ({ data: { generation_id: 1 } }),
 }));
 
-vi.mock('../hooks/useUpdateGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useUpdateGameFile', () => ({
   useUpdateGameFile: () => ({ mutateAsync: vi.fn(), isPending: false }),
 }));
 

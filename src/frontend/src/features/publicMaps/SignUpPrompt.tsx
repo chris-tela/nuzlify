@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
 import { newRunHref, registerHref, signInHref } from './links';
 
 /** What is being logged: the version shown (the run that gets started for it) and, for one row, its Pokémon. */

@@ -2,7 +2,7 @@
 
 A hack with a custom type (Odyssey's Aether) ships a public battle.json next to
 its meta.json: type chart, new and reworked moves, new abilities. The frontend
-reads the same file for the damage calculator (src/frontend/src/utils/romhackBattle.ts).
+reads the same file for the damage calculator (src/shared/utils/romhackBattle.ts).
 """
 from __future__ import annotations
 

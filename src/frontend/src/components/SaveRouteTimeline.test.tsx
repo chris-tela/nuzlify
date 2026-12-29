@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { SaveRouteTimeline } from './SaveRouteTimeline';
-import type { ParsedPokemonPreview, RouteTimelineEntry } from '../types';
+import type { ParsedPokemonPreview, RouteTimelineEntry } from '@nuzlify/shared/types';
 
 afterEach(cleanup);
 

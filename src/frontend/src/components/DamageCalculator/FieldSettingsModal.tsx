@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import type { FieldState, SideState } from '../../utils/damageCalc';
-import { DEFAULT_SIDE, DEFAULT_FIELD } from '../../utils/damageCalc';
+import type { FieldState, SideState } from '@nuzlify/shared/utils/damageCalc';
+import { DEFAULT_SIDE, DEFAULT_FIELD } from '@nuzlify/shared/utils/damageCalc';
 import type { GenerationNum } from '@smogon/calc';
 
 interface FieldSettingsModalProps {

@@ -4,11 +4,11 @@ import type {
   ParsedPokemonPreview,
   ParsedSavePreview,
   SaveImportChoices,
-} from '../types';
-import { getSaveBadgeMax, suggestDeathBoxes } from '../types';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { formatGameName } from '../utils/formatGameName';
-import { formatRouteName } from '../utils/formatRouteName';
+} from '@nuzlify/shared/types';
+import { getSaveBadgeMax, suggestDeathBoxes } from '@nuzlify/shared/types';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
 import { SaveRouteTimeline } from './SaveRouteTimeline';
 
 interface SavePreviewModalProps {

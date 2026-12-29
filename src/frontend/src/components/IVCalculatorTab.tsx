@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { useCalculateIVs, useSaveIVs } from '../hooks/useIVCalculator';
-import type { Pokemon, IVData, IVRangeValue } from '../types/pokemon';
-import { normalizeEVs, normalizeIVs } from '../utils/ivEvFormat';
+import { useCalculateIVs, useSaveIVs } from '@nuzlify/shared/hooks/useIVCalculator';
+import type { Pokemon, IVData, IVRangeValue } from '@nuzlify/shared/types/pokemon';
+import { normalizeEVs, normalizeIVs } from '@nuzlify/shared/utils/ivEvFormat';
 
 interface IVCalculatorTabProps {
   pokemon: Pokemon;

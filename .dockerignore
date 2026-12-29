@@ -1,6 +1,7 @@
 myenv/
 src/backend/myenv/
-src/frontend/node_modules/
+node_modules/
+**/node_modules/
 src/frontend/dist/
 docs/
 .env

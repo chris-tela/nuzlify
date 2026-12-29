@@ -1,0 +1,18 @@
+{
+  "name": "@nuzlify/shared",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "romhacks": "node scripts/bundle-romhacks.mjs"
+  },
+  "dependencies": {
+    "@smogon/calc": "^0.11.0",
+    "@tanstack/react-query": "^5.0.0",
+    "@tanstack/react-query-persist-client": "^5.101.2",
+    "axios": "^1.7.9"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0"
+  }
+}

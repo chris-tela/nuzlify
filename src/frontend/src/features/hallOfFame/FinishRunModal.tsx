@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import { useGymProgress, useVersionGyms } from '../../hooks/useGyms';
-import { usePokemon } from '../../hooks/usePokemon';
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
+import { useGymProgress, useVersionGyms } from '@nuzlify/shared/hooks/useGyms';
+import { usePokemon } from '@nuzlify/shared/hooks/usePokemon';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
 import { cardPalette, type CardTheme } from './palette';
 import { renderCard } from './renderCard';
 import { buildRunSummary, displayName, type RunOutcome, type RunSummary } from './runSummary';

@@ -1,8 +1,8 @@
 import { useState, type CSSProperties, type ReactNode } from 'react';
-import type { InferredRoute, ParsedPokemonPreview, RouteTimelineEntry, RouteTimelineStatus } from '../types';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { formatRouteName } from '../utils/formatRouteName';
-import { getTypeAccent } from '../utils/typeUtils';
+import type { InferredRoute, ParsedPokemonPreview, RouteTimelineEntry, RouteTimelineStatus } from '@nuzlify/shared/types';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
+import { getTypeAccent } from '@nuzlify/shared/utils/typeUtils';
 
 /**
  * The import screen's route timeline: every route from the start to the

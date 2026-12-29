@@ -1,11 +1,11 @@
 import { useState, useMemo, memo } from 'react';
-import { useRouteEncounters } from '../../hooks/useRoutes';
-import { usePokemonInfoByName } from '../../hooks/usePokemon';
+import { useRouteEncounters } from '@nuzlify/shared/hooks/useRoutes';
+import { usePokemonInfoByName } from '@nuzlify/shared/hooks/usePokemon';
 import { PokemonTypeBadge } from '../../components/PokemonTypeBadge';
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
-import { formatRouteName } from '../../utils/formatRouteName';
-import { resolveTypes } from '../../utils/typeUtils';
-import { parseEncounters, type ParsedEncounter } from '../../utils/encounterIcons';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import { parseEncounters, type ParsedEncounter } from '@nuzlify/shared/utils/encounterIcons';
 
 const DEFAULT_GENERATION = 5;
 

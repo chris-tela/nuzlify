@@ -1,7 +1,7 @@
-import { Nature, Status, type NatureValue, type StatusValue } from '../../types/enums';
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
-import { resolveTypes } from '../../utils/typeUtils';
-import type { CatchFlowState } from './useCatchFlow';
+import { Nature, Status, type NatureValue, type StatusValue } from '@nuzlify/shared/types/enums';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import type { CatchFlowState } from '@nuzlify/shared/hooks/useCatchFlowState';
 
 /** The Log Encounter form. Internal to useCatchFlow. */
 export function CatchModal({ s }: { s: CatchFlowState }) {

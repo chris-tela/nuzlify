@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import fixtures from '../../../../../scripts/route_map/normkey-fixtures.json';
-import type { Pokemon } from '../../types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 import type { MapRegion } from './types';
 import { versionToMapId } from './mapIds';
 import { normKey } from './normKey';

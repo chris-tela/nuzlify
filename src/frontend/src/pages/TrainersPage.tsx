@@ -1,25 +1,25 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { importanceOptions as buildImportanceOptions, matchesImportance, normalizeImportanceReason } from '../utils/trainerImportance';
+import { importanceOptions as buildImportanceOptions, matchesImportance, normalizeImportanceReason } from '@nuzlify/shared/utils/trainerImportance';
 import type { CSSProperties } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { useTrainersByGame } from '../hooks/useTrainers';
-import { dataErrorMessage } from '../services/rateLimit';
-import { usePartyPokemon } from '../hooks/usePokemon';
-import { useGymProgress, useVersionGyms } from '../hooks/useGyms';
+import { useTrainersByGame } from '@nuzlify/shared/hooks/useTrainers';
+import { dataErrorMessage } from '@nuzlify/shared/services/rateLimit';
+import { usePartyPokemon } from '@nuzlify/shared/hooks/usePokemon';
+import { useGymProgress, useVersionGyms } from '@nuzlify/shared/hooks/useGyms';
 import { TrainerCard } from '../components/TrainerCard';
-import { buildGymCheckpoints, checkpointForBadges, trainersAfterGym } from '../utils/postGymFilter';
-import { buildTrialCheckpoints, isAlolaGame } from '../utils/alolaTrials';
+import { buildGymCheckpoints, checkpointForBadges, trainersAfterGym } from '@nuzlify/shared/utils/postGymFilter';
+import { buildTrialCheckpoints, isAlolaGame } from '@nuzlify/shared/utils/alolaTrials';
 import {
   buildPokemonOptions,
   findPokemonOption,
   suggestPokemonOptions,
   trainersWithPokemon,
-} from '../utils/pokemonFilter';
-import type { Trainer } from '../types/trainer';
-import { useKeyChange } from '../hooks/useKeyChange';
-import { DIFFICULTY_TIERS, romhackFor } from '../utils/romhackMeta';
+} from '@nuzlify/shared/utils/pokemonFilter';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
+import { DIFFICULTY_TIERS, romhackFor } from '@nuzlify/shared/utils/romhackMeta';
 
 const TRAINERS_PER_PAGE = 20;
 type ScopeMode = 'all' | 'important';

@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
-import { buildRouteCaughtMap, caughtOffTable, caughtOnRoute } from '../utils/routeCaughtMap';
-import type { Pokemon } from '../types';
+import { buildRouteCaughtMap, caughtOffTable, caughtOnRoute } from '@nuzlify/shared/utils/routeCaughtMap';
+import type { Pokemon } from '@nuzlify/shared/types';
 
 const owned = (id: number, name: string, caught_on: string | null) => ({ id, name, caught_on }) as Pokemon;
 

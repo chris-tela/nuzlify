@@ -1,7 +1,7 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { useDerivedRoutes, useRouteEncounters } from '../../hooks/useRoutes';
-import { formatRouteName } from '../../utils/formatRouteName';
-import { bestRate, hasVisibleMethods, parseEncounters } from '../../utils/encounterIcons';
+import { useDerivedRoutes, useRouteEncounters } from '@nuzlify/shared/hooks/useRoutes';
+import { formatRouteName } from '@nuzlify/shared/utils/formatRouteName';
+import { bestRate, hasVisibleMethods, parseEncounters } from '@nuzlify/shared/utils/encounterIcons';
 import type { MapNode, PlaceSlugs } from './types';
 import { STATUS_LABEL, slugStatus, type PlaceStatus, type ProgressIndex } from './status';
 import { EncounterRow } from './EncounterRow';

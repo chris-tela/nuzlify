@@ -1,13 +1,13 @@
 import { useState, useRef, useEffect } from 'react';
-import { useSearchPokemon, usePokemonInfoByName } from '../hooks/usePokemon';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { resolveTypes } from '../utils/typeUtils';
-import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import type { BasePokemon } from '../types';
-import type { Pokemon } from '../types/pokemon';
+import { useSearchPokemon, usePokemonInfoByName } from '@nuzlify/shared/hooks/usePokemon';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import { Nature, Status, type NatureValue, type StatusValue } from '@nuzlify/shared/types/enums';
+import type { BasePokemon } from '@nuzlify/shared/types';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 import IVCalculatorTab from './IVCalculatorTab';
 import EVCalculatorTab from './EVCalculatorTab';
-import { getErrorDetail } from '../utils/errorHandler';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 interface AddPokemonResult {
   pokemonInfo: BasePokemon;

@@ -1,4 +1,4 @@
-import type { Trainer } from '../../types/trainer';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 
 /**
  * The nth fight (1-based, in battle order) against trainers named `name`; a

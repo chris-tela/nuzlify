@@ -1,23 +1,23 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useIncrementalList } from '../hooks/useIncrementalList';
 import { useNavigate } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { usePartyPokemon, useStoredPokemon, useFaintedPokemon, useUpdatePokemon, useEvolvePokemon, useSwapPokemon, useRemovePokemon, usePokemonInfo, usePokemonInfoByName, useTeamSynergy } from '../hooks/usePokemon';
+import { usePartyPokemon, useStoredPokemon, useFaintedPokemon, useUpdatePokemon, useEvolvePokemon, useSwapPokemon, useRemovePokemon, usePokemonInfo, usePokemonInfoByName, useTeamSynergy } from '@nuzlify/shared/hooks/usePokemon';
 import { PokemonTypeBadge } from '../components/PokemonTypeBadge';
 import { TeamSynergySidebar } from '../components/TeamSynergySidebar';
 import IVCalculatorTab from '../components/IVCalculatorTab';
 import EVCalculatorTab from '../components/EVCalculatorTab';
 import StatsTab from '../components/StatsTab';
-import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import type { Pokemon } from '../types/pokemon';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
+import { Nature, Status, type NatureValue, type StatusValue } from '@nuzlify/shared/types/enums';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
 import { MoveSearchInput } from '../components/MoveSearchInput';
 import { ItemSearchInput } from '../components/ItemSearchInput';
-import { getGeneration } from '../utils/damageCalc';
-import { resolveItemSpriteUrl } from '../utils/spriteResolvers';
-import { formatGameName } from '../utils/formatGameName';
-import { getErrorDetail } from '../utils/errorHandler';
+import { getGeneration } from '@nuzlify/shared/utils/damageCalc';
+import { resolveItemSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 const EditIcon = () => (
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">

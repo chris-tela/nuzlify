@@ -1,18 +1,19 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
-import { useKeyChange } from '../../hooks/useKeyChange';
+import { useKeyChange } from '@nuzlify/shared/hooks/useKeyChange';
 import { MoveResultRow } from './MoveResultRow';
 import { MovePickerModal } from './MovePickerModal';
 import { FieldSettingsModal, getActiveFieldTags } from './FieldSettingsModal';
 import { StatStagesModal, getActiveBoostTags } from './StatStagesModal';
 import { PencilIcon } from '../PencilIcon';
 import { PokemonTypeBadge } from '../PokemonTypeBadge';
-import { hideMissingSprite, resolvePokemonSpriteUrl, resolveItemSpriteUrl } from '../../utils/spriteResolvers';
-import { getTrainerMoveDetails, getAbilityDescriptions, getItemDescriptions } from '../../services/trainerService';
-import type { Pokemon } from '../../types/pokemon';
-import type { TrainerPokemon, TrainerPokemonStats, TrainerMoveDetail } from '../../types/trainer';
+import { resolvePokemonSpriteUrl, resolveItemSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { hideMissingSprite } from '../../utils/imageErrors';
+import { getTrainerMoveDetails, getAbilityDescriptions, getItemDescriptions } from '@nuzlify/shared/services/trainerService';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import type { TrainerPokemon, TrainerPokemonStats, TrainerMoveDetail } from '@nuzlify/shared/types/trainer';
 import type { GenerationNum } from '@smogon/calc';
-import { resolveTypes } from '../../utils/typeUtils';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
 import {
   ownedToSmogon,
   trainerToSmogon,
@@ -32,7 +33,7 @@ import {
   STATUS_OPTIONS,
   DEFAULT_FIELD,
   DEFAULT_BOOSTS,
-} from '../../utils/damageCalc';
+} from '@nuzlify/shared/utils/damageCalc';
 
 interface OneVOnePanelProps {
   userPokemon: Pokemon | null;

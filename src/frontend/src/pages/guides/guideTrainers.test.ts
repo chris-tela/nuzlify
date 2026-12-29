@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Trainer } from '../../types/trainer';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 import { nthTrainer, trainersNamed } from './guideTrainers';
 
 const t = (id: number, trainer_name: string, location = 'X') => ({ id, trainer_name, location }) as Trainer;

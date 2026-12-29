@@ -1,10 +1,10 @@
-import { getPokemonSpritePath } from '../../utils/pokemonSprites';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
 import {
   formatConditionLabel,
   getConditionIcon,
   getEncounterMethodIcon,
   type ParsedEncounter,
-} from '../../utils/encounterIcons';
+} from '@nuzlify/shared/utils/encounterIcons';
 
 const showRate = (rate: number, norates: boolean) => !norates && rate > 0 && rate < 100;
 

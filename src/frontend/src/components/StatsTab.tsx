@@ -1,5 +1,5 @@
-import { usePokemonStats } from '../hooks/usePokemonStats';
-import type { Pokemon, StatSpreadValue } from '../types/pokemon';
+import { usePokemonStats } from '@nuzlify/shared/hooks/usePokemonStats';
+import type { Pokemon, StatSpreadValue } from '@nuzlify/shared/types/pokemon';
 
 interface StatsTabProps {
   pokemon: Pokemon;

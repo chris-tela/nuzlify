@@ -3,13 +3,14 @@
 // into the page's static fallback so crawlers and the Markdown copy get the
 // whole guide. The trainers come from guide-data/ snapshots (snapshotFile,
 // written by scripts/export-guide-trainers.mjs), pre-loaded so nothing calls the API.
+import '../platform/web';
 import type { ComponentType } from 'react';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from '../contexts/ThemeContext';
-import { queryKeys } from '../hooks/queryKeys';
-import type { Trainer } from '../types/trainer';
+import { queryKeys } from '@nuzlify/shared/hooks/queryKeys';
+import type { Trainer } from '@nuzlify/shared/types/trainer';
 import { B2W2GuidePage } from '../pages/guides/B2W2GuidePage';
 import { BB2VW2ReduxGuidePage } from '../pages/guides/BB2VW2ReduxGuidePage';
 import { BDSPGuidePage } from '../pages/guides/BDSPGuidePage';

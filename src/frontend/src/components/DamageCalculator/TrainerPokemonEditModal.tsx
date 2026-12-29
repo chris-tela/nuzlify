@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import type { GenerationNum } from '@smogon/calc';
-import { usePokemonInfo } from '../../hooks/usePokemon';
+import { usePokemonInfo } from '@nuzlify/shared/hooks/usePokemon';
 import { MoveSearchInput } from '../MoveSearchInput';
 import { ItemSearchInput } from '../ItemSearchInput';
-import { Nature } from '../../types/enums';
-import type { TrainerPokemon } from '../../types/trainer';
-import { readTrainerStat, type TrainerStatKey } from '../../utils/damageCalc';
+import { Nature } from '@nuzlify/shared/types/enums';
+import type { TrainerPokemon } from '@nuzlify/shared/types/trainer';
+import { readTrainerStat, type TrainerStatKey } from '@nuzlify/shared/utils/damageCalc';
 
 interface TrainerPokemonEditModalProps {
   /** The pokemon as the trainer data has it, before any user edits. */

@@ -8,7 +8,7 @@ const auth = vi.hoisted(() => ({
   isAuthenticated: true,
   deleteAccount: vi.fn(),
 }));
-vi.mock('../hooks/useAuth', () => ({ useAuth: () => auth }));
+vi.mock('@nuzlify/shared/hooks/useAuth', () => ({ useAuth: () => auth }));
 
 const show = () => render(<MemoryRouter><DeleteAccountPage /></MemoryRouter>);
 

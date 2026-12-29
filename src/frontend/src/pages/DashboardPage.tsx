@@ -1,19 +1,19 @@
 import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { usePokemon, usePartyPokemon, useAddPokemon } from '../hooks/usePokemon';
-import { useUpcomingGyms, useGymProgress, useVersionGyms } from '../hooks/useGyms';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { resolveBadgeImageUrl, resolveTypeIconUrl } from '../utils/spriteResolvers';
+import { usePokemon, usePartyPokemon, useAddPokemon } from '@nuzlify/shared/hooks/usePokemon';
+import { useUpcomingGyms, useGymProgress, useVersionGyms } from '@nuzlify/shared/hooks/useGyms';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveBadgeImageUrl, resolveTypeIconUrl } from '@nuzlify/shared/utils/spriteResolvers';
 import { AddPokemonModal } from '../components/AddPokemonModal';
 import { PokemonEditModal } from '../components/PokemonEditModal';
 import { GameFileNotes } from '../components/GameFileNotes';
-import { useVersion } from '../hooks/useVersions';
-import { mechanicsGeneration } from '../services/versionService';
-import { formatGameName } from '../utils/formatGameName';
-import { getTypeAccent } from '../utils/typeUtils';
-import type { GymProgressEntry, VersionGym } from '../types/gym';
+import { useVersion } from '@nuzlify/shared/hooks/useVersions';
+import { mechanicsGeneration } from '@nuzlify/shared/services/versionService';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
+import { getTypeAccent } from '@nuzlify/shared/utils/typeUtils';
+import type { GymProgressEntry, VersionGym } from '@nuzlify/shared/types/gym';
 
 // Only needed once a run ends, so it loads on demand.
 const FinishRunModal = lazy(() => import('../features/hallOfFame/FinishRunModal').then((m) => ({ default: m.FinishRunModal })));

@@ -1,7 +1,7 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi, type Mock } from 'vitest';
 import { AddPokemonModal } from './AddPokemonModal';
-import type { Pokemon } from '../types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 
 const pikachuInfo = {
   id: 25,
@@ -19,17 +19,17 @@ const pikachuInfo = {
   created_at: '2024-01-01',
 };
 
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   useSearchPokemon: () => ({ data: [], isLoading: false }),
   usePokemonInfoByName: (name: string | null) => ({ data: name ? pikachuInfo : null }),
 }));
 
-vi.mock('../hooks/useIVCalculator', () => ({
+vi.mock('@nuzlify/shared/hooks/useIVCalculator', () => ({
   useCalculateIVs: () => ({ mutate: vi.fn(), isPending: false, isError: false, data: undefined }),
   useSaveIVs: () => ({ mutate: vi.fn(), isPending: false, isSuccess: false }),
 }));
 
-vi.mock('../hooks/useEVCalculator', () => ({
+vi.mock('@nuzlify/shared/hooks/useEVCalculator', () => ({
   useCalculateEVs: () => ({ mutate: vi.fn(), isPending: false, isError: false, data: undefined }),
   useSaveEVs: () => ({ mutate: vi.fn(), isPending: false, isSuccess: false }),
 }));

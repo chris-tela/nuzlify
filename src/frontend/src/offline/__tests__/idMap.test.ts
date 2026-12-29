@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { describe, it, expect, beforeEach } from 'vitest';
-import { db } from '../db';
-import { nextTempId, isTempId, setIdMapping, resolveId } from '../idMap';
+import { db } from '../../platform/offlineDb';
+import { nextTempId, isTempId, setIdMapping, resolveId } from '@nuzlify/shared/offline/idMap';
 
 describe('idMap', () => {
   beforeEach(async () => { await db.idMap.clear(); });

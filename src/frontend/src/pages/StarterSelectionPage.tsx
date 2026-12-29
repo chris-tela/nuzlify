@@ -3,17 +3,17 @@
  */
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { useGameFile } from '../hooks/useGameFile';
-import { useVersionStarters } from '../hooks/usePokemon';
-import { addPokemon } from '../services/pokemonService';
-import { createGameFile, getGameFile, updateGameFile } from '../services/gameFileService';
-import { Nature, Status } from '../types/enums';
+import { useGameFile } from '@nuzlify/shared/hooks/useGameFile';
+import { useVersionStarters } from '@nuzlify/shared/hooks/usePokemon';
+import { addPokemon } from '@nuzlify/shared/services/pokemonService';
+import { createGameFile, getGameFile, updateGameFile } from '@nuzlify/shared/services/gameFileService';
+import { Nature, Status } from '@nuzlify/shared/types/enums';
 import { PokemonTypeBadge } from '../components/PokemonTypeBadge';
-import { getPokemonSpritePath } from '../utils/pokemonSprites';
-import { resolveTypes } from '../utils/typeUtils';
-import { useVersion } from '../hooks/useVersions';
-import { mechanicsGeneration } from '../services/versionService';
-import { getErrorDetail } from '../utils/errorHandler';
+import { getPokemonSpritePath } from '@nuzlify/shared/utils/pokemonSprites';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import { useVersion } from '@nuzlify/shared/hooks/useVersions';
+import { mechanicsGeneration } from '@nuzlify/shared/services/versionService';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 export const StarterSelectionPage = () => {
   const navigate = useNavigate();

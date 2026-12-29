@@ -1,6 +1,6 @@
-import type { TeamSynergySummary } from '../types/pokemon';
-import type { Pokemon } from '../types/pokemon';
-import { battleRulesFor } from '../utils/romhackBattle';
+import type { TeamSynergySummary } from '@nuzlify/shared/types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import { battleRulesFor } from '@nuzlify/shared/utils/romhackBattle';
 
 const ALL_TYPES = [
   'normal', 'fire', 'water', 'electric', 'grass', 'ice',

@@ -1,12 +1,12 @@
 import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
-import { importanceOptions as buildImportanceOptions, importanceSubtitle, matchesImportance } from '../utils/trainerImportance';
-import { useUpdatePokemonInGameFile, useAddPokemon, usePartyPokemon, usePokemonInfo } from '../hooks/usePokemon';
+import { importanceOptions as buildImportanceOptions, importanceSubtitle, matchesImportance } from '@nuzlify/shared/utils/trainerImportance';
+import { useUpdatePokemonInGameFile, useAddPokemon, usePartyPokemon, usePokemonInfo } from '@nuzlify/shared/hooks/usePokemon';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useTheme } from '../contexts/ThemeContext';
-import { useGameFile } from '../contexts/GameFileContext';
-import { useAuth } from '../hooks/useAuth';
-import { useTrainersByGame } from '../hooks/useTrainers';
-import { useVersions, useVersion } from '../hooks/useVersions';
+import { useGameFile } from '@nuzlify/shared/contexts/GameFileContext';
+import { useAuth } from '@nuzlify/shared/hooks/useAuth';
+import { useTrainersByGame } from '@nuzlify/shared/hooks/useTrainers';
+import { useVersions, useVersion } from '@nuzlify/shared/hooks/useVersions';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { OneVOnePanel } from '../components/DamageCalculator/OneVOnePanel';
 import { MatchupGrid } from '../components/DamageCalculator/MatchupGrid';
@@ -18,15 +18,15 @@ import IVCalculatorTab from '../components/IVCalculatorTab';
 import EVCalculatorTab from '../components/EVCalculatorTab';
 import StatsTab from '../components/StatsTab';
 import { MoveSearchInput } from '../components/MoveSearchInput';
-import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import { hideMissingSprite, resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '../utils/spriteResolvers';
-import { handleTrainerSpriteError } from '../utils/trainerSpriteFallback';
-import { getGeneration } from '../utils/damageCalc';
-import { resolveTypes } from '../utils/typeUtils';
-import type { Pokemon } from '../types/pokemon';
-import type { Trainer, TrainerPokemon } from '../types/trainer';
+import { Nature, Status, type NatureValue, type StatusValue } from '@nuzlify/shared/types/enums';
+import { resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
+import { handleTrainerSpriteError, hideMissingSprite } from '../utils/imageErrors';
+import { getGeneration } from '@nuzlify/shared/utils/damageCalc';
+import { resolveTypes } from '@nuzlify/shared/utils/typeUtils';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
+import type { Trainer, TrainerPokemon } from '@nuzlify/shared/types/trainer';
 import type { GenerationNum } from '@smogon/calc';
-import { formatGameName } from '../utils/formatGameName';
+import { formatGameName } from '@nuzlify/shared/utils/formatGameName';
 import {
   applyTrainerOverride,
   buildTrainerOverride,
@@ -34,8 +34,8 @@ import {
   overrideKey,
   saveTrainerOverrides,
   type TrainerOverrides,
-} from '../utils/trainerOverrides';
-import { getErrorDetail } from '../utils/errorHandler';
+} from '@nuzlify/shared/utils/trainerOverrides';
+import { getErrorDetail } from '@nuzlify/shared/utils/errorHandler';
 
 const MAX_DROPDOWN_RESULTS = 10;
 

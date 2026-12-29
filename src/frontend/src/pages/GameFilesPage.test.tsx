@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { StrictMode, useState } from 'react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { GameFilesPage } from './GameFilesPage';
-import type { GameFile } from '../types';
+import type { GameFile } from '@nuzlify/shared/types';
 
 const getGameFiles = vi.fn();
 
@@ -11,21 +11,21 @@ vi.mock('react-router-dom', () => ({
   useSearchParams: () => [new URLSearchParams()],
 }));
 vi.mock('@tanstack/react-query', () => ({ useQueryClient: () => ({ invalidateQueries: vi.fn() }) }));
-vi.mock('../hooks/useAuth', () => ({ useAuth: () => ({ logout: vi.fn(), isGuest: true }) }));
+vi.mock('@nuzlify/shared/hooks/useAuth', () => ({ useAuth: () => ({ logout: vi.fn(), isGuest: true }) }));
 vi.mock('../hooks/useDocumentTitle', () => ({ useDocumentTitle: () => undefined }));
-vi.mock('../hooks/useGameFile', () => ({
+vi.mock('@nuzlify/shared/hooks/useGameFile', () => ({
   useGameFile: () => {
     const [gameFiles, setGameFiles] = useState<GameFile[]>([]);
     return { gameFiles, setGameFiles, currentGameFile: null, setCurrentGameFile: vi.fn() };
   },
 }));
-vi.mock('../hooks/usePokemon', () => ({
+vi.mock('@nuzlify/shared/hooks/usePokemon', () => ({
   usePokemon: () => ({ data: [], isLoading: false }),
   usePartyPokemon: () => ({ data: [], isLoading: false }),
 }));
-vi.mock('../hooks/useGyms', () => ({ useGymProgress: () => ({ data: [], isLoading: false }) }));
-vi.mock('../hooks/useVersions', () => ({ useVersions: () => ({ data: [], isLoading: false }) }));
-vi.mock('../services/gameFileService', () => ({
+vi.mock('@nuzlify/shared/hooks/useGyms', () => ({ useGymProgress: () => ({ data: [], isLoading: false }) }));
+vi.mock('@nuzlify/shared/hooks/useVersions', () => ({ useVersions: () => ({ data: [], isLoading: false }) }));
+vi.mock('@nuzlify/shared/services/gameFileService', () => ({
   getGameFiles: () => getGameFiles(),
   deleteGameFile: vi.fn(),
   accessGameFile: vi.fn(),

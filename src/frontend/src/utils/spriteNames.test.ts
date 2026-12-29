@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { resolveItemSpriteUrl, resolvePokemonSpriteUrl } from './spriteResolvers';
+import { resolveItemSpriteUrl, resolvePokemonSpriteUrl } from '@nuzlify/shared/utils/spriteResolvers';
 
 // Sprite files drop apostrophes (farfetchd.webp, kings-rock.webp), as getPokemonSpritePath does.
 test('drops apostrophes from Pokemon sprite names', () => {

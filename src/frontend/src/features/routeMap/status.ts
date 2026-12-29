@@ -1,4 +1,4 @@
-import type { Pokemon } from '../../types/pokemon';
+import type { Pokemon } from '@nuzlify/shared/types/pokemon';
 import type { MapRegion, PlaceSlugs } from './types';
 import { normKey } from './normKey';
 
