@@ -438,7 +438,8 @@ async def get_me(user: models.User = Depends(get_current_user)):
 @router.post("/refresh", response_model=TokenResponse)
 async def refresh_token(user: models.User = Depends(get_current_user)):
     """Issue a fresh token for the current authenticated user."""
-    new_token = create_access_token(int(user.id))
+    # A guest can't sign in again, so their long expiry has to survive a refresh.
+    new_token = create_access_token(int(user.id), guest=bool(user.is_guest))
     return TokenResponse(
         access_token=new_token,
         token_type="bearer",
