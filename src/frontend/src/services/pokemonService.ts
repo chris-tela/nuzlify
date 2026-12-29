@@ -140,16 +140,18 @@ export const removePokemon = async (
   );
 };
 
-export const getPokemonInfo = async (pokeId: number): Promise<BasePokemon> => {
-  return await apiHelpers.get<BasePokemon>(`/api/pokemon/${pokeId}`);
+// `gameQuery` is speciesScope(run).query. With it, types, abilities and base stats are the ones that ROM hack gives the species.
+export const getPokemonInfo = async (pokeId: number, gameQuery = ''): Promise<BasePokemon> => {
+  return await apiHelpers.get<BasePokemon>(`/api/pokemon/${pokeId}${gameQuery && `?${gameQuery}`}`);
 };
 
-export const getPokemonInfoByName = async (pokemonName: string): Promise<BasePokemon> => {
-  return await apiHelpers.get<BasePokemon>(`/api/pokemon/name/${pokemonName}`);
+export const getPokemonInfoByName = async (pokemonName: string, gameQuery = ''): Promise<BasePokemon> => {
+  return await apiHelpers.get<BasePokemon>(`/api/pokemon/name/${pokemonName}${gameQuery && `?${gameQuery}`}`);
 };
 
-export const searchPokemon = async (query: string, limit: number = 10): Promise<BasePokemon[]> => {
-  return await apiHelpers.get<BasePokemon[]>(`/api/pokemon/search?query=${encodeURIComponent(query)}&limit=${limit}`);
+export const searchPokemon = async (query: string, limit: number = 10, gameQuery = ''): Promise<BasePokemon[]> => {
+  const game = gameQuery && `&${gameQuery}`;
+  return await apiHelpers.get<BasePokemon[]>(`/api/pokemon/search?query=${encodeURIComponent(query)}&limit=${limit}${game}`);
 };
 
 export const getStarters = async (versionName: string): Promise<BasePokemon[]> => {

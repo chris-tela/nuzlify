@@ -31,7 +31,8 @@ REQUIREMENTS: dict[str, list[str]] = {
     "tests/test_crosswalk_files.py": [f"{_CW}/emerald.json", f"{_CW}/x-y.json"],
     "tests/test_gold_silver_trainer_progress.py": [f"{_TR}/gold-silver.json", f"{_RN}/route_names_gold-silver.json"],
     # The export script loads every route map when it is imported; the sample has Gen 1-5 only.
-    "tests/test_export_public_maps.py": [f"{_RM}/x-y.json", f"{_RM}/sun-moon.json", f"{_RM}/bb2-vw2-redux.json"],
+    "tests/test_export_public_maps.py": [f"{_RM}/x-y.json", f"{_RM}/sun-moon.json", f"{_RM}/bb2-vw2-redux.json",
+                                             f"{_RM}/odyssey.json"],
     "tests/test_run_and_bun_parsers.py": [f"{_RH}/pokemon_run_and_bun/trainers/trainers.json"],
     "tests/test_heart_and_soul_parsers.py": [f"{_RH}/pokemon_heart_and_soul/trainers/trainers.json"],
     "tests/test_emerald_kaizo_parsers.py": [f"{_RH}/pokemon_emerald_kaizo/trainers/trainers.json"],
@@ -40,6 +41,7 @@ REQUIREMENTS: dict[str, list[str]] = {
         f"{_RH}/pokemon_renegade_platinum/source/wild_pokemon.txt",
     ],
     "tests/test_bb2_vw2_redux_parsers.py": [f"{_RH}/pokemon_bb2_vw2_redux/trainers/trainers.json"],
+    "tests/test_odyssey_parsers.py::TestFullData": [f"{_RH}/pokemon_odyssey/trainers/trainers.json"],
     # Single tests and classes
     "tests/test_emerald_kaizo_parsers.py::TestFullMastersheet": [f"{_RH}/pokemon_emerald_kaizo/source/ek-mastersheet.txt"],
     "tests/test_route_progress_inference.py::test_one_to_many_locations_are_skipped": [f"{_CW}/emerald.json"],

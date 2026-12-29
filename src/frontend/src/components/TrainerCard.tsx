@@ -42,6 +42,14 @@ const IMPORTANCE_BADGES: Record<string, { color: string; label: string }> = {
   level_outlier: { color: '#E67E22', label: 'Level Spike' },
   // Run & Bun's docs tag every level-cap fight [Boss]; this covers the ones that hold no other role.
   boss: { color: '#C0392B', label: 'Boss' },
+  // Odyssey: the kinds of fight its boss workbook lists.
+  stratum_boss: { color: '#2563EB', label: 'Stratum Boss' },
+  story_boss: { color: '#C0392B', label: 'Story Boss' },
+  sea_boss: { color: '#0E7490', label: 'Sea Boss' },
+  lord_of_the_sea: { color: '#4338CA', label: 'Lord of the Sea' },
+  sidequest: { color: '#15803D', label: 'Sidequest' },
+  post_game: { color: '#7C3AED', label: 'Post-Game' },
+  final_boss: { color: '#8B0000', label: 'Final Boss' },
 };
 
 const STAT_LABELS_MODERN: { key: keyof TrainerPokemonStats; label: string }[] = [
@@ -75,6 +83,7 @@ const KNOWN_POKEMON_FIELDS = new Set([
   'ivs',
   'dvs',
   'evs',
+  'base_stats', // for the damage calculator; the card shows the final stats
 ]);
 
 interface TrainerCardProps {
@@ -189,7 +198,7 @@ export function TrainerCard({
     setIsLoadingMoves(true);
     setMovesError(null);
     try {
-      const details = await fetchMoveDetailsCached(queryClient, missing);
+      const details = await fetchMoveDetailsCached(queryClient, missing, trainer.game_names[0]);
       setMoveDetailsByName((prev) => {
         const next = { ...prev };
         for (const detail of details) {
@@ -238,7 +247,7 @@ export function TrainerCard({
     if (isExpanded && allAbilityNames.length > 0) {
       const missing = allAbilityNames.filter(n => !(n in abilityDescs));
       if (missing.length > 0) {
-        getAbilityDescriptions(missing).then(results => {
+        getAbilityDescriptions(missing, trainer.game_names[0]).then(results => {
           setAbilityDescs(prev => {
             const next = { ...prev };
             for (const r of results) next[r.name] = r.description;

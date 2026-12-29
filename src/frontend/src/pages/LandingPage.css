@@ -561,6 +561,23 @@
   transition: transform 200ms var(--lp-ease-out);
 }
 
+.lp-game-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 72px;
+  height: 72px;
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--lp-hairline);
+  background-color: var(--color-bg-card);
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .lp-game img:hover {
     transform: translateY(-3px);
@@ -568,7 +585,8 @@
 }
 
 @media (max-width: 560px) {
-  .lp-game img {
+  .lp-game img,
+  .lp-game-name {
     width: 60px;
     height: 60px;
   }

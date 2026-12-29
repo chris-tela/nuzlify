@@ -18,6 +18,7 @@ import {
 import type { TypeName } from '@smogon/calc/dist/data/interface';
 import type { Pokemon } from '../types/pokemon';
 import { normalizeEVs, normalizeIVs } from './ivEvFormat';
+import { battleRulesFor, hackAbility, hackMove, type BattleRules, type HackMove } from './romhackBattle';
 import { ROMHACKS } from './romhackMeta';
 import type { TrainerPokemon } from '../types/trainer';
 
@@ -189,13 +190,14 @@ function applyBoosts(pokemon: SmogonPokemon, boosts?: BoostsState): SmogonPokemo
 
 // Field Conversion
 
-function toSmogonField(field?: FieldState): SmogonField | undefined {
-  if (!field) return undefined;
+function toSmogonField(field?: FieldState, doubles = false): SmogonField | undefined {
+  if (!field) return doubles ? new SmogonField({ gameType: 'Doubles' }) : undefined;
   const toSide = (s: SideState) => ({
     ...s,
     isSwitching: s.isSwitching || undefined,
   });
   return new SmogonField({
+    gameType: doubles ? 'Doubles' : 'Singles',
     weather: field.weather || undefined,
     terrain: field.terrain || undefined,
     isGravity: field.isGravity,
@@ -595,6 +597,104 @@ function extractEVs(
   };
 }
 
+type SmogonGeneration = ReturnType<typeof gens.get>;
+
+const titleType = (type: string) => (type.charAt(0).toUpperCase() + type.slice(1)) as TypeName;
+
+/** A generation whose types and moves are a rom hack's own. */
+type HackGeneration = SmogonGeneration & { rules?: BattleRules };
+
+const HACK_GENERATIONS = new Map<string, HackGeneration>();
+
+/**
+ * The generation to calc with. A hack with its own battle rules (romhackBattle.ts)
+ * gets a copy of its mechanics generation with the type chart and the changed
+ * moves swapped in. Pokemon built with it carry it (pokemon.gen), so calcDamage
+ * needs no extra argument.
+ */
+function generationFor(gen: GenerationNum, gameName: string | undefined): HackGeneration {
+  const official = gens.get(gen);
+  const rules = battleRulesFor(gameName);
+  if (!rules) return official;
+  const key = `${gameName}|${gen}`;
+  const cached = HACK_GENERATIONS.get(key);
+  if (cached) return cached;
+
+  const typeNames = Object.keys(rules.type_chart);
+  const types = new Map(typeNames.map((attacker) => [
+    attacker,
+    {
+      kind: 'Type',
+      id: attacker,
+      name: titleType(attacker),
+      effectiveness: Object.fromEntries([
+        ...[...official.types].map((t) => [t.name, 1]),
+        ...typeNames.map((defender) => [titleType(defender), rules.type_chart[attacker][defender] ?? 1]),
+      ]),
+    },
+  ]));
+  const typeData = (id: string) => types.get(rules.replaces_type[id] ?? id) ?? official.types.get(toID(id));
+  const hackGen: HackGeneration = Object.create(official, {
+    rules: { value: rules },
+    types: { value: { get: typeData, [Symbol.iterator]: () => types.values() } },
+    moves: {
+      value: {
+        get: (id: string) => {
+          const move = hackMove(rules, id);
+          return move ? hackMoveData(official, id, move) : official.moves.get(toID(id));
+        },
+        [Symbol.iterator]: () => official.moves[Symbol.iterator](),
+      },
+    },
+  });
+  HACK_GENERATIONS.set(key, hackGen);
+  return hackGen;
+}
+
+/** A hack's move in @smogon/calc's shape. A reworked move keeps its official flags (contact, bite, ...). */
+function hackMoveData(official: SmogonGeneration, id: string, move: HackMove): SmogonMoveData {
+  const base = official.moves.get(toID(move.calc_as ?? id));
+  const flags = base?.flags ?? (move.category === 'physical' ? { contact: 1 } : {});
+  return {
+    kind: 'Move',
+    id: base?.id ?? toID(id),
+    // The calc finds fixed-damage formulas by name.
+    name: move.calc_as ?? move.name,
+    type: titleType(move.type),
+    category: titleType(move.category) as unknown as SmogonMoveData['category'],
+    basePower: move.power ?? 0,
+    flags,
+    secondaries: base?.secondaries,
+    target: move.spread ? 'allAdjacentFoes' : base?.target,
+    ...(move.hits ? { multihit: move.hits[0] === move.hits[1] ? move.hits[0] : move.hits } : {}),
+    ...(move.priority ? { priority: move.priority } : {}),
+    ...(move.drain ? { drain: [1, 2] } : {}),
+  } as SmogonMoveData;
+}
+
+/** What a hack's species data replaces in the official species. */
+interface SpeciesSource {
+  types?: string[] | null;
+  base_stats?: Record<string, number> | null;
+}
+
+/** Overrides for a species whose types or base stats the hack changed. */
+function hackSpecies(gen: HackGeneration, pokemon: SpeciesSource): SmogonPokemonOptions['overrides'] {
+  if (!gen.rules) return undefined;
+  const stats = pokemon.base_stats;
+  return {
+    ...(pokemon.types?.length ? { types: pokemon.types.map(titleType) as [TypeName] | [TypeName, TypeName] } : {}),
+    ...(stats
+      ? {
+          baseStats: {
+            hp: stats.hp, atk: stats.attack, def: stats.defense,
+            spa: stats.special_attack, spd: stats.special_defense, spe: stats.speed,
+          },
+        }
+      : {}),
+  };
+}
+
 /**
  * Build a SmogonPokemon even when the species is newer than `gen` (Incineroar
  * in a randomized Emerald, Pichu in Red). The calc's dex for an older gen
@@ -603,7 +703,8 @@ function extractEVs(
  * becomes Normal, as Fairy Pokemon were before Gen 6. Unknown form suffixes
  * ("Frillish-Male") fall back to the base species first.
  */
-function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOptions): SmogonPokemon {
+function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOptions, hackGen: HackGeneration = gens.get(gen)): SmogonPokemon {
+  if (hackGen.rules && options.overrides?.baseStats) return buildHackPokemon(hackGen, name, options);
   const has = (g: number, n: string) => gens.get(g as GenerationNum).species.get(toID(n));
   // A regional form keeps its own typing (Zigzagoon-Galar is Dark/Normal), so
   // look for the exact name in later gens before falling back to the base.
@@ -631,7 +732,34 @@ function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOp
   });
 }
 
+/**
+ * Build a Pokemon from the hack's own types and base stats. The official species
+ * adds what the hack's data leaves out (weight), and may not exist at all.
+ */
+function buildHackPokemon(gen: HackGeneration, name: string, options: SmogonPokemonOptions): SmogonPokemon {
+  const official = [name, name.split('-')[0]].map((n) => gen.species.get(toID(n))).find(Boolean);
+  // @smogon/calc merges overrides into the official species, list items by
+  // position, each time it builds or clones a Pokemon: a pure Steel Claydol
+  // would keep its official second type. With no official species to merge into,
+  // the overrides stand as given.
+  const ownGen: HackGeneration = Object.create(gen, {
+    species: { value: { get: () => undefined, [Symbol.iterator]: () => gen.species[Symbol.iterator]() } },
+  });
+  return new SmogonPokemon(ownGen, official?.name ?? name, {
+    ...options,
+    overrides: { weightkg: 1, ...official, ...options.overrides } as SmogonPokemonOptions['overrides'],
+  });
+}
+
 // Pokemon Conversion
+
+/** Options shared by ownedToSmogon and trainerToSmogon. */
+interface ConversionOptions {
+  isDynamaxed?: boolean;
+  teraType?: string;
+  /** Needed for hacks with their own battle rules (type chart, moves, base stats). */
+  gameName?: string;
+}
 
 /**
  * Convert an OwnedPokemon to a @smogon/calc Pokemon.
@@ -642,7 +770,7 @@ export function ownedToSmogon(
   useMaxIVs: boolean = true,
   itemOverride?: string | null,
   megaFormName?: string | null,
-  options?: { isDynamaxed?: boolean; teraType?: string },
+  options?: ConversionOptions,
 ): SmogonPokemon {
   const name = megaFormName ?? toShowdownName(pokemon.name);
   const nature = pokemon.nature ?? undefined;
@@ -650,6 +778,7 @@ export function ownedToSmogon(
   const moves = pokemon.moves?.map(toShowdownMoveName) ?? [];
   const item = itemOverride !== undefined ? itemOverride : pokemon.held_item;
 
+  const hackGen = generationFor(gen, options?.gameName);
   return buildPokemon(gen, name, {
     level: pokemon.level,
     nature: nature as string | undefined,
@@ -660,7 +789,8 @@ export function ownedToSmogon(
     evs: extractEVs(pokemon, gen),
     isDynamaxed: options?.isDynamaxed,
     teraType: options?.teraType as TypeName | undefined,
-  });
+    overrides: hackSpecies(hackGen, pokemon),
+  }, hackGen);
 }
 
 /** Docs that drop Nidoran's gender symbol leave poke_id as the only clue. */
@@ -715,7 +845,7 @@ export function readTrainerStat(
 export function trainerToSmogon(
   pokemon: TrainerPokemon,
   gen: GenerationNum,
-  options?: { isDynamaxed?: boolean; teraType?: string },
+  options?: ConversionOptions,
   megaFormName?: string | null,
 ): SmogonPokemon {
   const name = megaFormName ?? resolveTrainerSpecies(gen, pokemon);
@@ -745,6 +875,7 @@ export function trainerToSmogon(
     ? { hp: ev('hp'), atk: ev('attack'), def: ev('defense'), spa: ev('sp_attack'), spd: ev('sp_attack'), spe: ev('speed') }
     : { hp: ev('hp'), atk: ev('attack'), def: ev('defense'), spa: ev('sp_attack'), spd: ev('sp_defense'), spe: ev('speed') };
 
+  const hackGen = generationFor(gen, options?.gameName);
   return buildPokemon(gen, name, {
     level: pokemon.level,
     nature,
@@ -755,17 +886,17 @@ export function trainerToSmogon(
     evs,
     isDynamaxed: options?.isDynamaxed,
     teraType: options?.teraType as TypeName | undefined,
-  });
+    overrides: hackSpecies(hackGen, pokemon),
+  }, hackGen);
 }
 
 // Type Effectiveness
 
 function calcTypeEffectiveness(
-  gen: GenerationNum,
+  generation: SmogonGeneration,
   moveType: string,
   defenderTypes: readonly string[],
 ): number {
-  const generation = gens.get(gen);
   const typeData = generation.types.get(toID(moveType));
   if (!typeData) return 1;
   let multiplier = 1;
@@ -807,8 +938,13 @@ const CUSTOM_MOVES: Record<string, MoveOverrides> = {
 function findMoveData(
   gen: GenerationNum,
   moveName: string,
+  hackGen?: HackGeneration,
 ): { data: SmogonMoveData | MoveOverrides; borrowed: boolean } | null {
   const id = toID(moveName);
+  if (hackGen?.rules) {
+    const own = hackMove(hackGen.rules, id);
+    if (own) return { data: hackMoveData(hackGen, id, own), borrowed: false };
+  }
   for (let g = gen; g <= 9; g++) {
     const data = gens.get(g as GenerationNum).moves.get(id);
     if (data) return { data, borrowed: g !== gen };
@@ -821,15 +957,38 @@ function findMoveData(
  * Build a SmogonMove, borrowing a later generation's data when the move is
  * missing from `gen`. Without this the move has no type and the calc throws.
  */
-function buildMove(gen: GenerationNum, moveName: string, options: SmogonMoveOptions): SmogonMove {
-  const found = findMoveData(gen, moveName);
-  if (!found?.borrowed) return new SmogonMove(gen, moveName, options);
+function buildMove(gen: GenerationNum, moveName: string, options: SmogonMoveOptions, hackGen: HackGeneration = gens.get(gen)): SmogonMove {
+  const found = findMoveData(gen, moveName, hackGen);
+  if (!found?.borrowed) return new SmogonMove(hackGen, moveName, options);
 
   const { category, ...rest } = found.data;
   // Before Gen 4, damaging moves are physical or special by type, so the
   // borrowed (post-split) category must not override that.
   const overrides = gen < 4 && category !== 'Status' ? rest : { ...rest, category };
-  return new SmogonMove(gen, moveName, { ...options, overrides });
+  return new SmogonMove(hackGen, moveName, { ...options, overrides });
+}
+
+/**
+ * Add what @smogon/calc can't know about a hack: abilities that boost or convert
+ * a type, and moves that hit harder through a status condition. The change goes
+ * in the move's overrides because the calc works on a clone.
+ */
+function applyHackRules(move: SmogonMove, own: HackMove | undefined, rules: BattleRules, attacker: SmogonPokemon, defender: SmogonPokemon): SmogonMove {
+  let { type, bp } = move;
+  if (own?.doubles_on_status && defender.status) bp *= 2;
+  const ability = hackAbility(rules, attacker.ability);
+  const id = type.toLowerCase();
+  if (ability?.converts?.from === id) {
+    type = titleType(ability.converts.to);
+    bp = Math.floor(bp * ability.converts.multiplier);
+  } else if (ability?.boost?.types.includes(id)) {
+    bp = Math.floor(bp * ability.boost.multiplier);
+  }
+  if (type === move.type && bp === move.bp) return move;
+  return new SmogonMove(move.gen, move.originalName, {
+    isCrit: move.isCrit,
+    overrides: { ...move.overrides, type, basePower: bp },
+  });
 }
 
 /**
@@ -851,11 +1010,14 @@ export function calcDamage(
   attackerCurrentHP?: number,
   moveOptions?: { useZ?: boolean; useMax?: boolean },
 ): DamageResult {
-  const move = buildMove(gen, toShowdownMoveName(moveName), {
+  const hackGen: HackGeneration = attacker.gen;
+  const rules = hackGen.rules;
+  const ownMove = hackMove(rules, toShowdownMoveName(moveName));
+  let move = buildMove(gen, toShowdownMoveName(moveName), {
     isCrit,
     useZ: moveOptions?.useZ,
     useMax: moveOptions?.useMax,
-  });
+  }, hackGen);
   attacker = applyBoosts(attacker, attackerBoosts);
   defender = applyBoosts(defender, defenderBoosts);
   attacker = applyStatus(attacker, attackerStatus);
@@ -863,7 +1025,7 @@ export function calcDamage(
 
   // Typos and placeholders ("Heatt Wave", "default moveset") match no move in
   // any generation; the calc treats them as typeless 0 damage, not an immunity.
-  const moveData = findMoveData(gen, move.name)?.data;
+  const moveData = findMoveData(gen, move.name, hackGen)?.data;
   if (!moveData) {
     return {
       moveName,
@@ -896,6 +1058,25 @@ export function calcDamage(
     };
   }
 
+  // A damaging hack move whose power its docs don't give ("The more HP the
+  // target has, the stronger"): say so instead of reporting no damage.
+  if (ownMove && ownMove.power == null && !ownMove.calc_as) {
+    return {
+      moveName,
+      minPercent: 0,
+      maxPercent: 0,
+      minDamage: 0,
+      maxDamage: 0,
+      hitsToKO: null,
+      koChance: undefined,
+      isStatus: false,
+      defenderMaxHP: defender.maxHP(),
+      description: `${ownMove.name}: power varies (${ownMove.effect})`,
+      typeEffectiveness: 1,
+    };
+  }
+  if (rules) move = applyHackRules(move, ownMove, rules, attacker, defender);
+
   // Apply current HP to both attacker and defender so ability triggers
   // (e.g. Blaze at ≤1/3 HP) and KO chance calculations work correctly.
   const effectiveAttacker = attackerCurrentHP != null
@@ -905,7 +1086,7 @@ export function calcDamage(
     ? withCurrentHP(defender, defenderCurrentHP)
     : defender;
 
-  const result = calculate(gen, effectiveAttacker, effectiveDefender, move, toSmogonField(field));
+  const result = calculate(rules ? hackGen : gen, effectiveAttacker, effectiveDefender, move, toSmogonField(field, rules?.doubles));
   const [minDmg, maxDmg] = result.range();
   const maxHP = defender.maxHP();
 
@@ -933,7 +1114,7 @@ export function calcDamage(
   }
 
   const ko = result.kochance();
-  const typeEff = calcTypeEffectiveness(gen, result.move.type, effectiveDefender.types);
+  const typeEff = calcTypeEffectiveness(hackGen, result.move.type, effectiveDefender.types);
 
   return {
     moveName,
@@ -945,7 +1126,7 @@ export function calcDamage(
     koChance: ko.chance,
     isStatus: false,
     defenderMaxHP: maxHP,
-    description: result.desc(),
+    description: ownMove?.calc_as ? result.desc().replace(ownMove.calc_as, ownMove.name) : result.desc(),
     typeEffectiveness: typeEff,
   };
 }

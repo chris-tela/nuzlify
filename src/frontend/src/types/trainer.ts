@@ -21,6 +21,8 @@ export interface TrainerPokemon {
   evs?: Record<string, number> | null;
   moves: string[];
   stats: TrainerPokemonStats | null;
+  /** The rom hack's base stats, when they aren't the official ones. */
+  base_stats?: Record<string, number> | null;
   [key: string]: unknown;
 }
 

@@ -40,17 +40,25 @@ OLD_OVERLAY_FOLDERS = {
 }
 
 
+# Hacks added through meta.json alone since then.
+NEW_HACKS = {"odyssey"}
+
+
+def _old(table: dict) -> dict:
+    return {slug: value for slug, value in table.items() if slug not in NEW_HACKS}
+
+
 def test_existing_hacks_keep_their_mechanics_generation():
-    assert romhack_species.SPECIES_GENERATION == OLD_SPECIES_GENERATION
+    assert _old(romhack_species.SPECIES_GENERATION) == OLD_SPECIES_GENERATION
 
 
 def test_existing_hacks_keep_their_starters():
-    assert pokemon_router._VERSION_STARTER_OVERRIDE == OLD_STARTERS
+    assert _old(pokemon_router._VERSION_STARTER_OVERRIDE) == OLD_STARTERS
 
 
 def test_existing_hacks_keep_their_variants_and_overlays():
-    assert romhack_species.DEFAULT_VARIANT == OLD_DEFAULT_VARIANT
-    assert {slug: path.parent.parent.name for slug, path in romhack_species.OVERLAY_FILES.items()} == OLD_OVERLAY_FOLDERS
+    assert _old(romhack_species.DEFAULT_VARIANT) == OLD_DEFAULT_VARIANT
+    assert {slug: path.parent.parent.name for slug, path in _old(romhack_species.OVERLAY_FILES).items()} == OLD_OVERLAY_FOLDERS
     assert all(path.name == "complete_overlay.json" for path in romhack_species.OVERLAY_FILES.values())
 
 

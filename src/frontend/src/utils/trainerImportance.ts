@@ -12,10 +12,13 @@ function toImportanceLabel(reason: string): string {
     .replace(/^reason:\s*/i, '')
     .replace(/[_-]+/g, ' ')
     .replace(/\s+/g, ' ')
-    .replace(/\b\w/g, (char) => char.toUpperCase());
+    .replace(/\b\w/g, (char) => char.toUpperCase())
+    .replace(/ (Of|The)(?= )/g, (word) => word.toLowerCase());
 }
 
 const BOSS = 'boss';
+/** "boss", or a kind of boss ("stratum_boss"): adding "Boss" would repeat it. */
+const saysBoss = (reason: string) => /(^| )boss$/.test(normalizeImportanceReason(reason));
 
 /**
  * Every importance filter a trainer belongs to: its importance reason, plus
@@ -27,7 +30,7 @@ function importanceKeys(trainer: Pick<Trainer, 'is_important' | 'importance_reas
   if (trainer.is_important && trainer.importance_reason?.trim()) {
     keys.push(normalizeImportanceReason(trainer.importance_reason));
   }
-  if (trainer.is_boss && !keys.includes(BOSS)) keys.push(BOSS);
+  if (trainer.is_boss && !keys.some(saysBoss)) keys.push(BOSS);
   return keys;
 }
 
@@ -55,5 +58,5 @@ export function importanceSubtitle(trainer: Pick<Trainer, 'importance_reason' | 
   const reason = trainer.importance_reason?.trim() ? toImportanceLabel(trainer.importance_reason) : null;
   if (!trainer.is_boss) return reason;
   if (!reason) return 'Boss';
-  return normalizeImportanceReason(trainer.importance_reason!) === BOSS ? reason : `${reason} · Boss`;
+  return saysBoss(trainer.importance_reason!) ? reason : `${reason} · Boss`;
 }

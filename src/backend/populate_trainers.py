@@ -804,6 +804,7 @@ def _compute_pokemon_stats(
     pokemon_map: dict[str, AllPokemon],
     is_dv: bool,
     generation: int | None = None,
+    use_evs: bool = False,
 ) -> dict | None:
     """
     Given a single pokemon entry from the JSON, look up base stats and compute
@@ -815,6 +816,9 @@ def _compute_pokemon_stats(
     Clefairy is Normal and a Gen 3 Pikachu has its pre-Gen 6 Defense. Gen 1's
     single Special fills both special stats. Without it, the species' current
     data is used (hacks built on modern species data, such as Heart & Soul).
+
+    ``use_evs`` counts the entry's EVs in the stats; without it they are only
+    passed through.
     """
     name = poke_entry["name"]
     level = poke_entry["level"]
@@ -847,6 +851,7 @@ def _compute_pokemon_stats(
     # Get the raw DV/IV dict from whichever key is present.
     raw_ivs = poke_entry.get("dvs") or poke_entry.get("ivs") or {}
     normalised_ivs = _normalize_trainer_ivs(raw_ivs, is_dv=is_dv)
+    evs = {_IV_KEY_MAP.get(k): int(v) for k, v in (poke_entry.get("evs") or {}).items()} if use_evs else {}
 
     if generation is None:
         types = list(base.types or [])
@@ -874,7 +879,7 @@ def _compute_pokemon_stats(
             level,
             nature_modifier=_nature_multiplier(nature, stat_key),
             is_hp=(stat_key == "hp"),
-            ev=0,
+            ev=evs.get(stat_key, 0),
         )
 
     return {

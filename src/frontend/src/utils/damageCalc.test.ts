@@ -38,6 +38,7 @@ describe('rom hack generation mapping', () => {
     ['blaze-black-2-redux', 14, 8],
     ['volt-white-2-redux', 14, 8],
     ['run-and-bun', 15, 8],           // Gen 8 mechanics: Fairy, split, megas
+    ['odyssey', 16, 9],               // Gen 9 species and moves, plus its battle.json
   ])('%s (generation_id %i) calcs as gen %i', (game, generationId, expected) => {
     expect(getGeneration(game, generationId)).toBe(expected);
   });

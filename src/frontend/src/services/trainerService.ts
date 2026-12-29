@@ -1,4 +1,5 @@
 import { apiHelpers } from './api';
+import { withHackAbilities, withHackMoveDetails, withHackMoveResults } from '../utils/romhackBattle';
 import type { Trainer, TrainerMatchupResponse, TrainerMoveDetail } from '../types/trainer';
 
 export const getTrainersByGame = async (
@@ -28,23 +29,28 @@ export const getTrainerMatchupSynergy = async (
   );
 };
 
+/** `gameName` swaps in the moves a rom hack added or changed; same for the two below. */
 export const getTrainerMoveDetails = async (
-  moveNames: string[]
+  moveNames: string[],
+  gameName?: string | null,
 ): Promise<TrainerMoveDetail[]> => {
-  return await apiHelpers.post<TrainerMoveDetail[]>(
+  const details = await apiHelpers.post<TrainerMoveDetail[]>(
     '/api/trainers/moves/details',
     { names: moveNames }
   );
+  return withHackMoveDetails(gameName, details);
 };
 
 export const getAbilityDescriptions = async (
   names: string[],
+  gameName?: string | null,
 ): Promise<{ name: string; description: string | null }[]> => {
   if (!names.length) return [];
-  return await apiHelpers.post<{ name: string; description: string | null }[]>(
+  const results = await apiHelpers.post<{ name: string; description: string | null }[]>(
     '/api/abilities/batch',
     { names },
   );
+  return withHackAbilities(gameName, results);
 };
 
 export const getItemDescriptions = async (
@@ -79,12 +85,14 @@ export const searchTrainerMoves = async (
   q: string,
   generation: number,
   limit: number = 50,
+  gameName?: string | null,
 ): Promise<{ name: string; type_name: string }[]> => {
   const params = new URLSearchParams();
   params.set('q', q);
   params.set('generation', String(generation));
   params.set('limit', String(limit));
-  return await apiHelpers.get<{ name: string; type_name: string }[]>(
+  const results = await apiHelpers.get<{ name: string; type_name: string }[]>(
     `/api/moves/search?${params.toString()}`,
   );
+  return withHackMoveResults(gameName, q, results);
 };

@@ -27,6 +27,7 @@ import { getGymProgress, getUpcomingGyms, getVersionGyms } from '../services/gym
 import { getTrainersByGame } from '../services/trainerService';
 import { getVersion } from '../services/versionService';
 import { fetchMoveDetailsCached } from '../utils/moveDetailsCache';
+import { speciesScope } from '../utils/speciesScope';
 import type { Trainer } from '../types/trainer';
 
 export function usePrefetchRunData(): void {
@@ -34,12 +35,14 @@ export function usePrefetchRunData(): void {
   const { currentGameFile } = useGameFile();
   const gameFileId = currentGameFile?.id ?? null;
   const gameName = currentGameFile?.game_name ?? null;
+  const variant = currentGameFile?.romhack_variant ?? null;
 
   useEffect(() => {
     if (!gameFileId || !gameName) return;
     if (typeof navigator !== 'undefined' && !navigator.onLine) return; // nothing to warm offline
 
     const gid = gameFileId;
+    const species = speciesScope({ game_name: gameName, romhack_variant: variant });
 
     // Critical prefetches: data the user sees immediately (dashboard, team)
     const criticalPrefetches: Array<Promise<unknown>> = [
@@ -94,8 +97,8 @@ export function usePrefetchRunData(): void {
                   const img = new Image();
                   img.src = getPokemonSpritePath(lower);
                   return queryClient.prefetchQuery({
-                    queryKey: ['pokemon', 'info', 'name', lower],
-                    queryFn: () => getPokemonInfoByName(lower),
+                    queryKey: queryKeys.pokemonInfoByName(lower, species.key),
+                    queryFn: () => getPokemonInfoByName(lower, species.query),
                   });
                 }),
               );
@@ -123,5 +126,5 @@ export function usePrefetchRunData(): void {
         clearTimeout(deferredId);
       }
     };
-  }, [queryClient, gameFileId, gameName]);
+  }, [queryClient, gameFileId, gameName, variant]);
 }

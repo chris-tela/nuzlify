@@ -43,6 +43,7 @@ import sys
 from copy import deepcopy
 from dataclasses import dataclass, field
 from pathlib import Path
+from types import SimpleNamespace
 
 from sqlalchemy import or_, text
 from sqlalchemy.orm import Session
@@ -50,7 +51,7 @@ from sqlalchemy.orm import Session
 from db.models import Generation, Gym, Route, Trainer, Version
 from populate_trainers import _build_pokemon_map, _compute_pokemon_stats
 from romhack_meta import HACKS_DIR, slugs_of
-from romhack_species import patched_pokemon
+from romhack_species import STAT_KEYS, patched_pokemon
 from route_matching import fuzzy_match_route
 from trainer_importance import classify_importance, detect_level_outliers
 
@@ -430,9 +431,28 @@ def boss_battles(hack: Hack) -> set[int]:
     return out
 
 
+def _overlay_only_species(row: dict, pokemon_map: dict):
+    """A stand-in AllPokemon for a species only the hack has (a new evolution or a boss).
+
+    The overlay gives its types and stats. ``base_slug`` names the real species it
+    is a form of (Battle Bond Kecleon), whose dex number and sprite it then uses.
+    """
+    base = pokemon_map.get(row.get("base_slug") or "")
+    if base is not None:
+        return base
+    if not all(row.get(k) for k in STAT_KEYS):
+        return None
+    return SimpleNamespace(
+        poke_id=None, name=row["slug"], types=[], past_types=None, abilities=[], past_base_stats=None,
+        **{k: row[k] for k in STAT_KEYS},
+    )
+
+
 def trainer_pokemon(p: dict, pokemon_map: dict, overlay: dict, hack: Hack) -> dict:
     opts = hack.options
     base = pokemon_map.get(p["lookup_name"])
+    if base is None and p["lookup_name"] in overlay:
+        base = _overlay_only_species(overlay[p["lookup_name"]], pokemon_map)
     row = None
     if overlay:
         row = overlay.get(p["lookup_name"]) or (overlay.get(str(base.poke_id)) if base else None)
@@ -450,10 +470,13 @@ def trainer_pokemon(p: dict, pokemon_map: dict, overlay: dict, hack: Hack) -> di
     if row and base:
         lookup_map = dict(pokemon_map)
         lookup_map[p["lookup_name"]] = base
-    computed = _compute_pokemon_stats(entry, lookup_map, is_dv=False, generation=hack.stats_generation)
+    computed = _compute_pokemon_stats(entry, lookup_map, is_dv=False, generation=hack.stats_generation, use_evs=True)
     computed["name"] = p["name"]
     if row and row.get("types"):
         computed["types"] = row["types"]
+    if row and base:
+        # The damage calculator needs them: its own species data is the official one.
+        computed["base_stats"] = {k.removeprefix("base_"): getattr(base, k) for k in STAT_KEYS}
     # Silvally's memories set its type (RKS System); all_pokemon has only the
     # Normal base form, so stats come from it and the type from the slug.
     if p["lookup_name"].startswith("silvally-"):
@@ -481,7 +504,7 @@ def insert_trainers(db: Session, hack: Hack, ids: Ids) -> dict[str, int]:
         pokemon_out, levels = [], []
         for p in t["pokemon"]:
             computed = trainer_pokemon(p, pokemon_map, overlay, hack)
-            if computed["poke_id"] is None:
+            if computed["stats"] is None:
                 unknown_species.add(p["lookup_name"])
             pokemon_out.append(computed)
             levels.append(p["level"])
@@ -490,6 +513,8 @@ def insert_trainers(db: Session, hack: Hack, ids: Ids) -> dict[str, int]:
         reason, important = classify_importance(
             t["trainer_name"], t["location"], gym_leader_names, game_names=tuple(game_names),
         )
+        if t.get("importance"):  # the hack's docs say what kind of fight it is
+            reason, important = t["importance"], True
         is_boss = bool(t.get("is_boss")) or t["battle_order"] in capped
         if is_boss and not important:
             reason, important = "boss", True
