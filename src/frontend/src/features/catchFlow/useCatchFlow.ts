@@ -29,6 +29,13 @@ export interface CatchFlow {
   modals: ReactElement;
 }
 
+interface CatchToSave {
+  pokemon: PokemonCreate;
+  routeName: string;
+  pokemonName: string;
+  allowOffRoute: boolean;
+}
+
 /**
  * Names that count as "already owned" (dupes clause): the owned species plus every other member of their
  * evolution families.
@@ -39,7 +46,8 @@ export function ownedNameSet(owned: { name: string }[], familyNames: string[]): 
   return set;
 }
 
-function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
+// Exported for its test; pages use useCatchFlow.
+export function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
   const { data: encounteredRoutes = [] } = useRouteProgress(gameFileId);
   const { data: allOwnedPokemon = [] } = usePokemon(gameFileId);
   const { data: ownedFamilyNames = [] } = useOwnedEvolutionFamilies(gameFileId);
@@ -84,12 +92,7 @@ function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
     route: string;
     parentRoute: string;
     action: 'markAsSeen' | 'submitCatch';
-    pokemonData?: {
-      pokemon: PokemonCreate;
-      routeName: string;
-      pokemonName: string;
-      allowOffRoute: boolean;
-    };
+    pokemonData?: CatchToSave;
   } | null>(null);
 
   const level = parseInt(levelInput, 10) || 0;
@@ -239,8 +242,30 @@ function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
     setSelectedSuggestionIndex(-1);
   }, []);
 
-  const handleSubmitCatch = useCallback(async (e: React.FormEvent) => {
-    e.preventDefault();
+  const logRoute = useCallback(async (route: string, includeParent: boolean) => {
+    try {
+      await addRouteProgressMutation.mutateAsync({ route, includeParent });
+    } catch (err) {
+      const message = getErrorDetail(err) || 'Failed to confirm route';
+      setError(message);
+      setSeenError({ route, message });
+    }
+  }, [addRouteProgressMutation]);
+
+  const saveCatch = useCallback(async (caught: CatchToSave, route: { includeParent: boolean } | null) => {
+    try {
+      await addPokemonFromRouteMutation.mutateAsync(caught);
+    } catch (err) {
+      setError(getErrorDetail(err) || 'Failed to add Pokemon');
+      return;
+    }
+    // The catch is saved from here on: a route that fails to log must not add it again.
+    setRouteCaughtPokemon(prev => ({ ...prev, [caught.routeName]: caught.pokemonName }));
+    handleCloseCatchModal();
+    if (route) await logRoute(caught.routeName, route.includeParent);
+  }, [addPokemonFromRouteMutation, handleCloseCatchModal, logRoute]);
+
+  const submitCatch = useCallback(async () => {
     if (!selectedRoute || !selectedPokemonName) {
       setError('Please select a Pokemon');
       return;
@@ -273,11 +298,12 @@ function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
       return;
     }
 
-    try {
-      setError(null);
-      
-      // Prepare Pokemon data
-      const pokemonData = {
+    setError(null);
+    const caught: CatchToSave = {
+      routeName: selectedRoute,
+      pokemonName: selectedPokemonName,
+      allowOffRoute: isOffRoute,
+      pokemon: {
         poke_id: pokemonInfo.poke_id,
         nickname: nickname.trim() || null,
         nature: nature || null,
@@ -285,117 +311,47 @@ function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
         level: level,
         gender: gender || null,
         status: status || Status.PARTY,
-      };
-
-      // Check if this is a derived route and handle parent route logging
-      if (selectedRoute && !encounteredRoutes.includes(selectedRoute) && gameFileId) {
-        try {
-          const parentRouteInfo = await getParentRoute(gameFileId, selectedRoute);
-          
-          if (parentRouteInfo.is_derived && parentRouteInfo.parent_route) {
-            const isParentEncountered = encounteredRoutes.includes(parentRouteInfo.parent_route);
-            
-            if (!isParentEncountered) {
-              // Show confirmation modal - store Pokemon data to add after confirmation
-              setPendingRouteAction({
-                route: selectedRoute,
-                parentRoute: parentRouteInfo.parent_route,
-                action: 'submitCatch',
-                pokemonData: {
-                  pokemon: pokemonData,
-                  routeName: selectedRoute,
-                  pokemonName: selectedPokemonName,
-                  allowOffRoute: isOffRoute,
-                },
-              });
-              setShowLogFullAreaModal(true);
-              return; // Don't add Pokemon or close modal yet, wait for user confirmation
-            } else {
-              // Parent already encountered, add Pokemon and route, then close modal
-              await addPokemonFromRouteMutation.mutateAsync({
-                routeName: selectedRoute,
-                pokemon: pokemonData,
-                allowOffRoute: isOffRoute,
-                pokemonName: selectedPokemonName,
-              });
-              
-              // Track which Pokemon was caught from this route
-              if (selectedRoute) {
-                setRouteCaughtPokemon(prev => ({
-                  ...prev,
-                  [selectedRoute]: selectedPokemonName,
-                }));
-              }
-              
-              await addRouteProgressMutation.mutateAsync({ route: selectedRoute, includeParent: false });
-              handleCloseCatchModal();
-            }
-          } else {
-            // Regular route, add Pokemon and route, then close modal
-            await addPokemonFromRouteMutation.mutateAsync({
-              routeName: selectedRoute,
-              pokemon: pokemonData,
-              allowOffRoute: isOffRoute,
-              pokemonName: selectedPokemonName,
-            });
-            
-            // Track which Pokemon was caught from this route
-            if (selectedRoute) {
-              setRouteCaughtPokemon(prev => ({
-                ...prev,
-                [selectedRoute]: selectedPokemonName,
-              }));
-            }
-            
-            await addRouteProgressMutation.mutateAsync({ route: selectedRoute, includeParent: false });
-            handleCloseCatchModal();
-          }
-        } catch (routeErr) {
-          // The parent-route check failed (e.g. a zero-encounter location has no
-          // Route row, so the lookup 404s). Still add the Pokemon and log the
-          // route itself so it moves to Encountered.
-          await addPokemonFromRouteMutation.mutateAsync({
-            routeName: selectedRoute,
-            pokemon: pokemonData,
-            allowOffRoute: isOffRoute,
-            pokemonName: selectedPokemonName,
-          });
-
-          // Track which Pokemon was caught from this route
-          if (selectedRoute) {
-            setRouteCaughtPokemon(prev => ({
-              ...prev,
-              [selectedRoute]: selectedPokemonName,
-            }));
-          }
-
-          console.warn('Failed to check parent route, logging route directly:', routeErr);
-          await addRouteProgressMutation.mutateAsync({ route: selectedRoute, includeParent: false });
-          handleCloseCatchModal();
-        }
-      } else {
-        // Route already encountered or no route to add, just add Pokemon and close modal
-        await addPokemonFromRouteMutation.mutateAsync({
-          routeName: selectedRoute,
-          pokemon: pokemonData,
-          allowOffRoute: isOffRoute,
-          pokemonName: selectedPokemonName,
-        });
-        
-        // Track which Pokemon was caught from this route
-        if (selectedRoute) {
-          setRouteCaughtPokemon(prev => ({
-            ...prev,
-            [selectedRoute]: selectedPokemonName,
-          }));
-        }
-        
-        handleCloseCatchModal();
+      },
+    };
+    const routeIsNew = !encounteredRoutes.includes(selectedRoute);
+    if (routeIsNew && gameFileId) {
+      // The lookup 404s for a place with no Route row; that place has no parent to ask about.
+      const info = await getParentRoute(gameFileId, selectedRoute).catch(() => null);
+      if (info?.is_derived && info.parent_route && !encounteredRoutes.includes(info.parent_route)) {
+        // Nothing is saved until they answer.
+        setPendingRouteAction({ route: selectedRoute, parentRoute: info.parent_route, action: 'submitCatch', pokemonData: caught });
+        setShowLogFullAreaModal(true);
+        return;
       }
-    } catch (err) {
-      setError(getErrorDetail(err) || 'Failed to add Pokemon');
     }
-  }, [selectedRoute, selectedPokemonName, nickname, nature, ability, level, gender, status, pokemonInfo, encounterRows, encounteredRoutes, addPokemonFromRouteMutation, addRouteProgressMutation, handleCloseCatchModal, gameFileId, catchMode]);
+    await saveCatch(caught, routeIsNew ? { includeParent: false } : null);
+  }, [selectedRoute, selectedPokemonName, nickname, nature, ability, level, gender, status, pokemonInfo, encounterRows, encounteredRoutes, saveCatch, gameFileId, catchMode]);
+
+  // A second press while the first is still being saved must not add it again.
+  const submittingRef = useRef(false);
+  const [submitting, setSubmitting] = useState(false);
+  const handleSubmitCatch = useCallback(async (e: { preventDefault(): void }) => {
+    e.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
+    setSubmitting(true);
+    try {
+      await submitCatch();
+    } finally {
+      submittingRef.current = false;
+      setSubmitting(false);
+    }
+  }, [submitCatch]);
+
+  /** Answer the full-area question. */
+  const resolvePendingRoute = useCallback(async (includeParent: boolean) => {
+    const pending = pendingRouteAction;
+    setShowLogFullAreaModal(false);
+    setPendingRouteAction(null);
+    if (!pending) return;
+    if (pending.pokemonData) await saveCatch(pending.pokemonData, { includeParent });
+    else await logRoute(pending.route, includeParent);
+  }, [pendingRouteAction, saveCatch, logRoute]);
 
   const encounters = useMemo(
     () => (Array.isArray(encounterRows) ? parseEncounters(encounterRows) : []),
@@ -422,6 +378,8 @@ function useCatchFlowState(gameFileId: number | null, gameName: string | null) {
     handleOpenCatchModal,
     handleSearchKeyDown,
     handleSubmitCatch,
+    submitting,
+    resolvePendingRoute,
     hasRouteEncounters,
     isClickingSuggestionRef,
     isSearching,

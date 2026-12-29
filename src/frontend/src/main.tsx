@@ -1,10 +1,10 @@
-import { StrictMode } from 'react';
+import { StrictMode, useCallback, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { AuthProvider } from './contexts/AuthContext';
-import { GameFileProvider, STORAGE_KEY as CURRENT_GAME_FILE_KEY } from './contexts/GameFileContext';
+import { GameFileProvider, STORAGE_KEY as CURRENT_GAME_FILE_KEY, useGameFile } from './contexts/GameFileContext';
 import { createIDBPersister, APP_CACHE_VERSION } from './utils/queryPersister';
 import { createAppQueryClient } from './appQueryClient';
 import { startSyncEngine } from './offline/syncEngine';
@@ -46,6 +46,18 @@ const persister = createIDBPersister({
 startSyncEngine(queryClient);
 registerWebMcpTools();
 
+/** Forgets the last person's runs when someone else signs in, or nobody. */
+// eslint-disable-next-line react-refresh/only-export-components -- the entry file has nothing to export
+function Session({ children }: { children: ReactNode }) {
+  const { setCurrentGameFile, setGameFiles } = useGameFile();
+  const forgetRuns = useCallback(() => {
+    queryClient.clear();
+    setCurrentGameFile(null);
+    setGameFiles([]);
+  }, [setCurrentGameFile, setGameFiles]);
+  return <AuthProvider onAccountChange={forgetRuns}>{children}</AuthProvider>;
+}
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>
@@ -65,11 +77,11 @@ createRoot(document.getElementById('root')!).render(
             },
           }}
         >
-          <AuthProvider>
-            <GameFileProvider>
+          <GameFileProvider>
+            <Session>
               <App />
-            </GameFileProvider>
-          </AuthProvider>
+            </Session>
+          </GameFileProvider>
         </PersistQueryClientProvider>
       </BrowserRouter>
     </ThemeProvider>

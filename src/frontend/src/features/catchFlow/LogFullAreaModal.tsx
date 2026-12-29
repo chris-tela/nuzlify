@@ -1,9 +1,8 @@
 import type { CatchFlowState } from './useCatchFlow';
-import { getErrorDetail } from '../../utils/errorHandler';
 
 /** Asks whether logging a sub-area should log its parent area too. Internal to useCatchFlow. */
 export function LogFullAreaModal({ s }: { s: CatchFlowState }) {
-  const { handleCloseCatchModal, pendingRouteAction, setError, setSeenError, setPendingRouteAction, setRouteCaughtPokemon, setShowLogFullAreaModal, showCatchModal, showLogFullAreaModal, addRouteProgressMutation, addPokemonFromRouteMutation } = s;
+  const { handleCloseCatchModal, pendingRouteAction, resolvePendingRoute, setPendingRouteAction, setShowLogFullAreaModal, showCatchModal, showLogFullAreaModal } = s;
   return (
     <>
     {/* Log Full Area Confirmation Modal */}
@@ -11,7 +10,7 @@ export function LogFullAreaModal({ s }: { s: CatchFlowState }) {
       <div
         className="modal-overlay"
         style={{ zIndex: 210 }}
-        onClick={async () => {
+        onClick={() => {
           // User clicked outside - cancel the action
           // If it was a Pokemon catch, don't add it
           setShowLogFullAreaModal(false);
@@ -72,42 +71,7 @@ export function LogFullAreaModal({ s }: { s: CatchFlowState }) {
             <button
               type="button"
               className="btn btn-outline"
-              onClick={async () => {
-                setShowLogFullAreaModal(false);
-                const action = pendingRouteAction;
-                setPendingRouteAction(null);
-                
-                try {
-                  if (action.action === 'markAsSeen') {
-                    await addRouteProgressMutation.mutateAsync({ route: action.route, includeParent: false });
-                  } else if (action.action === 'submitCatch' && action.pokemonData) {
-                    await addPokemonFromRouteMutation.mutateAsync({
-                      routeName: action.pokemonData.routeName,
-                      pokemon: action.pokemonData.pokemon,
-                      allowOffRoute: action.pokemonData.allowOffRoute,
-                      pokemonName: action.pokemonData.pokemonName,
-                    });
-                    
-                    // Track which Pokemon was caught from this route
-                    if (action.pokemonData.routeName) {
-                      setRouteCaughtPokemon(prev => ({
-                        ...prev,
-                        [action.pokemonData!.routeName]: action.pokemonData!.pokemonName,
-                      }));
-                    }
-                    
-                    // Then log only the derived route
-                    await addRouteProgressMutation.mutateAsync({ route: action.route, includeParent: false });
-                    handleCloseCatchModal();
-                  }
-                } catch (err) {
-                  if (action.action === 'markAsSeen') {
-                    setSeenError({ route: action.route, message: getErrorDetail(err) || 'Failed to confirm route' });
-                  } else {
-                    setError(getErrorDetail(err) || 'Failed to add Pokemon or update route progress');
-                  }
-                }
-              }}
+              onClick={() => void resolvePendingRoute(false)}
               style={{ fontSize: '0.9rem', padding: '10px 20px' }}
             >
               Log Derived Route Only
@@ -115,42 +79,7 @@ export function LogFullAreaModal({ s }: { s: CatchFlowState }) {
             <button
               type="button"
               className="btn btn-primary"
-              onClick={async () => {
-                setShowLogFullAreaModal(false);
-                const action = pendingRouteAction;
-                setPendingRouteAction(null);
-                
-                try {
-                  if (action.action === 'markAsSeen') {
-                    await addRouteProgressMutation.mutateAsync({ route: action.route, includeParent: true });
-                  } else if (action.action === 'submitCatch' && action.pokemonData) {
-                    await addPokemonFromRouteMutation.mutateAsync({
-                      routeName: action.pokemonData.routeName,
-                      pokemon: action.pokemonData.pokemon,
-                      allowOffRoute: action.pokemonData.allowOffRoute,
-                      pokemonName: action.pokemonData.pokemonName,
-                    });
-                    
-                    // Track which Pokemon was caught from this route
-                    if (action.pokemonData.routeName) {
-                      setRouteCaughtPokemon(prev => ({
-                        ...prev,
-                        [action.pokemonData!.routeName]: action.pokemonData!.pokemonName,
-                      }));
-                    }
-                    
-                    // Then log full area (both routes)
-                    await addRouteProgressMutation.mutateAsync({ route: action.route, includeParent: true });
-                    handleCloseCatchModal();
-                  }
-                } catch (err) {
-                  if (action.action === 'markAsSeen') {
-                    setSeenError({ route: action.route, message: getErrorDetail(err) || 'Failed to confirm route' });
-                  } else {
-                    setError(getErrorDetail(err) || 'Failed to add Pokemon or update route progress');
-                  }
-                }
-              }}
+              onClick={() => void resolvePendingRoute(true)}
               style={{ fontSize: '0.9rem', padding: '10px 20px' }}
             >
               Log Full Area

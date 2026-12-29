@@ -4,7 +4,9 @@ import type { Operation } from './operations';
 import { setIdMapping, resolveId, isTempId } from './idMap';
 import { isNetworkError } from './offlineCapable';
 import { syncStatus } from './syncStatus';
+import { getStoredToken } from '../services/api';
 import { queryKeys } from '../hooks/queryKeys';
+import { refreshPokemonLists } from '../hooks/pokemonLists';
 import {
   addPokemon, updatePokemon, evolvePokemon, swapPokemon, removePokemon,
 } from '../services/pokemonService';
@@ -18,12 +20,14 @@ interface SyncDeps {
   onDrained: () => void;
 }
 
-/** Transient failures worth retrying: no response at all, or a 5xx (server
- *  restarting / deploying). A 4xx is a definitive rejection — never retried. */
+/** Failures that say nothing about the change itself, so it must be kept: no
+ *  response, a 5xx (server restarting / deploying), an expired sign-in, a
+ *  timeout or a rate limit. Any other 4xx is a definitive rejection. */
 function isTransientError(err: unknown): boolean {
   if (isNetworkError(err)) return true;
   const e = err as { isAxiosError?: boolean; response?: { status?: number } };
-  return !!e && e.isAxiosError === true && (e.response?.status ?? 0) >= 500;
+  const status = (e?.isAxiosError === true && e.response?.status) || 0;
+  return status >= 500 || [401, 408, 429].includes(status);
 }
 
 /** Process the outbox once, in seq order, one op at a time. */
@@ -176,7 +180,7 @@ export function startSyncEngine(queryClient: QueryClient): void {
   const runOp = makeRunOp();
 
   const drain = async () => {
-    if (draining || !navigator.onLine) return;
+    if (draining || !navigator.onLine || !getStoredToken()) return;
     draining = true;
     syncStatus.setSyncing(true);
     try {
@@ -184,11 +188,7 @@ export function startSyncEngine(queryClient: QueryClient): void {
       const res = await drainOnce({ runOp, onDrained: () => {} });
       if (res.synced > 0) {
         for (const gid of affected) {
-          queryClient.invalidateQueries({ queryKey: queryKeys.pokemon(gid), exact: true });
-          queryClient.invalidateQueries({ queryKey: queryKeys.partyPokemon(gid), exact: true });
-          queryClient.invalidateQueries({ queryKey: queryKeys.storedPokemon(gid), exact: true });
-          queryClient.invalidateQueries({ queryKey: queryKeys.faintedPokemon(gid), exact: true });
-          queryClient.invalidateQueries({ queryKey: queryKeys.teamSynergy(gid), exact: true });
+          refreshPokemonLists(queryClient, gid);
           queryClient.invalidateQueries({ queryKey: queryKeys.routes(gid) });
           queryClient.invalidateQueries({ queryKey: ['gyms', gid] });
         }

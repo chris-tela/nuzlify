@@ -10,6 +10,7 @@ import {
   getPokemonRouteIndex,
 } from '../services/routeService';
 import { queryKeys } from './queryKeys';
+import { refreshPokemonLists, showCatch } from './pokemonLists';
 import { retryOn429 } from '../services/rateLimit';
 import { getErrorStatus } from '../utils/errorHandler';
 import type { PokemonCreate } from '../services/pokemonService';
@@ -18,7 +19,6 @@ import { useVersion } from './useVersions';
 import { runOfflineCapable } from '../offline/offlineCapable';
 import { enqueue } from '../offline/db';
 import { nextTempId } from '../offline/idMap';
-import { applyCatch } from '../offline/patchers';
 
 export const useRoutes = (gameFileId: number | null) => {
   return useQuery({
@@ -177,7 +177,8 @@ export const useAddPokemonFromRoute = (gameFileId: number | null) => {
       const tempId = nextTempId();
       const clientOpId = crypto.randomUUID();
       return runOfflineCapable<Pokemon>({
-        online: () => addPokemonFromRoute(gid, routeName, pokemon, allowOffRoute || false),
+        // The same id if it is queued later, so a lost response can't add it twice.
+        online: () => addPokemonFromRoute(gid, routeName, pokemon, allowOffRoute || false, clientOpId),
         enqueueOp: async () => {
           await enqueue({
             clientOpId,
@@ -203,15 +204,7 @@ export const useAddPokemonFromRoute = (gameFileId: number | null) => {
             types: info?.types ?? [],
             caught_on: routeName,
           } as unknown as Pokemon;
-          const lists = {
-            pokemon: queryClient.getQueryData<Pokemon[]>(queryKeys.pokemon(gid)) ?? [],
-            party: queryClient.getQueryData<Pokemon[]>(queryKeys.partyPokemon(gid)) ?? [],
-            stored: queryClient.getQueryData<Pokemon[]>(queryKeys.storedPokemon(gid)) ?? [],
-          };
-          const next = applyCatch(lists, optimistic);
-          queryClient.setQueryData(queryKeys.pokemon(gid), next.pokemon);
-          queryClient.setQueryData(queryKeys.partyPokemon(gid), next.party);
-          queryClient.setQueryData(queryKeys.storedPokemon(gid), next.stored);
+          showCatch(queryClient, gid, optimistic);
         },
         offlineResult: () => ({ id: tempId } as unknown as Pokemon),
       });
@@ -227,11 +220,7 @@ export const useAddPokemonFromRoute = (gameFileId: number | null) => {
     },
     onSettled: () => {
       if (gameFileId && navigator.onLine) {
-        queryClient.invalidateQueries({ queryKey: queryKeys.pokemon(gameFileId), exact: true });
-        queryClient.invalidateQueries({ queryKey: queryKeys.partyPokemon(gameFileId), exact: true });
-        queryClient.invalidateQueries({ queryKey: queryKeys.storedPokemon(gameFileId), exact: true });
-        queryClient.invalidateQueries({ queryKey: queryKeys.faintedPokemon(gameFileId), exact: true });
-        queryClient.invalidateQueries({ queryKey: queryKeys.teamSynergy(gameFileId), exact: true });
+        refreshPokemonLists(queryClient, gameFileId);
         queryClient.invalidateQueries({ queryKey: queryKeys.routes(gameFileId) });
       }
     },

@@ -38,9 +38,11 @@ export const useAuth = () => {
 
 interface AuthProviderProps {
   children: ReactNode;
+  /** Runs just before someone else (or nobody) is signed in, to drop what is held in memory. */
+  onAccountChange?: () => void;
 }
 
-export const AuthProvider = ({ children }: AuthProviderProps) => {
+export const AuthProvider = ({ children, onAccountChange }: AuthProviderProps) => {
   // Hydrate synchronously from storage so first paint never blocks on the
   // network — essential for offline cold-starts. Only gate rendering when we
   // have a token but no cached user to show yet (revalidated below).
@@ -60,12 +62,14 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
   // accounts on a shared device.
   const applyAuthedUser = useCallback((nextUser: User) => {
     const prev = getStoredUser<User>();
-    if (prev && prev.id !== nextUser.id) {
+    // No previous user can also mean their session was rejected, with their cache still here.
+    if (prev?.id !== nextUser.id) {
+      onAccountChange?.();
       void clearPersistedQueryCache();
     }
     setStoredUser(nextUser);
     setUser(nextUser);
-  }, []);
+  }, [onAccountChange]);
 
   const silentRefresh = useCallback(async () => {
     const stored = getStoredToken();
@@ -161,7 +165,9 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
   };
 
   const logout = async () => {
-    await logoutService();
+    // Signing out works offline too; the server keeps no session to end.
+    await logoutService().catch(() => {});
+    onAccountChange?.();
     removeStoredToken();
     removeStoredUser();
     void clearPersistedQueryCache();

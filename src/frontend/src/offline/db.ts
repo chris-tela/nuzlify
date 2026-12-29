@@ -1,4 +1,6 @@
 import Dexie, { type Table } from 'dexie';
+import { getStoredUser } from '../services/api';
+import type { User } from '../types';
 import type { Operation, IdMapEntry } from './operations';
 
 class OfflineDB extends Dexie {
@@ -41,12 +43,13 @@ function nextSeq(): Promise<number> {
   return seqChain;
 }
 
-type EnqueueInput = Omit<Operation, 'seq' | 'status' | 'retryCount' | 'createdAt'> &
+type EnqueueInput = Omit<Operation, 'seq' | 'status' | 'retryCount' | 'createdAt' | 'userId'> &
   Partial<Pick<Operation, 'createdAt'>>;
 
 export async function enqueue(input: EnqueueInput): Promise<Operation> {
   const op: Operation = {
     ...input,
+    userId: getStoredUser<User>()?.id,
     seq: await nextSeq(),
     createdAt: input.createdAt ?? Date.now(),
     status: 'pending',
@@ -60,8 +63,11 @@ export async function enqueue(input: EnqueueInput): Promise<Operation> {
   return op;
 }
 
+/** The signed-in person's queue. Another account's changes wait until that account is back. */
 export async function listPending(): Promise<Operation[]> {
-  return db.outbox.where('status').notEqual('failed').sortBy('seq');
+  const userId = getStoredUser<User>()?.id;
+  const ops = await db.outbox.where('status').notEqual('failed').sortBy('seq');
+  return ops.filter((op) => op.userId === undefined || op.userId === userId);
 }
 
 export async function markStatus(clientOpId: string, status: Operation['status']): Promise<void> {
@@ -78,7 +84,7 @@ export async function remove(clientOpId: string): Promise<void> {
 }
 
 export async function countPending(): Promise<number> {
-  return db.outbox.where('status').notEqual('failed').count();
+  return (await listPending()).length;
 }
 
 /**
