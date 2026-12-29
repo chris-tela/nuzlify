@@ -12,7 +12,7 @@ from ...db.reference_cache import reference_data
 from ..dependencies import get_db, get_current_user
 from ..idempotency import lookup_processed, record_processed, should_short_circuit
 from ..schemas import PokemonResponse, PokemonCreate, PokemonUpdate, TeamSynergySummary, IVCalculateRequest, IVCalculateResponse, IVRangeValue, IVSaveRequest, EVCalculateRequest, EVCalculateResponse, EVSaveRequest, PokemonStatsResponse
-from ...calc import calculate_all_iv_ranges, calculate_evs_from_stats, calculate_stat_exp_from_stats, calculate_stat_spread
+from ...calc import calculate_all_iv_ranges, calculate_evs_from_stats, calculate_stat_exp_from_stats, calculate_stat_spread, stats_out_of_reach
 from ...team_synergy import summarize_team_coverage
 from ...romhack_meta import starters as romhack_starters
 from ...romhack_species import (
@@ -27,6 +27,11 @@ from ...romhack_species import (
 from ..pokemon_lookup import find_pokemon_by_form, search_pokemon_by_forms, _extract_form_suffix, build_evolution_families, evolution_family_map
 
 router = APIRouter()
+
+_STAT_NAMES = {
+    "hp": "HP", "attack": "Attack", "defense": "Defense", "special": "Special",
+    "special_attack": "Sp. Atk", "special_defense": "Sp. Def", "speed": "Speed",
+}
 
 ### Pokemon Management API
 
@@ -167,8 +172,8 @@ def add_pokemon(game_file_id: int, pokemon: PokemonCreate, db: Session):
     # Resolve generation-correct types
     resolved_types = _resolve_types_for_generation(pokemon_data, game_file_id, db)
 
-    if pokemon.gender != "m" and pokemon.gender != "f":
-        pokemon.gender = None
+    # Screens send "m", "male" or "Male".
+    pokemon.gender = {"m": "m", "male": "m", "f": "f", "female": "f"}.get((pokemon.gender or "").strip().lower())
 
     party_pokemon = db.query(models.OwnedPokemon).filter(models.OwnedPokemon.game_file_id == game_file_id, models.OwnedPokemon.status == models.Status.PARTY).all()
 
@@ -181,6 +186,7 @@ def add_pokemon(game_file_id: int, pokemon: PokemonCreate, db: Session):
         name = pokemon_data.name,
         nickname = pokemon.nickname,
         nature = pokemon.nature,
+        ability = pokemon.ability or None,
         types = resolved_types,
         level = pokemon.level,
         gender = pokemon.gender,
@@ -779,16 +785,26 @@ def calculate_evs(
     generation = _mechanics_generation(game_file, db)
     base_pokemon = _patched_base(base_pokemon, game_file)
 
-    if generation <= 2:
-        result = calculate_stat_exp_from_stats(
-            base_pokemon, owned, request.ivs, request.observed_stats, generation
+    old = generation <= 2
+    name, highest = ("DV", 15) if old else ("IV", 31)
+    for stat, val in request.ivs.items():
+        if not 0 <= val <= highest:
+            raise HTTPException(status_code=422, detail=f"{_STAT_NAMES.get(stat, stat)} {name} must be 0-{highest}")
+
+    work_out = calculate_stat_exp_from_stats if old else calculate_evs_from_stats
+    result = work_out(base_pokemon, owned, request.ivs, request.observed_stats, generation)
+
+    wrong = stats_out_of_reach(base_pokemon, owned, request.ivs, result, request.observed_stats, generation)
+    if wrong:
+        names = ", ".join(_STAT_NAMES.get(stat, stat) for stat in wrong)
+        raise HTTPException(
+            status_code=422,
+            detail=f"No {'Stat Exp' if old else 'EVs'} can give these stats: {names}. "
+                   f"Check them, the {name}s, the level{'' if old else ' and the nature'}.",
         )
-        return EVCalculateResponse(system="stat_exp", values=result)
-    else:
-        result = calculate_evs_from_stats(
-            base_pokemon, owned, request.ivs, request.observed_stats, generation
-        )
-        return EVCalculateResponse(system="ev", values=result)
+    if not old and sum(result.values()) > 510:
+        raise HTTPException(status_code=422, detail="These stats need more than 510 EVs in total. Check the numbers.")
+    return EVCalculateResponse(system="stat_exp" if old else "ev", values=result)
 
 
 @router.put("/game-files/{game_file_id}/pokemon/{pokemon_id}/evs")
@@ -808,8 +824,7 @@ def save_evs(
     if not owned:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Pokemon not found")
 
-    version = reference_data(db).version_by_name(game_file.game_name)
-    generation = int(version.generation_id) if version else 3
+    generation = _mechanics_generation(game_file, db)
 
     for stat, val in request.values.items():
         if generation <= 2:

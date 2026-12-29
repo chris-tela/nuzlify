@@ -435,14 +435,12 @@ def calculate_stat_exp_from_stats(all_pokemon, owned_pokemon, dvs, observed_stat
     level = owned_pokemon.level
 
     stat_keys = ["hp", "attack", "defense", "speed"]
-    if generation <= 1:
-        stat_keys.append("special")
-    else:
-        stat_keys.extend(["special_attack", "special_defense"])
+    # Gen 2 shows two Special stats, but both come from one DV and one Stat Exp.
+    stat_keys.extend(["special"] if generation <= 1 else ["special", "special_attack", "special_defense"])
 
     result = {}
     for stat_key in stat_keys:
-        base = base_stats.get(stat_key, 0)
+        base = _base_for_stat(base_stats, stat_key)
         observed = observed_stats.get(stat_key)
         dv = dvs.get(stat_key, 0)
         if observed is None:
@@ -452,6 +450,30 @@ def calculate_stat_exp_from_stats(all_pokemon, owned_pokemon, dvs, observed_stat
 
     return result
 
+
+
+def stats_out_of_reach(all_pokemon, owned_pokemon, ivs, evs, observed_stats, generation):
+    """The observed stats that these IVs and calculated EVs don't add up to.
+
+    The EV calculations return the closest value when nothing fits, so a typo
+    would otherwise come back as a believable 0 or 252.
+    """
+    base_stats = resolve_base_stats_for_generation(all_pokemon, generation)
+    level = owned_pokemon.level
+    wrong = []
+    for stat_key, observed in observed_stats.items():
+        if stat_key not in evs:
+            continue
+        base, iv, ev, is_hp = _base_for_stat(base_stats, stat_key), ivs.get(stat_key, 0), evs[stat_key], stat_key == "hp"
+        if is_hp and base == 1:
+            expected = 1  # Shedinja
+        elif generation <= 2:
+            expected = _calculate_gen12_stat(base, iv, level, ev, is_hp)
+        else:
+            expected = _calculate_stat(base, iv, level, _nature_multiplier(owned_pokemon.nature, stat_key), is_hp, ev)
+        if expected != observed:
+            wrong.append(stat_key)
+    return wrong
 
 
 GEN12_STAT_KEYS = ("hp", "attack", "defense", "special", "speed")
