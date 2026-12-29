@@ -21,6 +21,7 @@ class UserCreate(UserBase):
 class UserResponse(UserBase):
     id: int
     created_at: Optional[datetime] = None
+    has_password: bool = False
 
     class Config:
         from_attributes = True
@@ -330,10 +331,27 @@ class UserLogin(BaseModel):
     username: str = Field(..., min_length=1, max_length=50)
     password: str = Field(..., min_length=1, max_length=128)
 
+class PasswordChange(BaseModel):
+    new_password: str = Field(..., min_length=8, max_length=128)
+    current_password: Optional[str] = Field(None, max_length=128)  # needed once the account has one
+
+class AppleLogin(BaseModel):
+    identity_token: str = Field(..., max_length=8192)
+    authorization_code: str = Field(..., max_length=2048)
+    nonce: str = Field(..., min_length=16, max_length=256)  # the original; Apple was given its SHA-256
+    name: Optional[str] = Field(None, max_length=100)  # Apple only shares it the first time
+
+class ExchangeCode(BaseModel):
+    code: str = Field(..., min_length=1, max_length=128)
+    code_verifier: Optional[str] = Field(None, max_length=128)  # mobile sign-ins only
+
 class TokenResponse(BaseModel):
     access_token: str
     token_type: str = "bearer"
     user: UserResponse
+    # Runs on the guest account the caller was using, when signing in switched them to
+    # another existing account instead. The app warns before accepting the switch.
+    left_guest_runs: int = 0
 
 class TokenData(BaseModel):
     user_id: Optional[int] = None

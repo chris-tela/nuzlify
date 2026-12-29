@@ -77,6 +77,11 @@ export async function remove(clientOpId: string): Promise<void> {
   await db.outbox.delete(clientOpId);
 }
 
+/** Forget every queued change. For a deleted account, whose changes have nowhere to go. */
+export async function clearOfflineData(): Promise<void> {
+  await Promise.all([db.outbox.clear(), db.idMap.clear()]);
+}
+
 export async function countPending(): Promise<number> {
   return db.outbox.where('status').notEqual('failed').count();
 }

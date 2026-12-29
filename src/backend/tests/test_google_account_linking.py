@@ -12,7 +12,7 @@ from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker
 
 from backend.api.routers import auth
-from backend.api.schemas import UserUpdate
+from backend.api.schemas import ExchangeCode, UserUpdate
 from backend.db import models
 
 VICTIM_EMAIL = "victim@gmail.com"
@@ -49,7 +49,7 @@ def _google_info(**overrides):
 
 
 def _run_callback(db, monkeypatch, google_info):
-    """Drive the real callback and return the user the issued auth code signs in."""
+    """Drive the real callback and code exchange, and return the user the issued auth code signs in."""
     monkeypatch.setattr(
         auth.google, "get_user_infos_from_google_token_url",
         lambda code: {"status": True, "user_infos": google_info},
@@ -59,7 +59,10 @@ def _run_callback(db, monkeypatch, google_info):
     db.commit()
     auth.google_callback(code="google-code", state="state123", db=db)
     row = db.query(models.OAuthTemp).filter(models.OAuthTemp.kind == "auth_code").one()
-    return db.get(models.User, row.payload["user"]["id"])
+    row.expires_at = None
+    db.commit()
+    signed_in = auth.exchange_code(ExchangeCode(code=row.key), db=db, credentials=None)
+    return db.get(models.User, signed_in.user.id)
 
 
 def test_callback_does_not_sign_into_an_account_that_claimed_the_email(db, monkeypatch):

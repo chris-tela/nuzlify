@@ -5,8 +5,9 @@ import { createContext, useContext, useState, useEffect, useRef, useCallback } f
 import type { ReactNode } from 'react';
 import { getStoredToken, setStoredToken, removeStoredToken, getStoredUser, setStoredUser, removeStoredUser, isCredentialRejection } from '../services/api';
 import { clearPersistedQueryCache } from '../utils/queryPersister';
-import { login as loginService, register as registerService, logout as logoutService, getCurrentUser as getCurrentUserService, initiateGoogleLogin, refreshToken as refreshTokenService, exchangeAuthCode, continueAsGuest as continueAsGuestService } from '../services/authService';
+import { login as loginService, register as registerService, logout as logoutService, deleteAccount as deleteAccountService, getCurrentUser as getCurrentUserService, initiateGoogleLogin, refreshToken as refreshTokenService, exchangeAuthCode, continueAsGuest as continueAsGuestService } from '../services/authService';
 import { notifyAuthReady } from '../offline/syncEngine';
+import { clearOfflineData } from '../offline/db';
 import type { User } from '../types';
 
 // Refresh token every 24 hours (token lasts 30 days, so plenty of margin)
@@ -21,6 +22,7 @@ interface AuthContextType {
   login: (username: string, password: string) => Promise<void>;
   register: (username: string, password: string) => Promise<void>;
   logout: () => Promise<void>;
+  deleteAccount: () => Promise<void>;
   loginWithGoogle: (mode?: 'login' | 'register') => Promise<void>;
   refreshUser: () => Promise<void>;
   continueAsGuest: () => Promise<void>;
@@ -160,13 +162,24 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
     notifyAuthReady();
   };
 
-  const logout = async () => {
-    await logoutService();
+  const endSession = () => {
     removeStoredToken();
     removeStoredUser();
     void clearPersistedQueryCache();
     setToken(null);
     setUser(null);
+  };
+
+  const logout = async () => {
+    await logoutService();
+    endSession();
+  };
+
+  // Throws if the server refuses, leaving the session as it was.
+  const deleteAccount = async () => {
+    await deleteAccountService();
+    void clearOfflineData();
+    endSession();
   };
 
   const loginWithGoogle = async (mode: 'login' | 'register' = 'register') => {
@@ -207,6 +220,7 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
     login,
     register,
     logout,
+    deleteAccount,
     loginWithGoogle,
     refreshUser,
     continueAsGuest,

@@ -25,6 +25,9 @@ const named = <T extends Record<string, React.ComponentType>>(
 const LoginPage = named(() => import('./pages/LoginPage'), 'LoginPage');
 const FaqPage = named(() => import('./pages/FaqPage'), 'FaqPage');
 const DamageCalculatorPage = named(() => import('./pages/DamageCalculatorPage'), 'DamageCalculatorPage');
+const PrivacyPage = named(() => import('./pages/LegalPage'), 'PrivacyPage');
+const SupportPage = named(() => import('./pages/LegalPage'), 'SupportPage');
+const DeleteAccountPage = named(() => import('./pages/DeleteAccountPage'), 'DeleteAccountPage');
 const NotFoundPage = named(() => import('./pages/NotFoundPage'), 'NotFoundPage');
 
 // Authenticated app pages
@@ -183,6 +186,10 @@ function App() {
       <Route path="/guides/run-and-bun" element={<RunAndBunGuidePage />} />
       <Route path="/guides/blaze-black-2-volt-white-2-redux" element={<BB2VW2ReduxGuidePage />} />
       <Route path="/info" element={<><InfoPage /><AppFooter /></>} />
+
+      <Route path="/privacy" element={<><PrivacyPage /><AppFooter /></>} />
+      <Route path="/support" element={<><SupportPage /><AppFooter /></>} />
+      <Route path="/delete-account" element={<><DeleteAccountPage /><AppFooter /></>} />
 
       {/* Public tool - always show navbar */}
       <Route path="/damage-calculator" element={<><NavBar /><DamageCalculatorPage /><AppFooter /></>} />

@@ -8,6 +8,9 @@ Allow: /damage-calculator
 Allow: /faq
 Allow: /login
 Allow: /info
+Allow: /privacy
+Allow: /support
+Allow: /delete-account
 Allow: /guides
 Allow: /guides/
 

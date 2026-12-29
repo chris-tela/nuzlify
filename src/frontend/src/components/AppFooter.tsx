@@ -37,6 +37,12 @@ export function AppFooter() {
       >
         FAQ
       </Link>
+      {[['/privacy', 'Privacy'], ['/support', 'Support'], ['/delete-account', 'Delete account']].map(([to, label]) => (
+        <span key={to}>
+          <span style={{ margin: '0 6px' }}>·</span>
+          <Link className="app-footer-social" to={to}>{label}</Link>
+        </span>
+      ))}
       <span style={{ margin: '0 6px' }}>·</span>
       <a className="app-footer-social" href={DISCORD_INVITE_URL} target="_blank" rel="noopener noreferrer">
         <DiscordIcon size={12} />

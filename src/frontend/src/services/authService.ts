@@ -57,6 +57,11 @@ export const logout = async (): Promise<void> => {
   }
 };
 
+/** Permanently delete the signed-in account and all of its data. */
+export const deleteAccount = async (): Promise<void> => {
+  await apiHelpers.delete('/api/users/me');
+};
+
 export const getGoogleLoginUrl = async (mode: 'login' | 'register' = 'register'): Promise<string> => {
   try {
     const response = await apiHelpers.get<GoogleLoginResponse>(`/api/auth/google/login?mode=${mode}`);

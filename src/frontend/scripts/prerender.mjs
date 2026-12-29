@@ -10,7 +10,24 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 
+const legal = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/legal.json'), 'utf8'));
+const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const legalRoute = (routePath, text) => ({
+  path: routePath,
+  title: `${text.title} | Nuzlify`,
+  description: text.intro,
+  canonical: `https://nuzlify.com${routePath}`,
+  ogType: 'website',
+  jsonLd: null,
+  staticContent: `<h1>${escapeHtml(text.title)}</h1>${text.updated ? `<p>Last updated ${text.updated}</p>` : ''}<p>${escapeHtml(text.intro)}</p>${text.sections
+    .map((s) => `<h2>${escapeHtml(s.heading)}</h2><ul>${s.items.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>`)
+    .join('')}`,
+});
+
 const routes = [
+  legalRoute('/privacy', legal.privacy),
+  legalRoute('/support', legal.support),
+  legalRoute('/delete-account', legal.deletion),
   {
     path: '/login',
     title: 'Log In | Nuzlify',

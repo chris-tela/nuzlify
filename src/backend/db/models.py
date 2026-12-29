@@ -136,15 +136,22 @@ class User(Base):
     username = Column(String, nullable=False, unique=True)
     hashed_password = Column(String, nullable=True)  # Nullable for OAuth users
     email = Column(String, nullable=True, unique=True)  # For OAuth users
-    oauth_provider = Column(String, nullable=True)  # e.g., "google"
+    oauth_provider = Column(String, nullable=True)  # "google" or "apple"
     oauth_provider_id = Column(String, nullable=True)  # OAuth provider's user ID
     is_guest = Column(Boolean, nullable=False, server_default="false")
     # Null for accounts older than the column: their signup date was never recorded.
     created_at = Column(TIMESTAMP(timezone=True), nullable=True, server_default=func.now())
     upgraded_at = Column(TIMESTAMP(timezone=True), nullable=True)  # when a guest registered
 
+    # Encrypted (api/apple.py). Kept only so deleting the account can revoke it with Apple.
+    apple_refresh_token = Column(Text, nullable=True)
+
     # A user can have many game files
     game_files = relationship("GameFiles", back_populates="user")
+
+    @property
+    def has_password(self) -> bool:
+        return self.hashed_password is not None
 
 
 class UserActivityDay(Base):

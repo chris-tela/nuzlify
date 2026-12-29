@@ -33,6 +33,8 @@ jobs:
       DATABASE_PASSWORD: postgres
       DATABASE_NAME: nuzlocketracker
       SECRET_KEY: ci-only-not-a-secret
+      # Lets the tests that need real tables make their own throwaway database.
+      NUZLIFY_TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

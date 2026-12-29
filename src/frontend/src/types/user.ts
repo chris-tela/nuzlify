@@ -7,6 +7,7 @@ export interface User {
   oauth_provider?: string | null;
   oauth_provider_id?: string | null;
   is_guest: boolean;
+  has_password?: boolean;
   created_at?: string | null; // ISO datetime from backend
 }
 

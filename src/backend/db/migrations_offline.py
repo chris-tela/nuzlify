@@ -47,6 +47,8 @@ DDL = [
     "ALTER TABLE game_files ALTER COLUMN created_at SET DEFAULT now()",
     # create_all() makes the table; no policies, so only the backend can read it.
     "ALTER TABLE user_activity_days ENABLE ROW LEVEL SECURITY",
+    # Sign in with Apple (api/apple.py)
+    'ALTER TABLE "user" ADD COLUMN IF NOT EXISTS apple_refresh_token TEXT',
 ]
 
 if __name__ == "__main__":

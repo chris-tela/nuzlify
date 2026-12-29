@@ -1,0 +1,67 @@
+{
+  "supportEmail": "telachris13@gmail.com",
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "December 28, 2026",
+    "intro": "Nuzlify is a free, unofficial fan-made Nuzlocke tracker. This policy covers nuzlify.com and the Nuzlify mobile apps.",
+    "sections": [
+      { "heading": "What we store", "items": [
+        "Your account: a username, and a password if you set one (stored only as a secure hash). Guests get a generated username.",
+        "If you sign in with Google or Apple: your account ID with them and, if they share one, your email address. Apple lets you hide your real address. If you create an account with a name from Google or Apple, it may be used to make your username.",
+        "What you track: runs, Pokemon, nicknames, routes, badges and notes.",
+        "Dates: when your account and runs were created, when a run was last opened, and which days you used Nuzlify. We use these to count active users."
+      ] },
+      { "heading": "Save files", "items": [
+        "When you import a save file, our server reads it to fill in your run. The file itself is not kept. The details you import, such as your team, badges and the game's trainer ID numbers, are saved to your run."
+      ] },
+      { "heading": "On your device", "items": [
+        "Your sign-in, settings and a copy of your current run are kept on your device so Nuzlify works offline."
+      ] },
+      { "heading": "Analytics and logs", "items": [
+        "The website uses Vercel Web Analytics and Speed Insights to measure visits and page speed.",
+        "Our servers and hosting providers keep technical logs, which can include IP addresses, to run the service and prevent abuse."
+      ] },
+      { "heading": "Who handles your data", "items": [
+        "Vercel, Railway and Supabase host Nuzlify and process data for us. Google and Apple are involved only if you sign in with them.",
+        "We do not sell your data, show ads, or track you across other apps and websites."
+      ] },
+      { "heading": "Deleting your data", "items": [
+        "You can delete your account at any time at nuzlify.com/delete-account or in the mobile app. This permanently removes your account, runs, Pokemon, notes and activity dates from our live database. Copies in backups and logs are removed as those expire.",
+        "Otherwise we keep your data for as long as your account exists."
+      ] },
+      { "heading": "Children", "items": [
+        "Nuzlify is not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+      ] },
+      { "heading": "Changes and questions", "items": [
+        "If this policy changes, we will update this page and its date. To ask a question, or to request a copy or correction of your data, use the contact options on nuzlify.com/support."
+      ] }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "intro": "Need help with Nuzlify, or found a bug? Here is how to reach us.",
+    "sections": [
+      { "heading": "Before you write", "items": [
+        "Signed out and can't get back in? Use the same sign-in method you started with: username, Google or Apple.",
+        "Guest runs belong to one device. Create an account from that device to keep them.",
+        "Save file won't import? Tell us the game and the emulator you use."
+      ] }
+    ]
+  },
+  "deletion": {
+    "title": "Delete your Nuzlify account",
+    "intro": "Deleting your account is permanent and happens right away. It works for guest accounts too.",
+    "sections": [
+      { "heading": "What is deleted", "items": [
+        "Your username, password, email address and Google or Apple sign-in details.",
+        "Every run, with its Pokemon, routes, badges and notes.",
+        "The record of which days you used Nuzlify."
+      ] },
+      { "heading": "How to delete it", "items": [
+        "On this website: sign in, come back to this page and confirm below.",
+        "In the mobile app: open More, then Account, then Delete account.",
+        "If you can't sign in, contact us through nuzlify.com/support."
+      ] }
+    ]
+  }
+}

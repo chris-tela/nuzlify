@@ -273,6 +273,7 @@ Settings are read from `.env` in the repository root (copy
 | `ENVIRONMENT` | `development` | `production` turns on production checks (`SECRET_KEY` becomes required) |
 | `SECRET_KEY` | | Signs login tokens. Generate one with `python -c "import secrets; print(secrets.token_hex(32))"` |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | | Google sign-in. Optional: guest accounts and username login work without it |
+| `APPLE_CLIENT_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` | | Sign in with Apple for the iOS app: the bundle ID, and the team, key ID and `.p8` contents from Apple. Optional |
 | `FRONTEND_URL` | `http://localhost:5173` | Allowed origin for CORS, and where sign-in redirects back to |
 | `DATA_RATE_LIMIT` | off | Rate limit for the public data endpoints, such as `60/minute` (see below) |
 | `TRUST_PROXY_HEADERS` | off | `1` makes rate limits use `X-Forwarded-For`. Only behind a proxy you trust |
@@ -324,8 +325,8 @@ responses. The main groups:
 
 | Prefix | What it covers |
 |---|---|
-| `/api/auth` | Sign up, log in, guest accounts, Google sign-in |
-| `/api/users` | The signed-in user |
+| `/api/auth` | Sign up, log in, guest accounts, Google and Apple sign-in |
+| `/api/users` | The signed-in user: profile, password, deleting the account |
 | `/api/game-files` | Runs: create, update, delete; team, routes, gyms and trainers for a run; save file import |
 | `/api/versions` | Supported games and their walkthrough order |
 | `/api/routes` | Wild encounters by route |
