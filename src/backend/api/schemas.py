@@ -141,6 +141,7 @@ class PokemonUpdate(BaseModel):
     status: Optional[Status] = None
     nature: Optional[Nature] = None
     ability: Optional[str] = None
+    gender: Optional[str] = None
     moves: Optional[List[str]] = None
     held_item: Optional[str] = None
 

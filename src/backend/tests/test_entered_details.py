@@ -85,6 +85,19 @@ def test_every_screens_spelling_of_gender_is_understood(game, sent, stored):
     assert add(game, gender=sent)["gender"] == stored
 
 
+def test_gender_can_be_edited(game):
+    mon = add(game)
+
+    def edit(**change):
+        response = game.client.put(f"/game-files/1/pokemon/{mon['id']}/update", json=change)
+        assert response.status_code == 200, response.text
+        return response.json()["gender"]
+
+    assert edit(gender="f") == "f"
+    assert edit(level=51) == "f"  # left out: unchanged
+    assert edit(gender=None) is None
+
+
 def test_evs_that_fit_are_worked_out(game):
     evs = {"hp": 4, "attack": 0, "defense": 0, "special_attack": 252, "special_defense": 0, "speed": 252}
     observed = {stat: _calculate_stat(base, 31, 50, is_hp=stat == "hp", ev=evs[stat]) for stat, base in BASES.items()}

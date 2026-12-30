@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useCalculateEVs, useSaveEVs } from '../hooks/useEVCalculator';
+import { getErrorDetail } from '../utils/errorHandler';
 import type { Pokemon, EVData, IVData } from '../types/pokemon';
 import { normalizeEVs, normalizeIVs } from '../utils/ivEvFormat';
 
@@ -109,6 +110,7 @@ export default function EVCalculatorTab({ pokemon, gameFileId, system, onClose }
       }
       ivNums[stat] = ivVal;
     }
+    setCalcResults(null);
     calcMutation.mutate(
       { observed_stats: observed, ivs: ivNums },
       {
@@ -232,7 +234,7 @@ export default function EVCalculatorTab({ pokemon, gameFileId, system, onClose }
         </div>
         {saveMutation.isSuccess && !inputError && <p className="iv-success">{label} saved!</p>}
         {inputError && <p className="iv-error">{inputError}</p>}
-        {calcMutation.isError && <p className="iv-error">Calculation failed. Check your inputs.</p>}
+        {calcMutation.isError && <p className="iv-error" role="alert">{getErrorDetail(calcMutation.error) ?? 'Calculation failed. Check your inputs.'}</p>}
       </div>
     );
   }

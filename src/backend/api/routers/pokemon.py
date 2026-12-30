@@ -33,6 +33,12 @@ _STAT_NAMES = {
     "special_attack": "Sp. Atk", "special_defense": "Sp. Def", "speed": "Speed",
 }
 
+
+def _stored_gender(sent):
+    """"m", "f" or None. Screens send "m", "male" or "Male"."""
+    return {"m": "m", "male": "m", "f": "f", "female": "f"}.get((sent or "").strip().lower())
+
+
 ### Pokemon Management API
 
 
@@ -172,8 +178,7 @@ def add_pokemon(game_file_id: int, pokemon: PokemonCreate, db: Session):
     # Resolve generation-correct types
     resolved_types = _resolve_types_for_generation(pokemon_data, game_file_id, db)
 
-    # Screens send "m", "male" or "Male".
-    pokemon.gender = {"m": "m", "male": "m", "f": "f", "female": "f"}.get((pokemon.gender or "").strip().lower())
+    pokemon.gender = _stored_gender(pokemon.gender)
 
     party_pokemon = db.query(models.OwnedPokemon).filter(models.OwnedPokemon.game_file_id == game_file_id, models.OwnedPokemon.status == models.Status.PARTY).all()
 
@@ -250,6 +255,9 @@ def update_pokemon(id: int, game_file_id: int,
 
     if 'ability' in fields_set:
         pokemon.ability = str(pokemon_update.ability) if pokemon_update.ability else None  # type: ignore
+
+    if 'gender' in fields_set:
+        pokemon.gender = _stored_gender(pokemon_update.gender)  # type: ignore
 
     if 'moves' in fields_set:
         pokemon.moves = pokemon_update.moves  # type: ignore
