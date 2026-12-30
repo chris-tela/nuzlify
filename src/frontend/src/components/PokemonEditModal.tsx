@@ -49,6 +49,7 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
   const [status, setStatus] = useState<StatusValue | ''>((pokemon.status as StatusValue) || Status.PARTY);
   const [nature, setNature] = useState<NatureValue | ''>((pokemon.nature as NatureValue) || '');
   const [ability, setAbility] = useState(pokemon.ability || '');
+  const [gender, setGender] = useState(pokemon.gender || '');
   const [moves, setMoves] = useState<string[]>([...(pokemon.moves ?? []), '', '', '', ''].slice(0, 4));
   const [heldItem, setHeldItem] = useState(pokemon.held_item || '');
   const [error, setError] = useState<string | null>(null);
@@ -79,6 +80,7 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
           status: status || null,
           nature: nature || null,
           ability: ability.trim() || null,
+          gender: gender || null,
           moves: picked.length > 0 ? picked : null,
           held_item: heldItem.trim() || null,
         },
@@ -155,6 +157,16 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
                 )}
               </Field>
               </>)}
+              {generation >= 2 && (
+              <Field id="edit-gender" title="Gender">
+                <select id="edit-gender" className="input" value={gender}
+                  onChange={(e) => setGender(e.target.value)} style={{ width: '100%' }}>
+                  <option value="">None</option>
+                  <option value="m">Male</option>
+                  <option value="f">Female</option>
+                </select>
+              </Field>
+              )}
               <Field title="Held Item">
                 <ItemSearchInput value={heldItem} onChange={setHeldItem} placeholder="Search item..." />
               </Field>

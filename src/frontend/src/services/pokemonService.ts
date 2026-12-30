@@ -20,6 +20,7 @@ export interface PokemonUpdate {
   status?: StatusValue | string | null;
   nature?: string | null;
   ability?: string | null;
+  gender?: string | null;
   moves?: string[] | null;
   held_item?: string | null;
 }
