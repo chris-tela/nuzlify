@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './crystalData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/crystal';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 const coverArt = '/images/games/crystal.webp';
@@ -16,7 +18,7 @@ export function CrystalGuidePage() {
   usePageMeta({
     title: 'Pokemon Crystal Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Crystal. Gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key advice for your Gen 2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Crystal. Guaranteed encounters, gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key encounter advice for your Gen 2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/crystal',
     ogImage: 'https://nuzlify.com/images/games/crystal.webp',
     jsonLd: [
@@ -24,9 +26,9 @@ export function CrystalGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Crystal Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Crystal with gym leader teams, strategies, Eusine battle, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Crystal with guaranteed encounters, gym leader teams, strategies, Eusine battle, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -196,6 +198,8 @@ export function CrystalGuidePage() {
         <Tip>
           <strong>Move tutor:</strong> After you enter the Hall of Fame, Bill's father outside the Goldenrod Game Corner teaches Flamethrower, Thunderbolt and Ice Beam for 4,000 coins each, on Wednesdays and Saturdays. Ice Punch, ThunderPunch and Fire Punch are TMs sold in the Goldenrod Department Store. All six moves are special in Gen 2.
         </Tip>
+
+        <GuaranteedEncounters data={guaranteed} slug="crystal" />
 
         <SectionHeading id="gym-1" title="Gym 1: Falkner" badge="Zephyr Badge" />
         <Paragraph>

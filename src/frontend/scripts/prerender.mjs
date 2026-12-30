@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { applyRouteMeta } from './prerender-html.mjs';
 import { buildMapRoutes, loadSnapshots, writeRoutePages } from './prerender-maps.mjs';
 import { homeRoute, writeAgentFiles } from './prerender-agents.mjs';
-import { enrichGuideArticle, renderGuides } from './prerender-guides.mjs';
+import { addGuideEncounters, enrichGuideArticle, renderGuides } from './prerender-guides.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -28,7 +28,7 @@ const routes = [
     path: '/faq',
     title: 'Nuzlocke FAQ - Common Questions About Nuzlocke Runs | Nuzlify',
     description:
-      'Answers to common Nuzlocke questions. Learn what a Nuzlocke challenge is, which Pokemon games are supported, how to import save files, and how to track your Nuzlocke run.',
+      'Answers to common Nuzlocke questions. Learn what a Nuzlocke challenge is, how the dupes clause and guaranteed encounters work, which Pokemon games are supported, and how to import save files.',
     canonical: 'https://nuzlify.com/faq',
     ogType: 'website',
     jsonLd: {
@@ -41,6 +41,22 @@ const routes = [
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'A Nuzlocke is a self-imposed challenge run for Pokemon games. The core rules are simple: any Pokemon that faints is considered dead and must be released or boxed, and you can only catch the first Pokemon you encounter on each route.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the dupes clause?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The dupes clause is an optional rule: if the first Pokemon you meet on a route belongs to an evolution line you already caught, it doesn’t count, and you keep looking until you meet something new.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is a guaranteed encounter in a Nuzlocke?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A guaranteed encounter is a Pokemon you are certain to get on a route. Either it is the only Pokemon your method can find there, or the dupes clause rules out everything else because you already own it. For example, if a place only has Magikarp and Dratini and you own Magikarp, your encounter there has to be Dratini. Every Nuzlify guide lists the guaranteed encounters for its game and what to catch first.',
           },
         },
         {
@@ -89,6 +105,10 @@ const routes = [
       <h1>Nuzlocke FAQ</h1>
       <h2>What is a Nuzlocke?</h2>
       <p>A Nuzlocke is a self-imposed challenge run for Pokemon games. The core rules: any Pokemon that faints is dead, and you can only catch the first Pokemon on each route.</p>
+      <h2>What is the dupes clause?</h2>
+      <p>The dupes clause is an optional rule: if the first Pokemon you meet on a route belongs to an evolution line you already caught, it doesn’t count, and you keep looking until you meet something new.</p>
+      <h2>What is a guaranteed encounter in a Nuzlocke?</h2>
+      <p>A guaranteed encounter is a Pokemon you are certain to get on a route. Either it is the only Pokemon your method can find there, or the dupes clause rules out everything else because you already own it. For example, if a place only has Magikarp and Dratini and you own Magikarp, your encounter there has to be Dratini. Every <a href="/guides">Nuzlify guide</a> lists the guaranteed encounters for its game and what to catch first.</p>
       <h2>Which games are supported?</h2>
       <p>Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, and Pokemon Unbound.</p>
       <h2>How do I import my save file?</h2>
@@ -149,7 +169,7 @@ const routes = [
     path: '/guides',
     title: 'Nuzlocke Guides | Nuzlify',
     description:
-      'Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.',
+      'Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.',
     canonical: 'https://nuzlify.com/guides',
     ogType: 'website',
     jsonLd: [
@@ -157,7 +177,7 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
         name: 'Nuzlocke Guides',
-        description: 'Complete Nuzlocke guides for every mainline Pokemon game.',
+        description: 'Complete Nuzlocke guides for every mainline Pokemon game, with guaranteed encounters, key encounters and boss teams.',
         publisher: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -196,7 +216,7 @@ const routes = [
     ],
     staticContent: `
       <h1>Nuzlocke Guides</h1>
-      <p>Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.</p>
+      <p>Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.</p>
       <ul>
         <li><a href="/guides/red-blue">Pokemon Red &amp; Blue</a></li>
         <li><a href="/guides/yellow">Pokemon Yellow</a></li>
@@ -227,7 +247,7 @@ const routes = [
     path: '/guides/red-blue',
     title: 'Pokemon Red & Blue Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Red and Blue. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Red and Blue. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/red-blue',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/red.webp',
@@ -236,9 +256,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Red & Blue Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Red and Blue with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Red and Blue with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -254,13 +274,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Red &amp; Blue Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Red and Blue. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Red and Blue. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/yellow',
     title: 'Pokemon Yellow Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Yellow. Gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Yellow. Guaranteed encounters, gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/yellow',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/yellow.webp',
@@ -269,9 +289,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Yellow Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Yellow with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Yellow with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -287,13 +307,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Yellow Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Yellow. Gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Yellow. Guaranteed encounters, gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/gold-silver',
     title: 'Pokemon Gold & Silver Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Gold & Silver. All 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Gold & Silver. Guaranteed encounters, all 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/gold-silver',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/gold.webp',
@@ -302,9 +322,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Gold & Silver Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Gold & Silver with all 16 gym leaders, Elite Four, Champion Lance, and Pkmn Trainer Red strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Gold & Silver with guaranteed encounters, all 16 gym leaders, Elite Four, Champion Lance, and Pkmn Trainer Red strategies.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -320,13 +340,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Gold &amp; Silver Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Gold and Silver. All 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Gold and Silver. Guaranteed encounters, all 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/crystal',
     title: 'Pokemon Crystal Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Crystal. Gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key advice for your Gen 2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Crystal. Guaranteed encounters, gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key encounter advice for your Gen 2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/crystal',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/crystal.webp',
@@ -335,9 +355,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Crystal Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Crystal with gym leader teams, strategies, Eusine battle, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Crystal with guaranteed encounters, gym leader teams, strategies, Eusine battle, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -353,13 +373,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Crystal Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Crystal. Gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key advice for your Gen 2 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Crystal. Guaranteed encounters, gym leader teams, Elite Four strategies, Eusine battle, Suicune encounter, and key encounter advice for your Gen 2 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/ruby-sapphire',
     title: 'Pokemon Ruby & Sapphire Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Ruby & Sapphire. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Hoenn Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Ruby & Sapphire. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Hoenn Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/ruby-sapphire',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/ruby.webp',
@@ -368,9 +388,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Ruby & Sapphire Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Ruby & Sapphire with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Ruby & Sapphire with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -386,13 +406,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Ruby &amp; Sapphire Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Ruby and Sapphire. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Hoenn Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Ruby and Sapphire. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Hoenn Nuzlocke run.</p>`,
   },
   {
     path: '/guides/emerald',
     title: 'Pokemon Emerald Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Emerald. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Emerald. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/emerald',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/emerald.webp',
@@ -401,9 +421,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Emerald Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Emerald with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Emerald with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -419,13 +439,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Emerald Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Emerald. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Emerald. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/firered-leafgreen',
     title: 'Pokemon FireRed & LeafGreen Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen. Gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen. Guaranteed encounters, gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/firered-leafgreen',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/firered.webp',
@@ -434,9 +454,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon FireRed & LeafGreen Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -452,13 +472,13 @@ const routes = [
     ],
     staticContent: `
       <h1>FireRed &amp; LeafGreen Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon FireRed and LeafGreen. Gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon FireRed and LeafGreen. Guaranteed encounters, gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.</p>`,
   },
   {
     path: '/guides/diamond-pearl',
     title: 'Pokemon Diamond & Pearl Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Diamond & Pearl. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Diamond & Pearl. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/diamond-pearl',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/diamond.webp',
@@ -467,9 +487,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Diamond & Pearl Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Diamond & Pearl with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Diamond & Pearl with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -485,13 +505,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Diamond &amp; Pearl Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Diamond and Pearl. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Diamond and Pearl. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.</p>`,
   },
   {
     path: '/guides/platinum',
     title: 'Pokemon Platinum Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Platinum. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Platinum. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/platinum',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/platinum.webp',
@@ -500,9 +520,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Platinum Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Platinum with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Platinum with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -518,13 +538,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Platinum Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Platinum. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Platinum. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.</p>`,
   },
   {
     path: '/guides/heartgold-soulsilver',
     title: 'Pokemon HeartGold & SoulSilver Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver. Gym leader teams, Elite Four strategies, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver. Guaranteed encounters, gym leader teams, Elite Four strategies, key encounters, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/heartgold-soulsilver',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/heartgold.webp',
@@ -533,9 +553,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon HeartGold & SoulSilver Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -551,13 +571,13 @@ const routes = [
     ],
     staticContent: `
       <h1>HeartGold &amp; SoulSilver Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon HeartGold and SoulSilver. Gym leader teams, Elite Four strategies, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon HeartGold and SoulSilver. Guaranteed encounters, gym leader teams, Elite Four strategies, key encounters, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.</p>`,
   },
   {
     path: '/guides/black-white',
     title: 'Pokemon Black & White Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Black & White. Gym leader teams, N & Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Black & White. Guaranteed encounters, gym leader teams, N & Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/black-white',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/black.webp',
@@ -566,9 +586,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Black & White Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Black & White with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Black & White with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -584,13 +604,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Black &amp; White Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Black and White. Gym leader teams, N and Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Black and White. Guaranteed encounters, gym leader teams, N and Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.</p>`,
   },
   {
     path: '/guides/black-2-white-2',
     title: 'Pokemon Black 2 & White 2 Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Black 2 and White 2. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Black 2 and White 2. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/black-2-white-2',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/black2.webp',
@@ -599,9 +619,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Black 2 & White 2 Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Black 2 and White 2 with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Black 2 and White 2 with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-26',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -617,13 +637,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Black 2 &amp; White 2 Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Black 2 and White 2. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Black 2 and White 2. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.</p>`,
   },
   {
     path: '/guides/x-y',
     title: 'Pokemon X & Y Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon X & Y. Gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and encounter advice for your Gen 6 Kalos Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon X & Y. Guaranteed encounters, gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and key encounter advice for your Gen 6 Kalos Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/x-y',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/x.webp',
@@ -632,9 +652,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon X & Y Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon X & Y with gym leader teams, Mega Evolution strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon X & Y with guaranteed encounters, gym leader teams, Mega Evolution strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -650,13 +670,13 @@ const routes = [
     ],
     staticContent: `
       <h1>X &amp; Y Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon X and Y. Gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and encounter advice for your Gen 6 Kalos Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon X and Y. Guaranteed encounters, gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and key encounter advice for your Gen 6 Kalos Nuzlocke run.</p>`,
   },
   {
     path: '/guides/omega-ruby-alpha-sapphire',
     title: 'Pokemon Omega Ruby & Alpha Sapphire Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire. Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key advice for your Gen 6 Hoenn remake Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire. Guaranteed encounters, Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key encounter advice for your Gen 6 Hoenn remake Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/omega-ruby-alpha-sapphire',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/omega-ruby.webp',
@@ -665,9 +685,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Omega Ruby & Alpha Sapphire Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire with gym leader teams, Mega Evolution strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire with guaranteed encounters, gym leader teams, Mega Evolution strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -683,13 +703,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Omega Ruby &amp; Alpha Sapphire Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Omega Ruby and Alpha Sapphire. Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key advice for your Gen 6 Hoenn remake Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Omega Ruby and Alpha Sapphire. Guaranteed encounters, Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key encounter advice for your Gen 6 Hoenn remake Nuzlocke run.</p>`,
   },
   {
     path: '/guides/sun-moon',
     title: 'Pokemon Sun & Moon Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Sun & Moon. Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Sun & Moon. Guaranteed encounters, Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/sun-moon',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/sun.webp',
@@ -698,9 +718,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Sun & Moon Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Sun & Moon with Totem Pokemon strategies, Island Kahuna teams, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Sun & Moon with guaranteed encounters, Totem Pokemon strategies, Island Kahuna teams, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -716,13 +736,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Sun &amp; Moon Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Sun and Moon. Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Sun and Moon. Guaranteed encounters, Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.</p>`,
   },
   {
     path: '/guides/ultra-sun-ultra-moon',
     title: 'Pokemon Ultra Sun & Ultra Moon Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon. Trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon. Guaranteed encounters, trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/ultra-sun-ultra-moon',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/ultra-sun.webp',
@@ -731,9 +751,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Ultra Sun & Ultra Moon Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon with trial strategies, Ultra Necrozma tips, and encounter advice.',
+        description: 'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon with guaranteed encounters, trial strategies, Ultra Necrozma tips, and encounter advice.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -749,13 +769,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Ultra Sun &amp; Ultra Moon Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Ultra Sun and Ultra Moon. Trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Ultra Sun and Ultra Moon. Guaranteed encounters, trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.</p>`,
   },
   {
     path: '/guides/brilliant-diamond-shining-pearl',
     title: 'Pokemon Brilliant Diamond & Shining Pearl Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl. Gym leader teams, Elite Four strategies, Grand Underground tips, starter analysis, and key encounter advice for your BDSP Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl. Guaranteed encounters, gym leader teams, Elite Four strategies, Grand Underground tips, starter analysis, and key encounter advice for your BDSP Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/brilliant-diamond-shining-pearl',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/brilliant-diamond.webp',
@@ -764,9 +784,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Brilliant Diamond & Shining Pearl Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-30',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -782,13 +802,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Brilliant Diamond &amp; Shining Pearl Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Brilliant Diamond and Shining Pearl. Gym leader teams, Elite Four strategies, Grand Underground tips, starter analysis, and key encounter advice for your BDSP Sinnoh Nuzlocke run.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Brilliant Diamond and Shining Pearl. Guaranteed encounters, gym leader teams, Elite Four strategies, Grand Underground tips, starter analysis, and key encounter advice for your BDSP Sinnoh Nuzlocke run.</p>`,
   },
   {
     path: '/guides/unbound',
     title: 'Pokemon Unbound Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Unbound. Gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.',
+      'Complete Nuzlocke guide for Pokemon Unbound. Guaranteed encounters, gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.',
     canonical: 'https://nuzlify.com/guides/unbound',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/unbound.webp',
@@ -797,9 +817,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Unbound Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Unbound with gym leader teams, difficulty breakdowns, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Unbound with guaranteed encounters, gym leader teams, difficulty breakdowns, and strategies.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -815,13 +835,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Unbound Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Unbound. Gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Unbound. Guaranteed encounters, gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.</p>`,
   },
   {
     path: '/guides/heart-and-soul',
     title: 'Pokemon Heart & Soul Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Heart & Soul, the HeartGold and SoulSilver remake on GBA. All 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.',
+      'Complete Nuzlocke guide for Pokemon Heart & Soul, the HeartGold and SoulSilver remake on GBA. Guaranteed encounters, all 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.',
     canonical: 'https://nuzlify.com/guides/heart-and-soul',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/heart-and-soul.webp',
@@ -830,9 +850,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Heart & Soul Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Heart & Soul with gym leader teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Heart & Soul with guaranteed encounters, gym leader teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -848,13 +868,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Heart &amp; Soul Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Heart &amp; Soul, the HeartGold and SoulSilver remake on GBA. All 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Heart &amp; Soul, the HeartGold and SoulSilver remake on GBA. Guaranteed encounters, all 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.</p>`,
   },
   {
     path: '/guides/renegade-platinum',
     title: 'Pokemon Renegade Platinum Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Renegade Platinum. Full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.',
+      'Complete Nuzlocke guide for Pokemon Renegade Platinum. Guaranteed encounters, full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.',
     canonical: 'https://nuzlify.com/guides/renegade-platinum',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/renegade-platinum.webp',
@@ -863,9 +883,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Renegade Platinum Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Renegade Platinum with gym leader teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Renegade Platinum with guaranteed encounters, gym leader teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -881,13 +901,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Renegade Platinum Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Renegade Platinum. Full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Renegade Platinum. Guaranteed encounters, full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.</p>`,
   },
   {
     path: '/guides/emerald-kaizo',
     title: 'Pokemon Emerald Kaizo Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Emerald Kaizo. Every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.',
+      'Complete Nuzlocke guide for Pokemon Emerald Kaizo. Guaranteed encounters, every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.',
     canonical: 'https://nuzlify.com/guides/emerald-kaizo',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/emerald-kaizo.webp',
@@ -896,9 +916,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Emerald Kaizo Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Emerald Kaizo with boss teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Emerald Kaizo with guaranteed encounters, boss teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -914,13 +934,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Emerald Kaizo Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Emerald Kaizo. Every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Emerald Kaizo. Guaranteed encounters, every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.</p>`,
   },
   {
     path: '/guides/run-and-bun',
     title: 'Pokemon Run & Bun Nuzlocke Guide & Tracker | Nuzlify',
     description:
-      'Complete Nuzlocke guide and tracker for Pokemon Run & Bun. Every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, and starter analysis, plus a free Nuzlocke tracker with route encounters, trainer teams and a damage calculator.',
+      'Complete Nuzlocke guide and tracker for Pokemon Run & Bun. Guaranteed encounters, every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, key encounters, and starter analysis, plus a free Nuzlocke tracker with route encounters, trainer teams and a damage calculator.',
     canonical: 'https://nuzlify.com/guides/run-and-bun',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/run-and-bun.webp',
@@ -929,9 +949,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Run & Bun Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Run & Bun with boss teams, official level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Run & Bun with guaranteed encounters, boss teams, official level caps, and strategies.',
         datePublished: '2026-12-05',
-        dateModified: '2026-12-05',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -947,13 +967,13 @@ const routes = [
     ],
     staticContent: `
       <h1>Run &amp; Bun Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide and tracker for Pokemon Run &amp; Bun. Every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, and starter analysis. <a href="/login">Track your Run &amp; Bun Nuzlocke on Nuzlify</a>.</p>`,
+      <p>Complete Nuzlocke guide and tracker for Pokemon Run &amp; Bun. Guaranteed encounters, every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, key encounters, and starter analysis. <a href="/login">Track your Run &amp; Bun Nuzlocke on Nuzlify</a>.</p>`,
   },
   {
     path: '/guides/blaze-black-2-volt-white-2-redux',
     title: 'Pokemon Blaze Black 2 & Volt White 2 Redux Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.',
+      'Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Guaranteed encounters, gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.',
     canonical: 'https://nuzlify.com/guides/blaze-black-2-volt-white-2-redux',
     ogType: 'article',
     ogImage: 'https://nuzlify.com/images/games/blaze-black-2-redux.webp',
@@ -962,9 +982,9 @@ const routes = [
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Blaze Black 2 & Volt White 2 Redux Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Blaze Black 2 and Volt White 2 Redux with gym leader teams per difficulty, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Blaze Black 2 and Volt White 2 Redux with guaranteed encounters, gym leader teams per difficulty, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
         publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
       },
@@ -980,7 +1000,7 @@ const routes = [
     ],
     staticContent: `
       <h1>Blaze Black 2 &amp; Volt White 2 Redux Nuzlocke Guide</h1>
-      <p>Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.</p>`,
+      <p>Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Guaranteed encounters, gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.</p>`,
   },
 ];
 
@@ -992,8 +1012,10 @@ async function prerender() {
   const guideHtml = await renderGuides(ROOT, path.join(ROOT, 'dist-ssr'));
   for (const route of routes) {
     if (guideHtml.has(route.path)) {
-      route.staticContent = guideHtml.get(route.path);
+      const { html, facts } = guideHtml.get(route.path);
+      route.staticContent = html;
       enrichGuideArticle(route);
+      if (facts) addGuideEncounters(route, facts);
     }
   }
 

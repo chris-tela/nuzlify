@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './smData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/sun-moon';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function SMGuidePage() {
   usePageMeta({
     title: 'Pokemon Sun & Moon Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Sun & Moon. Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Sun & Moon. Guaranteed encounters, Island Trial strategies, Totem Pokemon counters, Kahuna teams, Elite Four tips, Z-Move advice, and key encounters for your Gen 7 Alola Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/sun-moon',
     ogImage: 'https://nuzlify.com/images/games/sun.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function SMGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Sun & Moon Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Sun & Moon with Totem Pokemon strategies, Island Kahuna teams, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Sun & Moon with guaranteed encounters, Totem Pokemon strategies, Island Kahuna teams, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -201,6 +203,8 @@ export function SMGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="sun-moon" />
 
         <SectionHeading id="trial-1" title="Trial 1: Ilima, Normal Trial" />
         <Paragraph>

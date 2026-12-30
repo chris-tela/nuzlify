@@ -8,6 +8,7 @@ export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'versions', title: 'Complete vs Classic' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'gym-1', title: 'Gym 1: Roark (Rock)', badge: 'Coal Badge' },
   { id: 'gym-2', title: 'Gym 2: Gardenia (Grass)', badge: 'Forest Badge' },
   { id: 'gym-3', title: 'Gym 3: Fantina (Ghost)', badge: 'Relic Badge' },

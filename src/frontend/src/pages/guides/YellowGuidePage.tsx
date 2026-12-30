@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './yellowData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/yellow';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 const coverArt = '/images/games/yellow.webp';
@@ -16,7 +18,7 @@ export function YellowGuidePage() {
   usePageMeta({
     title: 'Pokemon Yellow Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Yellow. Gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Yellow. Guaranteed encounters, gym leader teams, Elite Four strategies, Pikachu starter tips, and key encounter advice for your Gen 1 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/yellow',
     ogImage: 'https://nuzlify.com/images/games/yellow.webp',
     jsonLd: [
@@ -24,9 +26,9 @@ export function YellowGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Yellow Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Yellow with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Yellow with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -176,6 +178,8 @@ export function YellowGuidePage() {
         <Tip>
           <strong>Gift starters:</strong> You can get all three Kanto starters as gifts: Bulbasaur in Cerulean City if Pikachu's friendship is high enough, Charmander on Route 24, and Squirtle in Vermilion City after you beat Lt. Surge. Decide before the run whether gifts count as encounters.
         </Tip>
+
+        <GuaranteedEncounters data={guaranteed} slug="yellow" />
 
         <SectionHeading id="gym-1" title="Gym 1: Brock" badge="Boulder Badge" />
         <Paragraph>

@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './frlgData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/firered-leafgreen';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -18,7 +20,7 @@ export function FRLGGuidePage() {
   usePageMeta({
     title: 'Pokemon FireRed & LeafGreen Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen. Gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen. Guaranteed encounters, gym leader teams, Elite Four strategies, Gen 3 mechanics, abilities, and key encounter advice for your FRLG Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/firered-leafgreen',
     ogImage: 'https://nuzlify.com/images/games/firered.webp',
     jsonLd: [
@@ -26,9 +28,9 @@ export function FRLGGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon FireRed & LeafGreen Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon FireRed & LeafGreen with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -223,6 +225,8 @@ export function FRLGGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="firered-leafgreen" />
 
         <SectionHeading id="gym-1" title="Gym 1: Brock" badge="Boulder Badge" />
         <Paragraph>

@@ -9,6 +9,8 @@ import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS } from './renegadePlatinumData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/renegade-platinum';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 const GAME = 'renegade-platinum';
@@ -19,7 +21,7 @@ export function RenegadePlatinumGuidePage() {
   usePageMeta({
     title: 'Pokemon Renegade Platinum Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Renegade Platinum. Full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.',
+      'Complete Nuzlocke guide for Pokemon Renegade Platinum. Guaranteed encounters, full gym leader, Elite Four, and Cynthia teams with held items, level caps, starter analysis, and Complete vs Classic type changes.',
     canonical: 'https://nuzlify.com/guides/renegade-platinum',
     ogImage: 'https://nuzlify.com/images/games/renegade-platinum.webp',
     jsonLd: [
@@ -27,9 +29,9 @@ export function RenegadePlatinumGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Renegade Platinum Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Renegade Platinum with gym leader teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Renegade Platinum with guaranteed encounters, gym leader teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -246,6 +248,12 @@ export function RenegadePlatinumGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="renegade-platinum">
+          <Tip>
+            <strong>If you count floors separately:</strong> every rod in Mt. Coronet's basement pool (B1F) only catches Feebas, so that floor is a guaranteed Milotic with no setup. Use Repels on the way to the water. The table below has the longer setup for players who count Mt. Coronet as one area.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Roark (Rock)" badge="Coal Badge" levelCap={`${LEVEL_CAPS['gym-1']}`} />
         <Paragraph>

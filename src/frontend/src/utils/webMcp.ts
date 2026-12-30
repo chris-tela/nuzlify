@@ -28,7 +28,7 @@ export function webMcpTools(): WebMcpTool[] {
     {
       name: 'search_nuzlify',
       description:
-        'Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps), region maps and route pages with every wild Pokémon, levels and rates. Returns Markdown results with page URLs.',
+        'Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps, guaranteed encounters, key encounters), region maps and route pages with every wild Pokémon, levels and rates. Returns Markdown results with page URLs.',
       inputSchema: {
         type: 'object',
         properties: { query: { type: 'string', description: 'Keywords or a question, e.g. "ralts emerald".' } },

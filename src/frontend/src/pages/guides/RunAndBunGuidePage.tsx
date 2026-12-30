@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS, BOSS_CAPS } from './runAndBunData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/run-and-bun';
 import { SpriteImg, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 const GAME = 'run-and-bun';
@@ -18,7 +20,7 @@ export function RunAndBunGuidePage() {
   usePageMeta({
     title: 'Pokemon Run & Bun Nuzlocke Guide & Tracker | Nuzlify',
     description:
-      'Complete Nuzlocke guide and tracker for Pokemon Run & Bun. Every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, and starter analysis, plus a free Nuzlocke tracker with route encounters, trainer teams and a damage calculator.',
+      'Complete Nuzlocke guide and tracker for Pokemon Run & Bun. Guaranteed encounters, every gym leader, Elite Four and Champion Wallace team, the official level caps, Team Magma and Aqua bosses, key encounters, and starter analysis, plus a free Nuzlocke tracker with route encounters, trainer teams and a damage calculator.',
     canonical: 'https://nuzlify.com/guides/run-and-bun',
     ogImage: 'https://nuzlify.com/images/games/run-and-bun.webp',
     jsonLd: [
@@ -26,9 +28,9 @@ export function RunAndBunGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Run & Bun Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Run & Bun with boss teams, official level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Run & Bun with guaranteed encounters, boss teams, official level caps, and strategies.',
         datePublished: '2026-12-05',
-        dateModified: '2026-12-05',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -222,6 +224,12 @@ export function RunAndBunGuidePage() {
           {starterCard('Treecko', 252, ['Grass'], 'Challenging',
             "Grass is 4x effective on Roxanne's Carracosta and resists Wattson's Electric moves, but Brawly brings a Combusken and Poliwhirl with Ice Beam. Flannery's all-Fire team and Winona's Flying types are hard for a Grass starter.")}
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="run-and-bun">
+          <Paragraph>
+            Run & Bun has almost none of these. We checked every place and method, and the three below are all we found. Its places rarely share the same few Pokemon, and the usual fishing setups are gone: the hack removes the Old Rod and Good Rod and gives the Super Rod ten slots.
+          </Paragraph>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Brawly (Fighting)" badge="Knuckle Badge" levelCap={`${LEVEL_CAPS['gym-1']}`} />
         <Paragraph>

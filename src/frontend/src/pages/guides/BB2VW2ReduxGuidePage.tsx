@@ -10,6 +10,8 @@ import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS, DIFFICULTIES, type Difficulty } from './bb2vw2ReduxData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/blaze-black-2-volt-white-2-redux';
 import { SpriteImg, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 // Both versions share every boss; Blaze Black 2 Redux carries the shared rows.
@@ -24,7 +26,7 @@ export function BB2VW2ReduxGuidePage() {
   usePageMeta({
     title: 'Pokemon Blaze Black 2 & Volt White 2 Redux Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.',
+      'Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Guaranteed encounters, gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.',
     canonical: `https://nuzlify.com/guides/${SLUG}`,
     ogImage: 'https://nuzlify.com/images/games/blaze-black-2-redux.webp',
     jsonLd: [
@@ -32,9 +34,9 @@ export function BB2VW2ReduxGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Blaze Black 2 & Volt White 2 Redux Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Blaze Black 2 and Volt White 2 Redux with gym leader teams per difficulty, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Blaze Black 2 and Volt White 2 Redux with guaranteed encounters, gym leader teams per difficulty, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -278,6 +280,12 @@ export function BB2VW2ReduxGuidePage() {
           </div>
         </div>
         <Tip>You can get more starters. The Kanto starters are in Virbank City, the Johto starters on the top floor of Castelia's Battle Company, the Hoenn starters in Anville Town and the Sinnoh starters in Driftveil City. An elemental monkey that your starter beats is a gift in Floccesy Town.</Tip>
+
+        <GuaranteedEncounters data={guaranteed} slug="blaze-black-2-volt-white-2-redux">
+          <Tip>
+            <strong>Special spots:</strong> rustling grass, dust clouds and rippling water appear at random while you walk around. Only the encounter on that spot is guaranteed, not the ordinary grass next to it.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Cheren (Normal)" badge="Basic Badge" levelCap={cap('gym-1')} />
         <Paragraph>

@@ -8,7 +8,7 @@ Nuzlify (https://nuzlify.com) is a free Pokémon Nuzlocke tracker with public Nu
 GET https://nuzlify.com/.well-known/search?q={query}
 ```
 
-- `q`: keywords or a natural-language question, URL-encoded (for example `ralts emerald`, `heartgold gym leaders`, `where to catch eevee`).
+- `q`: keywords or a natural-language question, URL-encoded (for example `ralts emerald`, `heartgold gym leaders`, `emerald guaranteed encounters`, `where to catch eevee`).
 - Response: `200` with `Content-Type: text/markdown`, starting with a `# Search results for: "<query>"` heading, followed by up to 10 results, each with its URL, description and an excerpt.
 - Errors: `400` when `q` is missing, `503` with `Retry-After` when the index is temporarily unavailable.
 
@@ -19,6 +19,10 @@ Every public page (the homepage, guides, region maps, route pages, the FAQ and t
 ```
 curl -H "Accept: text/markdown" https://nuzlify.com/guides/emerald
 ```
+
+## Guaranteed and key encounters
+
+Each guide has a `#guaranteed-encounters` section with two tables: Pokémon that need no setup, and Pokémon that become certain under the dupes clause after a listed set of catches. Most guides also have "Key encounters" tips naming what to catch before a fight. Both have their own search results (`<game> guaranteed encounters`, `<game> key encounters`), are summarised in `/llms.txt`, and are in the guide's JSON-LD as `FAQPage` and `ItemList`.
 
 ## MCP server
 

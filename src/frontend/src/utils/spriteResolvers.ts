@@ -64,6 +64,15 @@ export function resolveGymLeaderSpriteUrl(gym: {
   return resolveTrainerSpriteUrl(gym.trainer?.trainer_image || gym.trainer_image);
 }
 
+/**
+ * Spread onto a Pokémon <img>: hides the browser's broken-image box for hack-only species with no
+ * sprite, and shows the image again if the same element later gets one that loads.
+ */
+export const hideMissingSprite = {
+  onError: (e: { currentTarget: HTMLImageElement }) => { e.currentTarget.style.visibility = 'hidden'; },
+  onLoad: (e: { currentTarget: HTMLImageElement }) => { e.currentTarget.style.visibility = 'visible'; },
+};
+
 function normalizePokemonName(name: string): string {
   return name
     .trim()
