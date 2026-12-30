@@ -9,6 +9,8 @@ import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS } from './emeraldKaizoData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/emerald-kaizo';
 import { SpriteImg, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 const GAME = 'emerald-kaizo';
@@ -19,7 +21,7 @@ export function EmeraldKaizoGuidePage() {
   usePageMeta({
     title: 'Pokemon Emerald Kaizo Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Emerald Kaizo. Every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.',
+      'Complete Nuzlocke guide for Pokemon Emerald Kaizo. Guaranteed encounters, every gym leader, Elite Four, and Red team, level caps, AI behavior, starter analysis, and tips for surviving a Level 100 Elite Four.',
     canonical: 'https://nuzlify.com/guides/emerald-kaizo',
     ogImage: 'https://nuzlify.com/images/games/emerald-kaizo.webp',
     jsonLd: [
@@ -27,9 +29,9 @@ export function EmeraldKaizoGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Emerald Kaizo Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Emerald Kaizo with boss teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Emerald Kaizo with guaranteed encounters, boss teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -218,6 +220,8 @@ export function EmeraldKaizoGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="emerald-kaizo" />
 
         <SectionHeading id="gym-1" title="Gym 1: Roxanne (Rock)" badge="Stone Badge" levelCap={`${LEVEL_CAPS['gym-1']}`} />
         <Paragraph>

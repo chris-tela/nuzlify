@@ -36,8 +36,16 @@ function setCanonical(href: string) {
 
 const JSON_LD_ID = 'page-jsonld';
 
-function stripStaticJsonLd() {
-  document.querySelectorAll('script[type="application/ld+json"]:not(#page-jsonld)').forEach(el => el.remove());
+/**
+ * Drops the JSON-LD the static HTML came with, since the page sets its own.
+ * Blocks marked data-page (scripts/prerender-html.mjs) only exist in the static
+ * HTML, so they stay for as long as that page is showing.
+ */
+function stripStaticJsonLd(canonical?: string) {
+  document.querySelectorAll('script[type="application/ld+json"]:not(#page-jsonld)').forEach(el => {
+    const page = el.getAttribute('data-page');
+    if (!page || page !== canonical) el.remove();
+  });
 }
 
 function setJsonLd(data: Record<string, unknown> | Record<string, unknown>[]) {
@@ -107,7 +115,7 @@ export function usePageMeta(meta: PageMeta) {
       setMetaTag('name', 'robots', 'noindex');
     }
 
-    stripStaticJsonLd();
+    stripStaticJsonLd(meta.canonical);
     if (meta.jsonLd) setJsonLd(meta.jsonLd);
     else removeJsonLd();
 

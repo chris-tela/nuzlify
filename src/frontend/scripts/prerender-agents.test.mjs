@@ -37,6 +37,13 @@ describe('routeMarkdown', () => {
     expect(md).toContain('[gym](https://nuzlify.com/gyms)');
     expect(md).toContain('- Roxanne');
   });
+
+  it('leaves out decorative images but keeps described ones', () => {
+    const md = routeMarkdown({ ...guide, staticContent: '<p><img src="/a.webp" alt=""/>Shinx</p><p><img src="/b.webp" alt="Mudkip sprite"/></p>' });
+    expect(md).not.toContain('a.webp');
+    expect(md).toContain('Shinx');
+    expect(md).toContain('![Mudkip sprite](https://nuzlify.com/b.webp)');
+  });
 });
 
 describe('searchEntry', () => {
@@ -114,5 +121,13 @@ describe('llmsTxt', () => {
     const txt = llmsTxt([homeRoute(template), guide]);
     expect(txt.startsWith('# Nuzlify\n')).toBe(true);
     expect(txt).toContain('## Nuzlocke guides\n\n- [Pokemon Emerald Nuzlocke Guide | Nuzlify](https://nuzlify.com/guides/emerald): Gym leaders & level caps.');
+    expect(txt).not.toContain('## Guaranteed and key encounters');
+  });
+
+  it('lists a guide’s encounter sections', () => {
+    const section = { title: 'Pokemon Emerald Guaranteed Encounters', url: 'https://nuzlify.com/guides/emerald#guaranteed-encounters', description: 'No setup: Tentacool.', text: '' };
+    const txt = llmsTxt([{ ...guide, sections: [section] }]);
+    expect(txt).toContain('## Guaranteed and key encounters by game');
+    expect(txt).toContain('- [Pokemon Emerald Guaranteed Encounters](https://nuzlify.com/guides/emerald#guaranteed-encounters): No setup: Tentacool.');
   });
 });

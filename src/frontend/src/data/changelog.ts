@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.3.1';
+export const APP_VERSION = '3.3.2';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,14 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.3.2',
+    date: '2026-12-30',
+    title: 'Guaranteed Encounters',
+    changes: [
+      'All guides now include paths to guaranteed encounters',
+    ],
+  },
   {
     version: '3.3.1',
     date: '2026-12-30',

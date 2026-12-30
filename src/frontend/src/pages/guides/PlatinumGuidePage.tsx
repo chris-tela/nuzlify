@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './platinumData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/platinum';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function PlatinumGuidePage() {
   usePageMeta({
     title: 'Pokemon Platinum Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Platinum. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Platinum. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 4 Sinnoh Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/platinum',
     ogImage: 'https://nuzlify.com/images/games/platinum.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function PlatinumGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Platinum Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Platinum with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Platinum with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -194,6 +196,12 @@ export function PlatinumGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="platinum">
+          <Tip>
+            <strong>Time of day matters:</strong> "day" runs from 10 AM to 8 PM on the DS clock. Outside those hours other Pokemon join the table and the guarantee is gone.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Roark" badge="Coal Badge" />
         <Paragraph>

@@ -10,6 +10,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from '../contexts/ThemeContext';
 import { queryKeys } from '../hooks/queryKeys';
 import type { Trainer } from '../types/trainer';
+import type { GuaranteedEncounterData } from '../pages/guides/guaranteedData';
+import { guaranteedFacts } from '../pages/guides/guaranteedSeo';
 import { B2W2GuidePage } from '../pages/guides/B2W2GuidePage';
 import { BB2VW2ReduxGuidePage } from '../pages/guides/BB2VW2ReduxGuidePage';
 import { BDSPGuidePage } from '../pages/guides/BDSPGuidePage';
@@ -76,6 +78,18 @@ export const GUIDES: Record<string, GuideEntry> = {
   '/guides/run-and-bun': { game: 'run-and-bun', Page: RunAndBunGuidePage },
   '/guides/blaze-black-2-volt-white-2-redux': { game: 'blaze-black-2-redux', difficulty: 'challenge', Page: BB2VW2ReduxGuidePage },
 };
+
+const guaranteedFiles = import.meta.glob<{ guaranteed: GuaranteedEncounterData }>(
+  '../pages/guides/guaranteed/*.ts',
+  { eager: true },
+);
+
+/** The guide's guaranteed encounters as text, for its structured data, the search index and llms.txt. */
+export function guideFacts(path: string) {
+  const slug = path.replace('/guides/', '');
+  const file = guaranteedFiles[`../pages/guides/guaranteed/${slug}.ts`];
+  return file ? guaranteedFacts(slug, file.guaranteed) : null;
+}
 
 /** The guide at `path` rendered to HTML, with `trainers` standing in for the API. */
 export function renderGuide(path: string, trainers: Trainer[]): string | null {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { enrichGuideArticle, requireGuideData, slimGuideHtml } from './prerender-guides.mjs';
+import { addGuideEncounters, enrichGuideArticle, keyEncounters, requireGuideData, slimGuideHtml } from './prerender-guides.mjs';
 
 describe('slimGuideHtml', () => {
   const rendered =
@@ -40,6 +40,49 @@ describe('enrichGuideArticle', () => {
     const r = route();
     r.jsonLd[0].dateModified = '2027-01-01';
     expect(enrichGuideArticle(r, '2026-12-03').jsonLd[0].dateModified).toBe('2027-01-01');
+  });
+});
+
+describe('guide encounters', () => {
+  const html =
+    '<h2 id="gym-1">Gym 1: Roxanne – <span>Stone Badge</span></h2>' +
+    '<div><strong>Key encounters:</strong> <!-- -->Lotad (Route 102) &amp; Shroomish.</div>' +
+    '<div><strong>Strategy:</strong> Use Water moves.</div>' +
+    '<h2 id="gym-2">Gym 2: Brawly</h2>' +
+    '<div><strong>Catch before this fight:</strong> <strong>Ralts</strong> on Route 102.</div>';
+  const facts = {
+    game: 'Pokemon Emerald',
+    direct: [{ name: 'Tentacool', description: 'No setup needed. Surfing: Route 105.' }],
+    chains: [{ name: 'Staryu', description: 'Lilycove City (Super Rod). Catch these first.' }],
+    questions: [{ question: 'Which?', answer: 'Tentacool.' }],
+  };
+  const route = (staticContent) => ({
+    canonical: 'https://nuzlify.com/guides/emerald',
+    staticContent,
+    jsonLd: [{ '@type': 'Article' }, { '@type': 'BreadcrumbList' }],
+  });
+
+  it('reads each labelled tip with its heading', () => {
+    expect(keyEncounters(html)).toEqual([
+      { name: 'Gym 1: Roxanne', description: 'Lotad (Route 102) & Shroomish.' },
+      { name: 'Gym 2: Brawly', description: 'Ralts on Route 102.' },
+    ]);
+  });
+
+  it('adds the FAQ, the lists, the search sections and keywords', () => {
+    const r = addGuideEncounters(route(html), facts);
+    expect(r.extraJsonLd.map((ld) => ld['@type'])).toEqual(['FAQPage', 'ItemList', 'ItemList', 'ItemList']);
+    expect(r.extraJsonLd[1].itemListElement[0]).toEqual({ '@type': 'ListItem', position: 1, ...facts.direct[0] });
+    expect(r.sections.map((s) => s.title)).toEqual(['Pokemon Emerald Guaranteed Encounters', 'Pokemon Emerald Key Encounters']);
+    expect(r.sections[0].url).toBe('https://nuzlify.com/guides/emerald#guaranteed-encounters');
+    expect(r.jsonLd[0].keywords).toContain('Pokemon Emerald guaranteed encounters');
+  });
+
+  it('claims no key encounters when the guide has no such tips', () => {
+    const r = addGuideEncounters(route('<h2>Gym 1</h2><div><strong>Strategy:</strong> x</div>'), facts);
+    expect(r.extraJsonLd).toHaveLength(3);
+    expect(r.sections).toHaveLength(1);
+    expect(r.jsonLd[0].keywords).not.toContain('Pokemon Emerald key encounters');
   });
 });
 

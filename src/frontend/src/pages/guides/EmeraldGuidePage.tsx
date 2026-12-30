@@ -9,6 +9,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './emeraldData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/emerald';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 const coverArt = '/images/games/emerald.webp';
@@ -17,7 +19,7 @@ export function EmeraldGuidePage() {
   usePageMeta({
     title: 'Pokemon Emerald Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Emerald. Gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Emerald. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and key encounter advice for your Gen 3 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/emerald',
     ogImage: 'https://nuzlify.com/images/games/emerald.webp',
     jsonLd: [
@@ -25,9 +27,9 @@ export function EmeraldGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Emerald Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Emerald with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Emerald with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -222,6 +224,12 @@ export function EmeraldGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="emerald">
+          <Tip>
+            <strong>Repel trick:</strong> Surf on Route 134 with a Repel active and a Level 31 to 35 Pokemon in front. Wingull and Pelipper stop at Level 30 there, so only Tentacool can appear.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Roxanne" badge="Stone Badge" />
         <Paragraph>

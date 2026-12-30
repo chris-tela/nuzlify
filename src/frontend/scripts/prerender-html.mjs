@@ -82,8 +82,14 @@ export function applyRouteMeta(html, route) {
 
   if (route.jsonLd) {
     const schemas = Array.isArray(route.jsonLd) ? route.jsonLd : [route.jsonLd];
-    const newBlocks = schemas
-      .map(ld => `<script type="application/ld+json">\n    ${JSON.stringify(ld, null, 2).replace(/\n/g, '\n    ')}\n    </script>`)
+    const block = (ld, attrs = '') =>
+      `<script type="application/ld+json"${attrs}>\n    ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c').replace(/\n/g, '\n    ')}\n    </script>`;
+    // extraJsonLd isn't in the page component. data-page tells usePageMeta to
+    // keep it when it replaces the rest.
+    const newBlocks = [
+      ...schemas.map((ld) => block(ld)),
+      ...(route.extraJsonLd ?? []).map((ld) => block(ld, ` data-page="${route.canonical}"`)),
+    ]
       .join('\n\n    ');
     let replaced = false;
     html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, (match) => {

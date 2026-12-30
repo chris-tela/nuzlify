@@ -8,6 +8,7 @@ export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'difficulty', title: 'Difficulty Modes' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'gym-1', title: 'Gym 1: Mirskle (Grass)' },
   { id: 'gym-2', title: 'Gym 2: Vega (Dark)' },
   { id: 'gym-3', title: 'Gym 3: Alice (Flying)' },
