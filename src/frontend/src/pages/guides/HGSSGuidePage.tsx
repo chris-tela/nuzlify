@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './hgssData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/heartgold-soulsilver';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function HGSSGuidePage() {
   usePageMeta({
     title: 'Pokemon HeartGold & SoulSilver Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver. Gym leader teams, Elite Four strategies, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver. Guaranteed encounters, gym leader teams, Elite Four strategies, key encounters, Kanto postgame, and Pkmn Trainer Red tips for your Gen 4 Johto Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/heartgold-soulsilver',
     ogImage: 'https://nuzlify.com/images/games/heartgold.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function HGSSGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon HeartGold & SoulSilver Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon HeartGold & SoulSilver with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -204,6 +206,8 @@ export function HGSSGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="heartgold-soulsilver" />
 
         <SectionHeading id="gym-1" title="Gym 1: Falkner" badge="Zephyr Badge" />
         <Paragraph>

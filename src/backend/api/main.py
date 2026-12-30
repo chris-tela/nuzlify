@@ -106,7 +106,7 @@ class AppMiddleware:
                 (b"access-control-allow-origin", origin.encode("latin-1")),
                 (b"access-control-allow-credentials", b"true"),
                 (b"access-control-allow-methods", b"GET, POST, PUT, PATCH, DELETE, OPTIONS"),
-                (b"access-control-allow-headers", b"authorization, content-type"),
+                (b"access-control-allow-headers", b"authorization, content-type, idempotency-key"),
                 (b"access-control-max-age", b"600"),
                 (b"content-length", b"0"),
             ]
@@ -152,7 +152,7 @@ app.add_middleware(
     allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allow_headers=["Authorization", "Content-Type"],
+    allow_headers=["Authorization", "Content-Type", "Idempotency-Key"],
     # Lets the web app read how long to wait after a 429 when it calls the API cross-origin.
     expose_headers=["Retry-After"],
 )

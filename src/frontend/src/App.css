@@ -6,8 +6,8 @@
   overflow-x: hidden;
 }
 
-/* Footer Discord link (AppFooter) */
-.app-footer-discord {
+/* Footer Discord and GitHub links (AppFooter) */
+.app-footer-social {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -17,8 +17,8 @@
   transition: color 150ms ease;
 }
 @media (hover: hover) and (pointer: fine) {
-  .app-footer-discord:hover { color: var(--color-text-primary); text-decoration: underline; }
+  .app-footer-social:hover { color: var(--color-text-primary); text-decoration: underline; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .app-footer-discord { transition: none; }
+  .app-footer-social { transition: none; }
 }

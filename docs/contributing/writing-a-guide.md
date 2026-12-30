@@ -17,6 +17,7 @@ issue and do it.
 - [1. Claim it first](#1-claim-it-first)
 - [2. Set up](#2-set-up)
 - [3a. Writing a new guide](#3a-writing-a-new-guide)
+- [Guaranteed and key encounters](#guaranteed-and-key-encounters)
 - [3b. Rewriting or improving a guide](#3b-rewriting-or-improving-a-guide)
 - [4. Preview it](#4-preview-it)
 - [5. Writing standards](#5-writing-standards)
@@ -26,12 +27,13 @@ issue and do it.
 
 A guide is a hand-written React page, one per game, in
 [`src/frontend/src/pages/guides/`](../../src/frontend/src/pages/guides/). Each
-has two files:
+has three files:
 
 | File | What it holds |
 |---|---|
 | `<Game>GuidePage.tsx` | The page: page metadata, the text, and where each trainer card and route card goes |
 | `<game>Data.ts` | The table of contents (section ids and titles), and for some games the level caps |
+| `guaranteed/<slug>.ts` | The [guaranteed encounters](#guaranteed-and-key-encounters): which Pokémon the player can be certain of, and what to catch first |
 
 The text is yours. Two kinds of content come from the game data instead, so
 you place them but don't type them out:
@@ -59,6 +61,7 @@ The shared building blocks are in
 | `SectionHeading` | Every `h2`. Takes the section `id` (matching the table of contents), the `title`, and optionally a `badge` ("Stone Badge") and a `levelCap` |
 | `Paragraph` | Body text |
 | `Tip` | A short callout, usually starting with a bold label: **Key encounters:**, **Key strategy:**, **Catch before this fight:** |
+| `GuaranteedEncounters` | The "Guaranteed Encounters" section, placed after the starters. It reads `guaranteed/<slug>.ts`. See [Guaranteed and key encounters](#guaranteed-and-key-encounters) |
 | `TypeBadgeInline` | A type badge inside a heading or sentence |
 | `SpriteImg` | A Pokémon sprite (starter cards) |
 | `StartNuzlockeButton` | The "Start This Nuzlocke" button under the contents |
@@ -83,15 +86,18 @@ for a short, plain one. Most guides follow the same shape:
 3. **Starter selection.** One card per starter with its types, a verdict
    (Recommended, Solid, Strong, Challenging) and one or two sentences on why:
    which early bosses it beats and which it struggles with.
-4. **One section per gym**, in the order the player meets them. Each has a
+4. **Guaranteed encounters.** Which Pokemon the player can be certain of, and
+   what to catch first to get them. See
+   [Guaranteed and key encounters](#guaranteed-and-key-encounters).
+5. **One section per gym**, in the order the player meets them. Each has a
    paragraph on what the leader's team does, a `Tip` naming the encounters
    that answer it and where to catch them, route cards for those places, and
    the leader's trainer card.
-5. **Other bosses** that end runs: rivals, evil team admins, and in rom hacks
+6. **Other bosses** that end runs: rivals, evil team admins, and in rom hacks
    any trainer harder than the gym before it.
-6. **Elite Four and Champion**, one `h3` per member with their types, a
+7. **Elite Four and Champion**, one `h3` per member with their types, a
    paragraph on the threats, and their trainer card.
-7. **Nuzlocke tips.** Five or so `Tip`s on mechanics and habits that save
+8. **Nuzlocke tips.** Five or so `Tip`s on mechanics and habits that save
    runs in this game.
 
 What separates a good guide from an adequate one:
@@ -138,18 +144,19 @@ If you have Docker and want the whole app running, follow the
 
 Pick the existing guide closest to yours: the same generation, or for a rom
 hack, one with level caps (Run & Bun, Emerald Kaizo) or difficulty modes
-(Unbound, Blaze Black 2 Redux). Copy both of its files under new names:
+(Unbound, Blaze Black 2 Redux). Copy all three of its files under new names:
 
 ```bash
 cd src/frontend/src/pages/guides
 cp RunAndBunGuidePage.tsx MyHackGuidePage.tsx
 cp runAndBunData.ts myHackData.ts
+cp guaranteed/run-and-bun.ts guaranteed/my-hack.ts   # named after the guide's URL slug
 ```
 
 Then, in the copy:
 
 - Rename the component (`export function MyHackGuidePage`) and point the
-  import at your data file.
+  imports at your data files.
 - Set the game slug passed to `useImportantTrainers`, `GuideRouteCard` and
   `StartNuzlockeButton` (`red`, `emerald`, `run-and-bun`: the `game_name` the
   API uses).
@@ -159,6 +166,9 @@ Then, in the copy:
   Update the `buildGuideBreadcrumb` call and `RelatedLinks currentSlug`.
 - Write `TABLE_OF_CONTENTS`. Each `id` must match a `SectionHeading id` on the
   page.
+- Replace the entries in `guaranteed/<slug>.ts` with your game's, and set `slug`
+  on `<GuaranteedEncounters>`. Don't leave the copied ones in: they're only true
+  for the game they came from.
 - Replace the text, and place trainer cards and route cards.
 
 **Finding trainer names.** Trainer cards match on `trainer_name`, and names
@@ -205,6 +215,104 @@ version, such as `ruby` and `sapphire`) to both.
 Don't add it to the repository; reference the path in `guideList.ts`,
 `ogImage` and the hero `<img>`, and a maintainer adds the file to the private
 data. In `npm run dev`, cover art you don't have loads from nuzlify.com.
+
+### Guaranteed and key encounters
+
+Every guide has a "Guaranteed Encounters" section after the starters. An
+encounter is guaranteed when the player is certain to get that Pokémon, not
+just likely to. There are two kinds:
+
+- **No setup** (`direct`). A method that can only find one evolution line in
+  that place, such as Surfing somewhere that only has Tentacool.
+- **After other catches** (`chains`). With the dupes clause, a Pokémon whose
+  evolution line the player already owns doesn't count. If they own every line
+  a place can give except one, the last one is certain. When two earlier places
+  both have only Krabby and Magikarp, catching in both means the player owns
+  both, so a third place with Krabby, Magikarp and Staryu has to give Staryu.
+
+**Work them out** from the game's encounter tables, one version at a time:
+
+1. For each place and method (walking by time of day, Surfing, each rod,
+   Headbutt, Rock Smash), list every line it can produce. Include the 1% ones.
+   Leave out gifts, swarms and other special encounters.
+2. If the list has one line, it's a `direct` entry.
+3. Otherwise pick the Pokémon you want as the target. The rest are `others`.
+   Look for earlier places whose catches are sure to cover all of `others`,
+   whatever the player gets in each one. The target can't be in any of those
+   places, or the player could use it up early.
+4. Count a place with several floors or areas as one encounter, and don't use
+   the same place twice in a setup.
+5. Keep setups to five catches or fewer. If there are several, use the
+   shortest that the player can reach in order.
+
+List Pokémon worth a team slot, not every one that qualifies. A long table of
+weak Pokémon hides the good ones.
+
+**Write them down** in `guaranteed/<slug>.ts`:
+
+```ts
+import type { GuaranteedEncounterData } from '../guaranteedData';
+
+export const guaranteed: GuaranteedEncounterData = {
+  direct: [
+    { pokemon: 'Slowpoke', spots: [{ how: 'Surfing', where: ['Slowpoke Well'] }] },
+  ],
+  chains: [
+    {
+      pokemon: 'Staryu',
+      where: 'Cherrygrove City',
+      how: 'Good Rod, night',
+      others: ['Krabby', 'Magikarp'],
+      first: [
+        { where: 'Route 34', how: 'Old Rod', pool: ['Krabby', 'Magikarp'] },
+        { where: 'Olivine City', how: 'Old Rod', pool: ['Krabby', 'Magikarp'] },
+      ],
+    },
+  ],
+};
+```
+
+- Each name stands for its whole evolution line. Use the same name for a line
+  everywhere in the file: `Magikarp`, never `Gyarados` in one entry and
+  `Magikarp` in another.
+- `pool` is everything the method can give there, not only what the setup needs.
+- Set `versions: ['HeartGold']` when it isn't true in every version the guide
+  covers. If each version needs its own setup, add one entry per version with
+  the same `pokemon`, `where` and `how`, and they share a row.
+
+Then add `{ id: 'guaranteed-encounters', title: 'Guaranteed Encounters' }` to
+the table of contents and place the section:
+
+```tsx
+<GuaranteedEncounters data={guaranteed} slug="my-hack" />
+```
+
+Notes that only apply to this game, such as how shaking grass works, go
+between the tags as children.
+
+[`guaranteedData.test.ts`](../../src/frontend/src/pages/guides/guaranteedData.test.ts)
+tries every possible outcome of every setup and fails if one can miss. It
+can't tell whether a `pool` matches the game, so check those against your
+source and name it in the pull request.
+
+**Key encounters** are the Pokémon to catch for a particular fight. Put them in
+a `Tip` under that fight's heading, and start it with exactly
+`<strong>Key encounters:</strong>` (or `Key encounter:`, or
+`Catch before this fight:`). Name the Pokémon, where to catch it and why it
+helps. The build finds these tips by that label.
+
+**Search engines and AI assistants** get both without any extra work. For each
+guide it renders in full, the build adds:
+
+| Where | What |
+|---|---|
+| The page's JSON-LD | An `FAQPage` with the two questions shown in the section, and an `ItemList` each for the no-setup encounters, the setups and the key encounters |
+| `agent/search-index.json` | A "Guaranteed Encounters" and a "Key Encounters" result for the game |
+| `llms.txt` | One line for each |
+
+The code is in `guaranteedSeo.ts` and `addGuideEncounters` in
+`scripts/prerender-guides.mjs`. Mention guaranteed encounters in the guide's
+`description` too, near the start, because search results cut long ones off.
 
 ### Trainer snapshots
 
@@ -260,7 +368,8 @@ All of these are welcome, from one sentence to the whole page:
 - **Corrections:** a wrong type matchup, a move a Pokémon doesn't learn, an
   encounter that isn't on that route in that version.
 - **Better strategy:** a counter the guide missed, a threat it doesn't warn
-  about, encounters that are actually available before the fight.
+  about, encounters that are actually available before the fight, a guaranteed
+  encounter nobody listed.
 - **Clearer writing:** shorter sentences, less jargon, a better order.
 - **Missing sections:** level caps, rival fights, evil team bosses, a tips
   section.
@@ -288,6 +397,8 @@ What the maintainer checks in a guide change:
 - Facts against the sources you gave, especially for the game's generation or
   hack version.
 - That every trainer card and route card still shows up.
+- That each guaranteed encounter's `pool` lists match the game's encounter
+  tables.
 - That the strategy is sound for a Nuzlocke (no "just overlevel", no
   counters the player can't have yet).
 - That it reads like the other guides (see the standards below).
@@ -372,7 +483,7 @@ fine.
 From `src/frontend`:
 
 ```bash
-npx vitest run     # includes guideRegistration.test.ts
+npx vitest run     # includes guideRegistration.test.ts and guaranteedData.test.ts
 npm run lint       # don't add new warnings
 npm run build      # type check, build and prerender
 ```
@@ -393,6 +504,8 @@ Checklist for the pull request:
 - [ ] It links the Guide issue (`Fixes #123`).
 - [ ] For a new guide, it's registered in all six places, and
       `guideRegistration.test.ts` passes.
+- [ ] `guaranteed/<slug>.ts` has this game's encounters, checked against a source
+      for each version, and `guaranteedData.test.ts` passes.
 - [ ] Every trainer card shows up (checked in `dist/guides/<slug>/index.md` or
       the running app), or you've said which you couldn't check.
 - [ ] Your sources are listed in the pull request.

@@ -2,17 +2,22 @@ import type { Pokemon } from '../types';
 
 export const PARTY_CAP = 6;
 
-export function applyCatch(
-  lists: { pokemon: Pokemon[]; party: Pokemon[]; stored: Pokemon[] },
-  mon: Pokemon,
-): { pokemon: Pokemon[]; party: Pokemon[]; stored: Pokemon[] } {
+interface CatchLists {
+  pokemon: Pokemon[];
+  party: Pokemon[];
+  stored: Pokemon[];
+  fainted: Pokemon[];
+}
+
+export function applyCatch(lists: CatchLists, mon: Pokemon): CatchLists {
   const wantsParty = mon.status === 'Party';
   const hasRoom = lists.party.length < PARTY_CAP;
-  const placed: Pokemon = wantsParty && hasRoom ? mon : { ...mon, status: 'Stored' as Pokemon['status'] };
+  const placed: Pokemon = (wantsParty && hasRoom) || mon.status === 'Fainted' ? mon : { ...mon, status: 'Stored' as Pokemon['status'] };
   return {
     pokemon: [...lists.pokemon, placed],
     party: placed.status === 'Party' ? [...lists.party, placed] : lists.party,
     stored: placed.status === 'Stored' ? [...lists.stored, placed] : lists.stored,
+    fainted: placed.status === 'Fainted' ? [...lists.fainted, placed] : lists.fainted,
   };
 }
 

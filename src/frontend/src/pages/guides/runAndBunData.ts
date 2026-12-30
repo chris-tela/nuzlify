@@ -12,6 +12,7 @@ export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'level-caps', title: 'Level Caps' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'gym-1', title: 'Gym 1: Brawly (Fighting)', badge: 'Knuckle Badge' },
   { id: 'gym-2', title: 'Gym 2: Roxanne (Rock)', badge: 'Stone Badge' },
   { id: 'gym-3', title: 'Gym 3: Wattson (Electric)', badge: 'Dynamo Badge' },

@@ -2,7 +2,7 @@
  * Authentication service for JWT and OAuth flows.
  * Handles login, registration, OAuth callbacks, and token management.
  */
-import { apiHelpers, setStoredToken, removeStoredToken } from './api';
+import { apiHelpers, getStoredToken, setStoredToken, removeStoredToken } from './api';
 import type { User } from '../types';
 
 export interface TokenResponse {
@@ -95,8 +95,10 @@ export const getCurrentUser = async (): Promise<User> => {
  * Returns a new token with a fresh expiry
  */
 export const refreshToken = async (): Promise<TokenResponse> => {
+  const before = getStoredToken();
   const response = await apiHelpers.post<TokenResponse>('/api/auth/refresh');
-  setStoredToken(response.access_token);
+  // Signing out or switching account meanwhile must stick.
+  if (getStoredToken() === before) setStoredToken(response.access_token);
   return response;
 };
 

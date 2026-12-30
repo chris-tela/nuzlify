@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './orasData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/omega-ruby-alpha-sapphire';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function ORASGuidePage() {
   usePageMeta({
     title: 'Pokemon Omega Ruby & Alpha Sapphire Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire. Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key advice for your Gen 6 Hoenn remake Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire. Guaranteed encounters, Mega Evolution strategies, gym leader teams, Elite Four tips, DexNav encounters, and key encounter advice for your Gen 6 Hoenn remake Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/omega-ruby-alpha-sapphire',
     ogImage: 'https://nuzlify.com/images/games/omega-ruby.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function ORASGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Omega Ruby & Alpha Sapphire Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire with gym leader teams, Mega Evolution strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Omega Ruby & Alpha Sapphire with guaranteed encounters, gym leader teams, Mega Evolution strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -201,6 +203,12 @@ export function ORASGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="omega-ruby-alpha-sapphire">
+          <Tip>
+            <strong>Feebas on Route 119:</strong> it only bites on certain tiles, so find one before you start fishing. The tables leave out the DexNav.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Roxanne" badge="Stone Badge" />
         <Paragraph>

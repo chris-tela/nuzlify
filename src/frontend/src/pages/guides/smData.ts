@@ -7,6 +7,7 @@ interface GuideSection {
 export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'trial-1', title: 'Trial 1: Ilima' },
   { id: 'grand-trial-1', title: 'Grand Trial: Hala' },
   { id: 'trial-2', title: 'Trial 2: Lana' },

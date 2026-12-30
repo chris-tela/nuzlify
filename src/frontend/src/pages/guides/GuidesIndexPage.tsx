@@ -119,7 +119,7 @@ export function GuidesIndexPage() {
   usePageMeta({
     title: 'Nuzlocke Guides | Nuzlify',
     description:
-      'Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.',
+      'Complete Nuzlocke guides for every mainline Pokemon game and popular ROM hacks. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, and route-by-route encounter data.',
     canonical: 'https://nuzlify.com/guides',
     ogImage: 'https://nuzlify.com/cover.png',
     jsonLd: [
@@ -127,7 +127,7 @@ export function GuidesIndexPage() {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
         name: 'Nuzlocke Guides',
-        description: 'Complete Nuzlocke guides for every mainline Pokemon game.',
+        description: 'Complete Nuzlocke guides for every mainline Pokemon game, with guaranteed encounters, key encounters and boss teams.',
         publisher: {
           '@type': 'Organization',
           name: 'Nuzlify',

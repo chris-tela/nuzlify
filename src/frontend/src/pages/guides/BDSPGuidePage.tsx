@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './bdspData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/brilliant-diamond-shining-pearl';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function BDSPGuidePage() {
   usePageMeta({
     title: 'Pokemon Brilliant Diamond & Shining Pearl Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl. Gym leader teams, Elite Four strategies, starter analysis, Grand Underground tips, and key encounter advice for your BDSP Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl. Guaranteed encounters, gym leader teams, Elite Four strategies, starter analysis, Grand Underground tips, and key encounter advice for your BDSP Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/brilliant-diamond-shining-pearl',
     ogImage: 'https://nuzlify.com/images/games/brilliant-diamond.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function BDSPGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Brilliant Diamond & Shining Pearl Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Brilliant Diamond & Shining Pearl with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-30',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -201,6 +203,12 @@ export function BDSPGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="brilliant-diamond-shining-pearl">
+          <Paragraph>
+            The Grand Underground isn't included. The tables only cover the routes, caves and towns on the surface.
+          </Paragraph>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Roark" badge="Coal Badge" levelCap="14" />
         <Paragraph>

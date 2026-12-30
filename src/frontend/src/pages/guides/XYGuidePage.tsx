@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './xyData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/x-y';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function XYGuidePage() {
   usePageMeta({
     title: 'Pokemon X & Y Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon X & Y. Gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and encounter advice for your Gen 6 Kalos Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon X & Y. Guaranteed encounters, gym leader teams, Elite Four strategies, Mega Evolution tips, Fairy type matchups, and key encounter advice for your Gen 6 Kalos Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/x-y',
     ogImage: 'https://nuzlify.com/images/games/x.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function XYGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon X & Y Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon X & Y with gym leader teams, Mega Evolution strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon X & Y with guaranteed encounters, gym leader teams, Mega Evolution strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -204,6 +206,8 @@ export function XYGuidePage() {
         <Tip>
           <strong>Bonus starter:</strong> Professor Sycamore gives you Bulbasaur, Charmander or Squirtle in Lumiose City. After the Tower of Mastery he also gives you its Mega Stone, and Charmander's is a Charizardite.
         </Tip>
+
+        <GuaranteedEncounters data={guaranteed} slug="x-y" />
 
         <SectionHeading id="gym-1" title="Gym 1: Viola" badge="Bug Badge" />
         <Paragraph>

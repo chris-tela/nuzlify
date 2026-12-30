@@ -78,6 +78,7 @@ export const TeamPage = () => {
   const [status, setStatus] = useState<StatusValue | ''>('');
   const [nature, setNature] = useState<NatureValue | ''>('');
   const [ability, setAbility] = useState('');
+  const [gender, setGender] = useState('');
   const [moves, setMoves] = useState<string[]>(['', '', '', '']);
   const [heldItem, setHeldItem] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -179,6 +180,7 @@ export const TeamPage = () => {
     setStatus((pokemon.status as StatusValue) || Status.PARTY);
     setNature((pokemon.nature as NatureValue) || '');
     setAbility(pokemon.ability || '');
+    setGender(pokemon.gender || '');
     setMoves(pokemon.moves ? [...pokemon.moves, '', '', '', ''].slice(0, 4) : ['', '', '', '']);
     setHeldItem(pokemon.held_item || '');
     setError(null);
@@ -203,6 +205,7 @@ export const TeamPage = () => {
           status: status || null,
           nature: nature || null,
           ability: ability.trim() || null,
+          gender: gender || null,
           moves: moves.filter(m => m.trim()).length > 0 ? moves.filter(m => m.trim()) : null,
           held_item: heldItem.trim() || null,
         },
@@ -1054,6 +1057,18 @@ export const TeamPage = () => {
                     />
                   )}
                 </div>
+                {getGeneration(currentGameFile?.game_name ?? '') >= 2 && (
+                  <div>
+                    <label htmlFor="gender" style={{ display: 'block', marginBottom: '4px', fontSize: '0.8rem', fontWeight: 600 }}>
+                      Gender
+                    </label>
+                    <select id="gender" className="input" value={gender} onChange={(e) => setGender(e.target.value)} style={{ width: '100%' }}>
+                      <option value="">None</option>
+                      <option value="m">Male</option>
+                      <option value="f">Female</option>
+                    </select>
+                  </div>
+                )}
                 <div>
                   <label
                     htmlFor="held-item"

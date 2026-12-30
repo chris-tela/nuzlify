@@ -20,12 +20,13 @@ import {
 import { queryKeys } from './queryKeys';
 import { useOpenRun } from '../contexts/GameFileContext';
 import { speciesScope } from '../utils/speciesScope';
+import { refreshPokemonLists, showCatch } from './pokemonLists';
 import type { PokemonCreate, PokemonUpdate } from '../services/pokemonService';
 import type { Pokemon, BasePokemon } from '../types';
 import { runOfflineCapable } from '../offline/offlineCapable';
 import { enqueue, dependencyFor } from '../offline/db';
 import { nextTempId } from '../offline/idMap';
-import { applyCatch, applyStatusChange, applyEvolve } from '../offline/patchers';
+import { applyStatusChange, applyEvolve } from '../offline/patchers';
 
 const POKEMON_STALE_TIME = 5 * 60 * 1000; // 5 minutes
 
@@ -132,14 +133,6 @@ export const useVersionStarters = (versionName: string | null) => {
   });
 };
 
-function invalidatePokemonLists(queryClient: ReturnType<typeof useQueryClient>, gid: number) {
-  queryClient.invalidateQueries({ queryKey: queryKeys.pokemon(gid), exact: true });
-  queryClient.invalidateQueries({ queryKey: queryKeys.partyPokemon(gid), exact: true });
-  queryClient.invalidateQueries({ queryKey: queryKeys.storedPokemon(gid), exact: true });
-  queryClient.invalidateQueries({ queryKey: queryKeys.faintedPokemon(gid), exact: true });
-  queryClient.invalidateQueries({ queryKey: queryKeys.teamSynergy(gid), exact: true });
-}
-
 export const useAddPokemon = (gameFileId: number | null) => {
   const queryClient = useQueryClient();
 
@@ -152,7 +145,8 @@ export const useAddPokemon = (gameFileId: number | null) => {
       const tempId = nextTempId();
       const clientOpId = crypto.randomUUID();
       return runOfflineCapable<Pokemon>({
-        online: () => addPokemon(gid, pokemon),
+        // The same id if it is queued later, so a lost response can't add it twice.
+        online: () => addPokemon(gid, pokemon, clientOpId),
         enqueueOp: async () => {
           await enqueue({
             clientOpId,
@@ -173,22 +167,14 @@ export const useAddPokemon = (gameFileId: number | null) => {
             types: displayTypes ?? [],
             caught_on: pokemon.caught_on ?? null,
           } as unknown as Pokemon;
-          const lists = {
-            pokemon: queryClient.getQueryData<Pokemon[]>(queryKeys.pokemon(gid)) ?? [],
-            party: queryClient.getQueryData<Pokemon[]>(queryKeys.partyPokemon(gid)) ?? [],
-            stored: queryClient.getQueryData<Pokemon[]>(queryKeys.storedPokemon(gid)) ?? [],
-          };
-          const next = applyCatch(lists, optimistic);
-          queryClient.setQueryData(queryKeys.pokemon(gid), next.pokemon);
-          queryClient.setQueryData(queryKeys.partyPokemon(gid), next.party);
-          queryClient.setQueryData(queryKeys.storedPokemon(gid), next.stored);
+          showCatch(queryClient, gid, optimistic);
         },
         offlineResult: () => ({ id: tempId } as unknown as Pokemon),
       });
     },
     onSuccess: () => {
       if (gameFileId && navigator.onLine) {
-        invalidatePokemonLists(queryClient, gameFileId);
+        refreshPokemonLists(queryClient, gameFileId);
       }
     },
   });
@@ -212,14 +198,11 @@ export const useUpdatePokemon = (gameFileId: number | null) => {
             dependsOn: await dependencyFor(pokemonId),
           });
           // Merge every edited field into the cached lists so the edit is
-          // visible immediately offline (null means "no change", matching the
-          // backend's partial-update semantics).
-          const fields: Partial<Pokemon> = {};
-          if (update.nickname != null) fields.nickname = update.nickname;
-          if (update.level != null) fields.level = update.level;
-          if (update.nature != null) fields.nature = update.nature as Pokemon['nature'];
-          if (update.ability != null) fields.ability = update.ability;
-          if (update.moves != null) fields.moves = update.moves;
+          // visible immediately offline. Like the backend: a missing field is
+          // unchanged, null clears it. Status is moved between lists below.
+          const fields = Object.fromEntries(
+            Object.entries(update).filter(([key, value]) => key !== 'status' && value !== undefined && !(key === 'level' && value === null)),
+          ) as Partial<Pokemon>;
           if (Object.keys(fields).length > 0) {
             for (const key of [
               queryKeys.pokemon(gid),
@@ -264,7 +247,7 @@ export const useUpdatePokemon = (gameFileId: number | null) => {
     },
     onSuccess: () => {
       if (gameFileId && navigator.onLine) {
-        invalidatePokemonLists(queryClient, gameFileId);
+        refreshPokemonLists(queryClient, gameFileId);
       }
     },
   });
@@ -285,7 +268,7 @@ export const useUpdatePokemonInGameFile = () => {
       update: PokemonUpdate;
     }) => updatePokemon(gameFileId, pokemonId, update),
     onSuccess: (_data, variables) => {
-      invalidatePokemonLists(queryClient, variables.gameFileId);
+      refreshPokemonLists(queryClient, variables.gameFileId);
     },
   });
 };
@@ -331,7 +314,7 @@ export const useEvolvePokemon = (gameFileId: number | null) => {
     },
     onSuccess: () => {
       if (gameFileId && navigator.onLine) {
-        invalidatePokemonLists(queryClient, gameFileId);
+        refreshPokemonLists(queryClient, gameFileId);
       }
     },
   });
@@ -385,7 +368,7 @@ export const useSwapPokemon = (gameFileId: number | null) => {
     },
     onSuccess: () => {
       if (gameFileId && navigator.onLine) {
-        invalidatePokemonLists(queryClient, gameFileId);
+        refreshPokemonLists(queryClient, gameFileId);
       }
     },
   });
@@ -420,7 +403,7 @@ export const useRemovePokemon = (gameFileId: number | null) => {
     },
     onSuccess: () => {
       if (gameFileId && navigator.onLine) {
-        invalidatePokemonLists(queryClient, gameFileId);
+        refreshPokemonLists(queryClient, gameFileId);
       }
     },
   });
