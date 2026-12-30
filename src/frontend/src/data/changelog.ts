@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.4.1';
+export const APP_VERSION = '3.3.1';
 
 export interface ChangelogHighlight {
   title: string;
@@ -16,7 +16,7 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
-    version: '3.4.1',
+    version: '3.3.1',
     date: '2026-12-30',
     title: 'Bug Fixes',
     changes: [
