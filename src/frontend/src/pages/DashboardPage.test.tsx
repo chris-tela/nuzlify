@@ -85,5 +85,5 @@ test('an empty run has nothing to finish', () => {
 
 test('View Guide says what the guide has for this game', () => {
   render(<DashboardPage />);
-  expect(screen.getByText('Find key encounters and a Nuzlocke walkthrough for Red')).toBeInTheDocument();
+  expect(screen.getByText('Find guaranteed encounters and a Nuzlocke walkthrough for Red')).toBeInTheDocument();
 });

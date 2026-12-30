@@ -555,7 +555,7 @@ export const DashboardPage = () => {
               >
                 <span style={{ fontWeight: 600 }}>View Guide</span>
                 <span style={{ fontSize: '0.8rem', color: 'var(--color-text-secondary)' }}>
-                  Find key encounters and a Nuzlocke walkthrough for {formatGameName(currentGameFile.game_name)}
+                  Find guaranteed encounters and a Nuzlocke walkthrough for {formatGameName(currentGameFile.game_name)}
                 </span>
               </button>
               )}
