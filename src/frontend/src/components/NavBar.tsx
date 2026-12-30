@@ -10,6 +10,7 @@ import { useAuth } from '../hooks/useAuth';
 import { ThemeToggle } from './ThemeToggle';
 import { DiscordIcon, DISCORD_INVITE_URL } from './DiscordIcon';
 import { GitHubIcon, GITHUB_REPO_URL } from './GitHubIcon';
+import { Wordmark } from './Wordmark';
 import { formatGameName } from '../utils/formatGameName';
 
 const NAV_ITEMS = [
@@ -155,15 +156,9 @@ export const NavBar = () => {
       }}>
         <Link
           to="/game-files"
-          style={{
-            fontFamily: 'var(--font-pokemon)',
-            fontSize: isMobile ? '0.6rem' : '0.7rem',
-            color: 'var(--color-pokemon-primary)',
-            textDecoration: 'none',
-            whiteSpace: 'nowrap',
-          }}
+          style={{ flexShrink: 0 }}
         >
-          Nuzlocke Tracker
+          <Wordmark width={isMobile ? 90 : 120} />
         </Link>
         {showNav && (
           <span style={{

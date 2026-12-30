@@ -17,7 +17,7 @@ export function AppFooter() {
         color: 'var(--color-text-secondary)',
       }}
     >
-      Nuzlocke Tracker v{APP_VERSION}
+      Nuzlify v{APP_VERSION}
       <span style={{ margin: '0 6px' }}>·</span>
       <Link
         to="/faq"

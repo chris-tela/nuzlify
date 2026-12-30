@@ -40,19 +40,7 @@
 }
 
 .lp-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-pokemon);
-  font-size: 0.8rem;
-  color: var(--color-text-primary);
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.lp-brand img {
-  width: 28px;
-  height: 28px;
+  justify-self: start;
 }
 
 .lp-nav {

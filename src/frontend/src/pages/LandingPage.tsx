@@ -18,6 +18,7 @@ import trainerShotLight from '../images/landing/trainer-light.webp';
 import calculatorShotLight from '../images/landing/calculator-light.webp';
 import { DiscordCard } from '../components/DiscordCard';
 import { AppFooter } from '../components/AppFooter';
+import { Wordmark } from '../components/Wordmark';
 import './LandingPage.css';
 
 /* ------------------------------------------------------------------ */
@@ -467,7 +468,7 @@ export const LandingPage = () => {
         '@type': 'Organization',
         name: 'Nuzlify',
         url: 'https://nuzlify.com',
-        logo: 'https://nuzlify.com/favicon-32x32.png',
+        logo: 'https://nuzlify.com/icon-512x512.png',
         sameAs: ['https://discord.gg/6SWTENNcaM', 'https://github.com/chris-tela/nuzlify'],
       },
       {
@@ -484,8 +485,7 @@ export const LandingPage = () => {
       <div className="lp-container">
         <header className="lp-header">
           <Link to="/" className="lp-brand">
-            <img src="/icon-192x192.png" alt="" width={28} height={28} />
-            Nuzlify
+            <Wordmark width={130} />
           </Link>
           <nav className="lp-nav" aria-label="Main">
             <Link to="/maps">Route Maps</Link>
