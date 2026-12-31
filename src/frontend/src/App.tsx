@@ -56,6 +56,7 @@ const XYGuidePage = named(() => import('./pages/guides/XYGuidePage'), 'XYGuidePa
 const ORASGuidePage = named(() => import('./pages/guides/ORASGuidePage'), 'ORASGuidePage');
 const SMGuidePage = named(() => import('./pages/guides/SMGuidePage'), 'SMGuidePage');
 const USUMGuidePage = named(() => import('./pages/guides/USUMGuidePage'), 'USUMGuidePage');
+const RadicalRedGuidePage = named(() => import('./pages/guides/RadicalRedGuidePage'), 'RadicalRedGuidePage');
 const UnboundGuidePage = named(() => import('./pages/guides/UnboundGuidePage'), 'UnboundGuidePage');
 const BDSPGuidePage = named(() => import('./pages/guides/BDSPGuidePage'), 'BDSPGuidePage');
 const RenegadePlatinumGuidePage = named(() => import('./pages/guides/RenegadePlatinumGuidePage'), 'RenegadePlatinumGuidePage');
@@ -181,6 +182,7 @@ function App() {
       <Route path="/guides/renegade-platinum" element={<RenegadePlatinumGuidePage />} />
       <Route path="/guides/emerald-kaizo" element={<EmeraldKaizoGuidePage />} />
       <Route path="/guides/run-and-bun" element={<RunAndBunGuidePage />} />
+      <Route path="/guides/radical-red" element={<RadicalRedGuidePage />} />
       <Route path="/guides/blaze-black-2-volt-white-2-redux" element={<BB2VW2ReduxGuidePage />} />
       <Route path="/info" element={<><InfoPage /><AppFooter /></>} />
 

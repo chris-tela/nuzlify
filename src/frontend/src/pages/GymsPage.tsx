@@ -17,7 +17,7 @@ import { useVersion } from '../hooks/useVersions';
 import { getErrorDetail } from '../utils/errorHandler';
 import type { GymRosterEntry, GymSubtype, GymSummary } from '../types/gym';
 import type { Trainer } from '../types/trainer';
-import { DIFFICULTY_TIERS } from '../utils/romhackMeta';
+import { difficultiesFor } from '../utils/romhackMeta';
 
 interface GymData extends GymSummary {
   pokemon?: GymRosterEntry[];
@@ -405,7 +405,7 @@ export const GymsPage = () => {
   const { data: versionData } = useVersion(gameName);
   const generation = versionData?.species_generation ?? versionData?.generation_id ?? null;
 
-  const availableDifficulties = gameName ? DIFFICULTY_TIERS[gameName] ?? null : null;
+  const availableDifficulties = difficultiesFor(gameName);
   const [selectedDifficulty, setSelectedDifficulty] = useState<string | undefined>(undefined);
   const activeDifficulty = availableDifficulties
     ? (selectedDifficulty ?? availableDifficulties[0])

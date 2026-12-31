@@ -170,3 +170,8 @@ export function resolveItemSpriteUrl(itemName: string): string | null {
   const base = normalizeBaseUrl(API_BASE_URL);
   return `${base}/assets/sprites/items/${slug}.webp`;
 }
+
+/** Item art doesn't exist for every hack's items: show the name alone instead of a broken image. */
+export function hideBrokenImage(event: { currentTarget: HTMLImageElement }): void {
+  event.currentTarget.style.display = 'none';
+}

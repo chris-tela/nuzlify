@@ -12,7 +12,7 @@ Nuzlify (https://nuzlify.com) is a free Pokémon Nuzlocke tracker. Its public pa
 - **Route pages** (`/maps/<game>/<place>`): every wild Pokémon there, with method, levels, rate and version.
 - **Damage calculator** (`/damage-calculator`), **FAQ** (`/faq`).
 
-Supported games include Red/Blue/Yellow through Ultra Sun/Ultra Moon and Brilliant Diamond/Shining Pearl, plus Pokémon Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2/Volt White 2 Redux and Odyssey.
+Supported games include Red/Blue/Yellow through Ultra Sun/Ultra Moon and Brilliant Diamond/Shining Pearl, plus Pokémon Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2/Volt White 2 Redux, Odyssey and Radical Red.
 
 ## How to look things up
 

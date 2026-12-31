@@ -129,6 +129,11 @@
                   "minimum": 1,
                   "maximum": 100
                 },
+                "level_offset": {
+                  "type": "integer",
+                  "maximum": 0,
+                  "description": "For a Pokémon that scales: its level minus the player's highest level (-2 for \"highest level - 2\"). \"level\" is then the one for a player at the level cap. The app shows the level for the player's own team."
+                },
                 "gender": {
                   "type": [
                     "string",

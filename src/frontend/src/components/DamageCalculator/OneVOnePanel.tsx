@@ -7,7 +7,7 @@ import { FieldSettingsModal, getActiveFieldTags } from './FieldSettingsModal';
 import { StatStagesModal, getActiveBoostTags } from './StatStagesModal';
 import { PencilIcon } from '../PencilIcon';
 import { PokemonTypeBadge } from '../PokemonTypeBadge';
-import { hideMissingSprite, resolvePokemonSpriteUrl, resolveItemSpriteUrl } from '../../utils/spriteResolvers';
+import { hideMissingSprite, resolvePokemonSpriteUrl, resolveItemSpriteUrl, hideBrokenImage } from '../../utils/spriteResolvers';
 import { getTrainerMoveDetails, getAbilityDescriptions, getItemDescriptions } from '../../services/trainerService';
 import type { Pokemon } from '../../types/pokemon';
 import type { TrainerPokemon, TrainerPokemonStats, TrainerMoveDetail } from '../../types/trainer';
@@ -153,12 +153,12 @@ export function OneVOnePanel({
   const [megaEvolve, setMegaEvolve] = useState(false);
   const [oppMegaEvolve, setOppMegaEvolve] = useState(false);
   const userMegaForm = useMemo(
-    () => getMegaForm(userPokemon?.name ?? '', userPokemon?.held_item, gen),
-    [userPokemon?.name, userPokemon?.held_item, gen],
+    () => getMegaForm(userPokemon?.name ?? '', userPokemon?.held_item, gen, gameName),
+    [userPokemon?.name, userPokemon?.held_item, gen, gameName],
   );
   const oppMegaForm = useMemo(
-    () => getMegaForm(trainerPokemon?.name ?? '', trainerPokemon?.item, gen),
-    [trainerPokemon?.name, trainerPokemon?.item, gen],
+    () => getMegaForm(trainerPokemon?.name ?? '', trainerPokemon?.item, gen, gameName),
+    [trainerPokemon?.name, trainerPokemon?.item, gen, gameName],
   );
   if (useKeyChange(userPokemon?.id)) setMegaEvolve(false);
   if (useKeyChange(trainerPokemon?.name)) setOppMegaEvolve(false);
@@ -263,7 +263,7 @@ export function OneVOnePanel({
     if (missing.length === 0) return;
 
     let cancelled = false;
-    getItemDescriptions(missing).then(results => {
+    getItemDescriptions(missing, gameName).then(results => {
       if (cancelled) return;
       setItemDescs(prev => {
         const next = { ...prev };
@@ -765,7 +765,7 @@ export function OneVOnePanel({
               >
                 <span style={{ fontSize: '0.7rem', fontWeight: 700, color: textSecondary }}>Item </span>
                 {itemSprite && (
-                  <img src={itemSprite} alt="" width={14} height={14} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
+                  <img src={itemSprite} alt="" onError={hideBrokenImage} width={14} height={14} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
                 )}
                 <span style={{
                   cursor: itemDesc ? 'help' : 'default',
@@ -793,7 +793,7 @@ export function OneVOnePanel({
                     pointerEvents: 'none',
                   }}>
                     {itemSprite && (
-                      <img src={itemSprite} alt="" width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
+                      <img src={itemSprite} alt="" onError={hideBrokenImage} width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
                     )}
                     {itemDesc}
                   </div>

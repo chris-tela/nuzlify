@@ -19,7 +19,10 @@ import {
 } from '../utils/pokemonFilter';
 import type { Trainer } from '../types/trainer';
 import { useKeyChange } from '../hooks/useKeyChange';
-import { DIFFICULTY_TIERS, romhackFor } from '../utils/romhackMeta';
+import { difficultiesFor, romhackFor } from '../utils/romhackMeta';
+import { ScaledLevelSwitch } from '../components/ScaledLevelSwitch';
+import { useScaledLevels } from '../hooks/useScaledLevels';
+import { hasScaledLevels, scaleTrainer } from '../utils/scaledLevels';
 
 const TRAINERS_PER_PAGE = 20;
 type ScopeMode = 'all' | 'important';
@@ -37,7 +40,7 @@ export const TrainersPage = () => {
   const starter: string | undefined =
     currentGameFile?.starter_selected ?? searchParams.get('starter') ?? undefined;
 
-  const availableDifficulties = gameName ? DIFFICULTY_TIERS[gameName] ?? null : null;
+  const availableDifficulties = useMemo(() => difficultiesFor(gameName), [gameName]);
   const [selectedDifficulty, setSelectedDifficulty] = useState<string | undefined>(undefined);
   // Links in from the gyms page carry the difficulty the user was viewing, so
   // the scouted trainer matches that tier. Validated against the known options
@@ -59,6 +62,8 @@ export const TrainersPage = () => {
 
   const { data: allTrainers = [], isLoading: isLoadingAll, isError: isTrainersError, error: trainersError } = useTrainersByGame(gameName, activeDifficulty);
   const { data: partyPokemon = [], isLoading: isLoadingParty } = usePartyPokemon(gameFileId);
+  const scaled = useMemo(() => hasScaledLevels(allTrainers), [allTrainers]);
+  const { basis, setBasis, teamLevel, highest } = useScaledLevels(partyPokemon);
   const { data: versionGyms = [] } = useVersionGyms(gameName, activeDifficulty);
   const { data: gymProgress } = useGymProgress(gameFileId);
   const searchTermFromParams = searchParams.get('search')?.trim() ?? '';
@@ -250,8 +255,8 @@ export const TrainersPage = () => {
   }, [visibleTrainers, pokemonFilter, activePokemonOption, activeGymCheckpoint, postGymFromBadges]);
 
   const displayedTrainers = useMemo(
-    () => visibleTrainers.slice(0, displayedTrainerCount),
-    [visibleTrainers, displayedTrainerCount]
+    () => visibleTrainers.slice(0, displayedTrainerCount).map((t) => scaleTrainer(t, highest)),
+    [visibleTrainers, displayedTrainerCount, highest]
   );
   const hasMore = displayedTrainerCount < visibleTrainers.length;
 
@@ -602,6 +607,12 @@ export const TrainersPage = () => {
             </div>
           )}
         </div>
+
+        {scaled && (
+          <div className="card">
+            <ScaledLevelSwitch basis={basis} teamLevel={teamLevel} onChange={setBasis} />
+          </div>
+        )}
 
         <div
           className="card"

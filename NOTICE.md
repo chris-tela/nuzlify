@@ -52,3 +52,10 @@ Pokémon character names are trademarks of Nintendo.
   and Pokédex workbooks and the sea map its data comes from. Everyone credited
   on the hack's page is listed in
   [its README](src/data/rom_hacks/pokemon_odyssey/README.md#credits).
+- soupercell and the Radical Red team for
+  [Pokémon Radical Red](https://dex.radicalred.net/) and its boss and location
+  sheets, JwowSquared for the
+  [Pokédex](https://github.com/JwowSquared/Radical-Red-Pokedex) most of its data
+  comes from, and Apecio for [collecting the documents](https://apescasio.fr/apecio/docs/).
+  The cover art is a fan edit shared on Reddit. See
+  [its README](src/data/rom_hacks/pokemon_radical_red/README.md#sources).

@@ -168,7 +168,7 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
               </Field>
               )}
               <Field title="Held Item">
-                <ItemSearchInput value={heldItem} onChange={setHeldItem} placeholder="Search item..." />
+                <ItemSearchInput value={heldItem} onChange={setHeldItem} placeholder="Search item..." gameName={gameName} />
               </Field>
             </div>
 

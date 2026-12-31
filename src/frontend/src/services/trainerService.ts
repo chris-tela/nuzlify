@@ -1,5 +1,5 @@
 import { apiHelpers } from './api';
-import { withHackAbilities, withHackMoveDetails, withHackMoveResults } from '../utils/romhackBattle';
+import { withHackAbilities, withHackMoveDetails, withHackMoveResults, withHackItems, withHackItemResults } from '../utils/romhackBattle';
 import type { Trainer, TrainerMatchupResponse, TrainerMoveDetail } from '../types/trainer';
 
 export const getTrainersByGame = async (
@@ -55,12 +55,14 @@ export const getAbilityDescriptions = async (
 
 export const getItemDescriptions = async (
   names: string[],
+  gameName?: string | null,
 ): Promise<{ name: string; description: string | null; sprite: string | null }[]> => {
   if (!names.length) return [];
-  return await apiHelpers.post<{ name: string; description: string | null; sprite: string | null }[]>(
+  const results = await apiHelpers.post<{ name: string; description: string | null; sprite: string | null }[]>(
     '/api/items/batch',
     { names },
   );
+  return withHackItems(gameName, results);
 };
 
 export interface ItemSearchResult {
@@ -72,13 +74,15 @@ export interface ItemSearchResult {
 export const searchItems = async (
   q: string,
   limit: number = 20,
+  gameName?: string | null,
 ): Promise<ItemSearchResult[]> => {
   const params = new URLSearchParams();
   params.set('q', q);
   params.set('limit', String(limit));
-  return await apiHelpers.get<ItemSearchResult[]>(
+  const results = await apiHelpers.get<ItemSearchResult[]>(
     `/api/items/search?${params.toString()}`,
   );
+  return withHackItemResults(gameName, q, results);
 };
 
 export const searchTrainerMoves = async (

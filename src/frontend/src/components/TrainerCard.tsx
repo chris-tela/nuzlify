@@ -9,7 +9,7 @@ import type {
 import {
   resolvePokemonSpriteUrl,
   resolveTrainerSpriteUrl,
-  resolveItemSpriteUrl,
+  resolveItemSpriteUrl, hideBrokenImage,
 } from '../utils/spriteResolvers';
 import { PokemonTypeBadge } from './PokemonTypeBadge';
 import { getTrainerMatchupSynergy, getAbilityDescriptions, getItemDescriptions } from '../services/trainerService';
@@ -19,6 +19,9 @@ import { resolveTrainerSpriteFallbackUrl } from '../utils/trainerSpriteFallback'
 import { useTheme } from '../contexts/ThemeContext';
 import { importanceSubtitle } from '../utils/trainerImportance';
 import { levelCapFor } from '../utils/levelCaps';
+import { isStarterFight } from '../utils/romhackMeta';
+import { fightEffectFor } from '../utils/romhackBattle';
+import { levelRule } from '../utils/scaledLevels';
 const STAT_BAR_DISPLAY_MAX = 170;
 
 const IMPORTANCE_BADGES: Record<string, { color: string; label: string }> = {
@@ -83,7 +86,7 @@ const KNOWN_POKEMON_FIELDS = new Set([
   'ivs',
   'dvs',
   'evs',
-  'base_stats', // for the damage calculator; the card shows the final stats
+  'base_stats', 'level_offset', // for the damage calculator; the card shows the final stats
 ]);
 
 interface TrainerCardProps {
@@ -148,7 +151,7 @@ export function TrainerCard({
   const { theme } = useTheme();
   const isLightTheme = theme === 'light';
   const levelCap = levelCapFor(trainer);
-  const subtitle = [importanceSubtitle(trainer), levelCap && `Level cap ${levelCap.cap}`]
+  const subtitle = [importanceSubtitle(trainer), levelCap && `Level cap ${levelCap.cap}`, fightEffectFor(trainer)]
     .filter(Boolean)
     .join(' · ');
   const [isExpanded, setIsExpanded] = useState(defaultExpanded);
@@ -162,10 +165,7 @@ export function TrainerCard({
   const badge = trainer.importance_reason ? IMPORTANCE_BADGES[trainer.importance_reason] : null;
   const highlightColor = highlight && badge ? badge.color : null;
   const trainerSpriteUrl = resolveTrainerSpriteUrl(trainer.trainer_image);
-  const starterMatch =
-    !!selectedStarter &&
-    !!trainer.starter_filter &&
-    trainer.starter_filter.toLowerCase() === selectedStarter.toLowerCase();
+  const starterMatch = isStarterFight(trainer.game_names, trainer.starter_filter, selectedStarter);
   // A fight that only happens in the player's version.
   const versionOnly = trainer.version_filter?.toLowerCase() ?? null;
   const versionMatch = !!versionOnly && !!selectedVersion && versionOnly === selectedVersion.toLowerCase();
@@ -259,7 +259,7 @@ export function TrainerCard({
     if (isExpanded && allItemNames.length > 0) {
       const missing = allItemNames.filter(n => !(n in itemDescs));
       if (missing.length > 0) {
-        getItemDescriptions(missing).then(results => {
+        getItemDescriptions(missing, trainer.game_names[0]).then(results => {
           setItemDescs(prev => {
             const next = { ...prev };
             for (const r of results) next[r.name] = { description: r.description, sprite: r.sprite };
@@ -471,7 +471,7 @@ export function TrainerCard({
               <button
                 type="button"
                 className="btn btn-primary"
-                onClick={() => navigate(`/damage-calculator?trainer=${trainer.id}`)}
+                onClick={() => navigate(`/damage-calculator?trainer=${trainer.id}${trainer.difficulty ? `&difficulty=${encodeURIComponent(trainer.difficulty)}` : ''}`)}
                 style={{
                   width: '100%',
                   fontSize: '0.8rem',
@@ -613,7 +613,11 @@ function PokemonBattlePanel({
                   ))}
                 </div>
               </div>
-              <div style={{ color: isLightTheme ? '#1D4ED8' : '#93C5FD', fontSize: '0.8rem', fontWeight: 600 }}>Lv. {pokemon.level}</div>
+              <div style={{ color: isLightTheme ? '#1D4ED8' : '#93C5FD', fontSize: '0.8rem', fontWeight: 600 }}>Lv. {pokemon.level}
+                {levelRule(pokemon) && (
+                  <span style={{ fontWeight: 500, fontSize: '0.72rem', color: isLightTheme ? '#64748B' : '#94A3B8' }}> ({levelRule(pokemon)})</span>
+                )}
+              </div>
             </div>
           </div>
 
@@ -961,7 +965,7 @@ function InfoItem({
         gap: 4,
       }}>
         {spriteUrl && displayValue && (
-          <img src={spriteUrl} alt="" width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
+          <img src={spriteUrl} alt="" onError={hideBrokenImage} width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
         )}
         {displayValue}
       </span>
@@ -985,7 +989,7 @@ function InfoItem({
           pointerEvents: 'none',
         }}>
           {spriteUrl && (
-            <img src={spriteUrl} alt="" width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
+            <img src={spriteUrl} alt="" onError={hideBrokenImage} width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
           )}
           {tooltip}
         </div>

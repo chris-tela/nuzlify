@@ -1,0 +1,262 @@
+{
+  "cover_art": "radical-red.webp",
+  "game": "Pokemon Radical Red",
+  "display_name": "Radical Red",
+  "slug": "radical-red",
+  "version": "4.1",
+  "base_game": "Pokemon FireRed",
+  "region": "Kanto",
+  "region_name": "kanto",
+  "species_generation": 9,
+  "starters": [
+    "bulbasaur",
+    "charmander",
+    "squirtle",
+    "chikorita",
+    "cyndaquil",
+    "totodile",
+    "treecko",
+    "torchic",
+    "mudkip",
+    "turtwig",
+    "chimchar",
+    "piplup",
+    "snivy",
+    "tepig",
+    "oshawott",
+    "chespin",
+    "fennekin",
+    "froakie",
+    "sprigatito",
+    "fuecoco",
+    "quaxly",
+    "rowlet",
+    "litten",
+    "popplio",
+    "grookey",
+    "scorbunny",
+    "sobble"
+  ],
+  "variants": [
+    "complete"
+  ],
+  "default_variant": "complete",
+  "difficulties": [
+    "Normal",
+    "Hardcore"
+  ],
+  "level_caps": [
+    {
+      "boss": "Leader Brock",
+      "trainer_name": "Leader Brock",
+      "location": "Pewter City Gym",
+      "battle_order": 18,
+      "cap": 15,
+      "cap_by_difficulty": {
+        "Hardcore": 16
+      }
+    },
+    {
+      "boss": "Rocket Admin Archer",
+      "trainer_name": "Rocket Admin Archer",
+      "location": "Mt. Moon B2F",
+      "battle_order": 39,
+      "cap": 22,
+      "cap_by_difficulty": {
+        "Hardcore": 23
+      }
+    },
+    {
+      "boss": "Leader Misty",
+      "trainer_name": "Leader Misty",
+      "location": "Cerulean City Gym",
+      "battle_order": 63,
+      "cap": 27,
+      "cap_by_difficulty": {
+        "Hardcore": 28
+      }
+    },
+    {
+      "boss": "Leader Lt. Surge",
+      "trainer_name": "Leader Lt. Surge",
+      "location": "Vermilion City Gym",
+      "battle_order": 103,
+      "cap": 34,
+      "cap_by_difficulty": {
+        "Hardcore": 36
+      }
+    },
+    {
+      "boss": "Leader Erika",
+      "trainer_name": "Leader Erika",
+      "location": "Celadon City Gym",
+      "battle_order": 184,
+      "cap": 44
+    },
+    {
+      "boss": "Boss Giovanni (Rocket Hideout)",
+      "trainer_name": "Boss Giovanni",
+      "location": "Rocket Hideout B4F",
+      "battle_order": 198,
+      "cap": 47
+    },
+    {
+      "boss": "Rocket Admins Ariana & Archer",
+      "trainer_name": "Rocket Admin Archer",
+      "location": "Silph Co. 11F",
+      "battle_order": 238,
+      "cap": 56
+    },
+    {
+      "boss": "Boss Giovanni (Silph Co.)",
+      "trainer_name": "Boss Giovanni",
+      "location": "Silph Co. 11F",
+      "battle_order": 239,
+      "cap": 57
+    },
+    {
+      "boss": "Leader Sabrina",
+      "trainer_name": "Leader Sabrina",
+      "location": "Saffron City Gym",
+      "battle_order": 251,
+      "cap": 59
+    },
+    {
+      "boss": "Leader Koga",
+      "trainer_name": "Leader Koga",
+      "location": "Fuchsia City Gym",
+      "battle_order": 320,
+      "cap": 68
+    },
+    {
+      "boss": "PkMn Trainer May",
+      "trainer_name": "PkMn Trainer May",
+      "location": "Cinnabar Island",
+      "battle_order": 358,
+      "cap": 73
+    },
+    {
+      "boss": "Leader Blaine",
+      "trainer_name": "Leader Blaine",
+      "location": "Cinnabar Island Gym",
+      "battle_order": 373,
+      "cap": 76
+    },
+    {
+      "boss": "Rocket Admins Ariana & Archer (Cerulean Cave)",
+      "trainer_name": "Rocket Admin Ariana",
+      "location": "Cerulean Cave 1F",
+      "battle_order": 379,
+      "cap": 79
+    },
+    {
+      "boss": "Boss Giovanni (Cerulean Cave)",
+      "trainer_name": "Boss Giovanni",
+      "location": "Cerulean Cave B1F",
+      "battle_order": 381,
+      "cap": 80
+    },
+    {
+      "boss": "Leader Clair",
+      "trainer_name": "Leader Clair",
+      "location": "Viridian City Gym",
+      "battle_order": 384,
+      "cap": 81
+    },
+    {
+      "boss": "PkMn Trainer Brendan",
+      "trainer_name": "PkMn Trainer Brendan",
+      "location": "Route 23",
+      "battle_order": 390,
+      "cap": 82
+    },
+    {
+      "boss": "Elite Four & Champion Blue",
+      "trainer_name": "Champion Blue",
+      "location": "Pokemon League",
+      "battle_order": 414,
+      "cap": 85
+    }
+  ],
+  "extra_species": [
+    "blitzle-sevii",
+    "carnivine-sevii",
+    "centiskorch-sevii",
+    "centiskorch-sevii-mega",
+    "chillet",
+    "clauncher-sevii",
+    "clawitzer-sevii",
+    "dhelmise-sevii",
+    "dialga-primal",
+    "dodrio-sevii",
+    "doduo-sevii",
+    "feebas-sevii",
+    "lokix-sevii",
+    "mantine-sevii",
+    "mantyke-sevii",
+    "milotic-sevii",
+    "noibat-sevii",
+    "noivern-sevii",
+    "nymble-sevii",
+    "pikachu-flying",
+    "pikachu-surfing",
+    "sizzlipede-sevii",
+    "teddiursa-sevii",
+    "ursaring-sevii",
+    "wishiwashi-sevii",
+    "wishiwashi-sevii-school",
+    "zebstrika-sevii"
+  ],
+  "sources": {
+    "docs": "https://apescasio.fr/apecio/docs/",
+    "dex": "https://dex.radicalred.net/",
+    "dex_data": "https://raw.githubusercontent.com/JwowSquared/Radical-Red-Pokedex/master/data.js",
+    "calculator": "https://calc.radicalred.net/",
+    "bosses_hardcore": "https://docs.google.com/spreadsheets/d/1jDbKFA30xo8csPHZNLtsmqs781bW_Xb9mKoPYyE6KK8",
+    "bosses_normal": "https://docs.google.com/spreadsheets/d/1ES8L4OzeJ8rCuMWFNvrDaZKArqR7Vys2ytFxjx2pbwE",
+    "locations": "https://docs.google.com/spreadsheets/d/15mUFUcN8250hRL7iUOJPX0s1rMcgVuJPuHANioL4o2o"
+  },
+  "pipeline": [
+    "parsers/parse_all.py",
+    "src/backend/populate_romhack.py"
+  ],
+  "starter_groups": {
+    "a Grass starter": [
+      "bulbasaur",
+      "chikorita",
+      "treecko",
+      "turtwig",
+      "snivy",
+      "chespin",
+      "sprigatito",
+      "rowlet",
+      "grookey"
+    ],
+    "a Fire starter": [
+      "charmander",
+      "cyndaquil",
+      "torchic",
+      "chimchar",
+      "tepig",
+      "fennekin",
+      "fuecoco",
+      "litten",
+      "scorbunny"
+    ],
+    "a Water starter": [
+      "squirtle",
+      "totodile",
+      "mudkip",
+      "piplup",
+      "oshawott",
+      "froakie",
+      "quaxly",
+      "popplio",
+      "sobble"
+    ]
+  },
+  "loader": {
+    "trainer_stats_generation": null,
+    "add_trainer_locations": true
+  }
+}

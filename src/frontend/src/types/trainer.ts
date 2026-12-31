@@ -12,6 +12,8 @@ export interface TrainerPokemon {
   poke_id: number | null;
   index?: string | null;
   level: number;
+  /** Its level minus the player's highest level, for trainers that scale (utils/scaledLevels). */
+  level_offset?: number | null;
   types?: string[] | null;
   ability?: string | null;
   item?: string | null;

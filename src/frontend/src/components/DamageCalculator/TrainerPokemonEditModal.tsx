@@ -203,7 +203,7 @@ export function TrainerPokemonEditModal({ original, current, gen, gameName, onSa
           {gen >= 2 && (
             <div>
               <label style={labelStyle}>Held Item</label>
-              <ItemSearchInput value={item} onChange={setItem} placeholder="Search item..." />
+              <ItemSearchInput value={item} onChange={setItem} placeholder="Search item..." gameName={gameName} />
             </div>
           )}
         </div>

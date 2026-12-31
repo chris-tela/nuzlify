@@ -2,13 +2,15 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTheme } from '../contexts/ThemeContext';
 import { useAsyncSearch } from '../hooks/useAsyncSearch';
 import { searchItems, getItemDescriptions } from '../services/trainerService';
-import { resolveItemSpriteUrl } from '../utils/spriteResolvers';
+import { resolveItemSpriteUrl, hideBrokenImage } from '../utils/spriteResolvers';
 import { useKeyChange } from '../hooks/useKeyChange';
 
 interface ItemSearchInputProps {
   value: string;
   onChange: (slug: string) => void;
   placeholder?: string;
+  /** The run's game: a hack may have items of its own. */
+  gameName?: string | null;
 }
 
 function itemSlugToDisplayName(slug: string): string {
@@ -22,6 +24,7 @@ export function ItemSearchInput({
   value,
   onChange,
   placeholder = 'Search item...',
+  gameName,
 }: ItemSearchInputProps) {
   const { theme } = useTheme();
   const isLight = theme === 'light';
@@ -36,11 +39,11 @@ export function ItemSearchInput({
   useEffect(() => {
     if (!value) return;
     let cancelled = false;
-    getItemDescriptions([value]).then(rows => {
+    getItemDescriptions([value], gameName).then(rows => {
       if (!cancelled && rows[0]?.description) setItemDesc(rows[0].description);
     }).catch(() => {});
     return () => { cancelled = true; };
-  }, [value]);
+  }, [value, gameName]);
 
   const [debouncedQ, setDebouncedQ] = useState('');
   useEffect(() => {
@@ -48,7 +51,7 @@ export function ItemSearchInput({
     return () => window.clearTimeout(t);
   }, [q]);
 
-  const { results, loading } = useAsyncSearch(debouncedQ, focused, () => searchItems(debouncedQ));
+  const { results, loading } = useAsyncSearch(debouncedQ, focused, () => searchItems(debouncedQ, undefined, gameName));
 
   useEffect(() => {
     const handler = (e: MouseEvent) => {
@@ -98,7 +101,7 @@ export function ItemSearchInput({
         }}
       >
         {spriteUrl && (
-          <img src={spriteUrl} alt="" width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
+          <img src={spriteUrl} alt="" onError={hideBrokenImage} width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
         )}
         <span style={{ flex: 1 }}>{itemSlugToDisplayName(value)}</span>
         <button
@@ -136,7 +139,7 @@ export function ItemSearchInput({
             pointerEvents: 'none',
           }}>
             {spriteUrl && (
-              <img src={spriteUrl} alt="" width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
+              <img src={spriteUrl} alt="" onError={hideBrokenImage} width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
             )}
             {itemDesc}
           </div>
@@ -216,7 +219,7 @@ export function ItemSearchInput({
                   }}
                 >
                   {spriteUrl && (
-                    <img src={spriteUrl} alt="" width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
+                    <img src={spriteUrl} alt="" onError={hideBrokenImage} width={16} height={16} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
                   )}
                   <span style={{ flex: 1 }}>{itemSlugToDisplayName(row.name)}</span>
                   {row.description && (
@@ -253,7 +256,7 @@ export function ItemSearchInput({
                     pointerEvents: 'none',
                   }}>
                     {spriteUrl && (
-                      <img src={spriteUrl} alt="" width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
+                      <img src={spriteUrl} alt="" onError={hideBrokenImage} width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
                     )}
                     {row.description}
                   </div>

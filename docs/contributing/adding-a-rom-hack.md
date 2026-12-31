@@ -60,6 +60,8 @@ the hack, so there is no other file to register it in:
 | `region`, `region_name` | The region; `region_name` is the lower-case key stored on the rows and defaults to the first word of `region` |
 | `cover_art` | The box art's file name in `src/frontend/public/images/games/`. Leave it out: the art is Nintendo's and isn't in this repository, so a maintainer adds it. Without it the game list shows a plain placeholder. Never commit box art |
 | `extra_species` | `lookup_name` values that aren't real species (props, dummies, new evolutions), so the validator accepts them. They get stats if `species/complete_overlay.json` has them |
+| `difficulties` | The difficulty modes, the default first, spelled as in each trainer's `difficulty`. The trainer, gym and calculator pages get a menu for them. If a level cap differs by mode, add `cap_by_difficulty` to it |
+| `starter_groups` | For hacks with many starters where a rival's team depends on the kind you chose: each `starter_filter` and the starters it covers |
 | `trainer_notes` | A sentence on what your trainer data leaves out ("Boss fights only"), shown on the Trainers page. Leave it out when the data is complete |
 | `loader` | Options for the loader; you rarely need them (see `meta.schema.json`) |
 
@@ -73,8 +75,11 @@ If the hack changes the type chart, moves or abilities, also write a
 ([`battle.schema.json`](../../src/data/rom_hacks/schema/battle.schema.json)
 describes it). The damage calculator, move details and team synergy then use the
 hack's rules. Pokémon Odyssey, which swaps Fairy for its own Aether type, is the
-example to copy. Changed types, abilities and base stats of species go in
-`species/complete_overlay.json` instead.
+example to copy. Changed types, abilities, base stats and evolutions of species
+go in `species/complete_overlay.json` instead. Radical Red
+(`pokemon_radical_red/parsers/parse_species.py`) changes all four, and its
+`battle.json` also lists the hack's Mega Evolutions and the special rules of
+single fights.
 
 The template's `meta.json` has an example of each, and
 [`meta.schema.json`](../../src/data/rom_hacks/schema/meta.schema.json)

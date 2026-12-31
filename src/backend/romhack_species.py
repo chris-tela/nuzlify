@@ -1,11 +1,12 @@
 """Hack-scoped species overlays (Renegade Platinum / BB2 VW2 Redux Complete).
 
 Classic / Complete is a species patch, not a trainer-difficulty fork.
-Complete rows overlay types, abilities, and BST on top of AllPokemon.
+Complete rows overlay types, abilities, BST and evolutions on top of AllPokemon.
 Classic uses the hack's mechanics generation past_* data with no overlay.
 """
 from __future__ import annotations
 
+import copy
 import json
 from functools import lru_cache
 from types import SimpleNamespace
@@ -104,6 +105,14 @@ def resolve_abilities(pokemon, game_name: str | None, variant: str | None) -> li
     return list(pokemon.abilities or [])
 
 
+def resolve_evolutions(pokemon, game_name: str | None, variant: str | None) -> list | None:
+    """A copy of the evolutions, in the hack's version when its overlay lists them."""
+    row = overlay_row(game_name, variant, getattr(pokemon, "name", None), getattr(pokemon, "poke_id", None))
+    if row and row.get("evolution_data") is not None:
+        return copy.deepcopy(row["evolution_data"])
+    return copy.deepcopy(pokemon.evolution_data)
+
+
 def overlay_base_stats(pokemon, game_name: str | None, variant: str | None) -> dict | None:
     """Return Complete BST overrides, or None to use the generation path."""
     row = overlay_row(game_name, variant, getattr(pokemon, "name", None), getattr(pokemon, "poke_id", None))
@@ -122,7 +131,7 @@ def overlay_base_stats(pokemon, game_name: str | None, variant: str | None) -> d
 
 
 def patched_pokemon(pokemon, overlay: dict | None):
-    """Shallow copy of an AllPokemon-like object with overlay BST/types/abilities."""
+    """Shallow copy of an AllPokemon-like object with overlay BST/types/abilities/evolutions."""
     if not overlay:
         return pokemon
     ns = SimpleNamespace(
@@ -139,6 +148,6 @@ def patched_pokemon(pokemon, overlay: dict | None):
         base_speed=overlay.get("base_speed", pokemon.base_speed),
         past_base_stats=None if any(k in overlay for k in STAT_KEYS) else getattr(pokemon, "past_base_stats", None),
         weight=getattr(pokemon, "weight", 0),
-        evolution_data=getattr(pokemon, "evolution_data", None),
+        evolution_data=overlay.get("evolution_data", getattr(pokemon, "evolution_data", None)),
     )
     return ns

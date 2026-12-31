@@ -51,7 +51,20 @@
           "priority": {"type": "integer"},
           "drain": {"type": "boolean"},
           "doubles_on_status": {"type": "boolean", "description": "Double power against a target with a status condition."},
-          "calc_as": {"type": "string", "description": "Official move whose damage formula it uses, e.g. \"Night Shade\"."}
+          "calc_as": {"type": "string", "description": "Official move whose damage formula it uses, e.g. \"Night Shade\"."},
+          "extends": {
+            "type": "string",
+            "description": "Official move this one is a change of. What isn't given here (drain, recoil, number of hits, always a critical hit, ...) stays as in that move."
+          },
+          "flags": {
+            "type": "object",
+            "additionalProperties": {"type": "boolean"},
+            "description": "Move flags the hack sets or clears, by their @smogon/calc names: contact, punch, bite, slicing, sound, pulse, bullet, wind."
+          },
+          "speed_power": {
+            "type": "array", "items": {"type": "integer"}, "minItems": 1,
+            "description": "Power when the user's Speed is less than 2x the target's, at least 2x, at least 3x, and so on."
+          }
         }
       }
     },
@@ -81,8 +94,76 @@
               "to": {"type": "string"},
               "multiplier": {"type": "number"}
             }
+          },
+          "calc_as": {"type": "string", "description": "Official ability it works like in the damage calculator, e.g. \"Multiscale\"."},
+          "power": {"$ref": "#/$defs/modifier", "description": "Multiplies the damage this Pokémon deals with the moves that match."},
+          "takes": {"$ref": "#/$defs/modifier", "description": "Multiplies the damage this Pokémon takes from the moves that match."},
+          "immune_to": {"type": "array", "items": {"type": "string"}, "description": "Move types that don't affect it."}
+        }
+      }
+    },
+    "items": {
+      "type": "object",
+      "description": "Held items the app's list lacks, or that the hack changes.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "effect": {"type": "string"}
+        }
+      }
+    },
+    "megas": {
+      "type": "array",
+      "description": "Forms a held item gives in battle, when the hack adds Mega Evolutions or changes their stats.",
+      "items": {
+        "type": "object",
+        "required": ["item", "species", "form", "types", "ability", "base_stats"],
+        "additionalProperties": false,
+        "properties": {
+          "item": {"type": "string", "description": "Item slug, e.g. \"venusaurite\"."},
+          "species": {"type": "string", "description": "Slug of the Pokémon that holds it."},
+          "form": {"type": "string", "description": "Slug of the form it turns into."},
+          "types": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 2},
+          "ability": {"type": "string"},
+          "base_stats": {
+            "type": "object",
+            "required": ["hp", "attack", "defense", "special_attack", "special_defense", "speed"],
+            "additionalProperties": {"type": "integer"}
           }
         }
+      }
+    },
+    "fight_effects": {
+      "type": "array",
+      "description": "Rules of single fights (\"Permanent sandstorm\"), shown on the trainer's card.",
+      "items": {
+        "type": "object",
+        "required": ["battle_order", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "battle_order": {"type": "integer", "minimum": 0, "description": "battle_order of the fight in trainers.json."},
+          "difficulty": {"type": "string", "description": "Only in this difficulty."},
+          "effect": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "modifier": {
+      "type": "object",
+      "required": ["multiplier"],
+      "additionalProperties": false,
+      "description": "A multiplier and the moves it is for: those that meet every condition given.",
+      "properties": {
+        "multiplier": {"type": "number"},
+        "types": {"type": "array", "items": {"type": "string"}},
+        "category": {"enum": ["physical", "special"]},
+        "super_effective": {"type": "boolean"},
+        "flag": {"type": "string", "description": "A move flag, as in a move's flags."},
+        "moves": {"type": "array", "items": {"type": "string"}, "description": "Move slugs."}
       }
     }
   }

@@ -1085,6 +1085,7 @@ export const TeamPage = () => {
                     value={heldItem}
                     onChange={(slug) => setHeldItem(slug)}
                     placeholder="Search item..."
+                    gameName={currentGameFile?.game_name}
                   />
                 </div>
               </div>

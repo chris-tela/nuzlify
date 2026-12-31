@@ -745,7 +745,7 @@ const RouteCard = memo(({
               const isAlreadyOwned = Boolean(ownedPokemonNames?.has(pokemonNameLower));
               return (
                 <EncounterCard
-                  key={encounter.pokemon}
+                  key={`${encounter.pokemon}-${encounter.methods[0]?.method}-${encounter.minLevel}`}
                   encounter={encounter}
                   isClickable={isClickable}
                   onLogEncounterWithPokemon={(pokemonName) => {
@@ -794,7 +794,7 @@ const RouteCard = memo(({
                     const isAlreadyOwned = Boolean(ownedPokemonNames?.has(pokemonNameLower));
                     return (
                       <EncounterCard
-                        key={`special-${encounter.pokemon}`}
+                        key={`special-${encounter.pokemon}-${encounter.methods[0]?.special_condition}-${encounter.minLevel}`}
                         encounter={encounter}
                         isClickable={isClickable}
                         onLogEncounterWithPokemon={(pokemonName) => {

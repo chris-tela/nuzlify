@@ -1,4 +1,4 @@
-export const APP_VERSION = '3.4.0';
+export const APP_VERSION = '3.5.0';
 
 export interface ChangelogHighlight {
   title: string;
@@ -15,6 +15,17 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '3.5.0',
+    date: '2026-12-30',
+    title: 'Pokemon Radical Red',
+    changes: [
+      'Added Pokemon Radical Red (v4.1) by soupercell: its wild Pokemon, Raid Dens, gifts and trades, every trainer in Normal and Hardcore mode, and the level caps of both modes',
+      'Radical Red runs use the hack\'s own base stats, types, abilities, evolutions, moves and Mega Evolutions, on Pokemon pages and in the Damage Calculator',
+      'New Radical Red Nuzlocke guide with guaranteed encounters and the teams of both modes',
+      'The Damage Calculator has a Difficulty menu for games with difficulty modes, so each fight is listed once',
+    ],
+  },
   {
     version: '3.4.0',
     date: '2026-12-30',

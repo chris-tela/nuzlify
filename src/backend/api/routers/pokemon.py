@@ -22,6 +22,7 @@ from ...romhack_species import (
     overlay_row,
     patched_pokemon,
     resolve_abilities,
+    resolve_evolutions,
     resolve_types as resolve_hack_types,
     species_generation_for,
     variant_for,
@@ -204,8 +205,7 @@ def add_pokemon(game_file_id: int, pokemon: PokemonCreate, db: Session):
         gender = pokemon.gender,
         status = pokemon.status,
         caught_on = pokemon.caught_on,
-        # Copy: pokemon_data is a shared cached row.
-        evolution_data = copy.deepcopy(pokemon_data.evolution_data)
+        evolution_data = resolve_evolutions(pokemon_data, *_hack_run(game_file_id, db))
         )
 
     db.add(pokemon_to_db)
@@ -398,6 +398,12 @@ def _owned_list_response(
     ]
 
 
+def _hack_run(game_file_id: int, db: Session) -> tuple[str | None, str | None]:
+    """The run's game and hack variant, which decide a species' abilities and evolutions."""
+    game_file = db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first()
+    return (game_file.game_name, variant_for(game_file)) if game_file else (None, None)
+
+
 def _owned_with_overlay_types(
     owned: models.OwnedPokemon, game_file, variant, generation: int, base
 ) -> PokemonResponse:
@@ -430,6 +436,7 @@ def _species_context(db: Session, game: str | None, variant: str | None, game_fi
 def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None = None) -> dict:
     types = list(pokemon.types or [])
     past_types = pokemon.past_types
+    evolution_data = pokemon.evolution_data
     abilities = list(pokemon.abilities or [])
     stats = {
         "base_hp": pokemon.base_hp,
@@ -445,6 +452,7 @@ def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None
         # Already resolved for this run; the app would apply them again over the hack's types.
         past_types = None
         abilities = resolve_abilities(pokemon, game_file.game_name, variant_for(game_file))
+        evolution_data = resolve_evolutions(pokemon, game_file.game_name, variant_for(game_file))
         overlay_stats = overlay_base_stats(pokemon, game_file.game_name, variant_for(game_file))
         if overlay_stats:
             stats = {
@@ -464,7 +472,7 @@ def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None
         "abilities": abilities,
         "weight": pokemon.weight,
         **stats,
-        "evolution_data": pokemon.evolution_data,
+        "evolution_data": evolution_data,
         "created_at": pokemon.created_at.isoformat() if pokemon.created_at is not None else datetime.now().isoformat(),
     }
 
@@ -477,14 +485,15 @@ def evolve(current_pokemon: models.OwnedPokemon, evolved_pokemon: models.AllPoke
     current_pokemon.name = evolved_pokemon.name
     current_pokemon.poke_id = evolved_pokemon.poke_id
     current_pokemon.types = _resolve_types_for_generation(evolved_pokemon, current_pokemon.game_file_id, db)
-    # Copy: evolved_pokemon is a shared cached row.
-    current_pokemon.evolution_data = copy.deepcopy(evolved_pokemon.evolution_data)
+    run = _hack_run(current_pokemon.game_file_id, db)
+    abilities = resolve_abilities(evolved_pokemon, *run)
+    current_pokemon.evolution_data = resolve_evolutions(evolved_pokemon, *run)
     
     # Handle ability: keep if it exists in evolved form's abilities, otherwise clear it
-    if current_pokemon.ability and evolved_pokemon.abilities: # type: ignore
-        if current_pokemon.ability not in evolved_pokemon.abilities:
+    if current_pokemon.ability and abilities: # type: ignore
+        if current_pokemon.ability not in abilities:
             current_pokemon.ability = None  # type: ignore
-    elif not evolved_pokemon.abilities or len(evolved_pokemon.abilities) == 0: # type: ignore
+    elif not abilities:
         # If evolved form has no abilities, clear it
         current_pokemon.ability = None  # type: ignore
 

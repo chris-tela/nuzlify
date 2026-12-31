@@ -211,6 +211,7 @@ const routes = [
           { '@type': 'ListItem', position: 21, url: 'https://nuzlify.com/guides/emerald-kaizo' },
           { '@type': 'ListItem', position: 22, url: 'https://nuzlify.com/guides/blaze-black-2-volt-white-2-redux' },
           { '@type': 'ListItem', position: 23, url: 'https://nuzlify.com/guides/run-and-bun' },
+          { '@type': 'ListItem', position: 24, url: 'https://nuzlify.com/guides/radical-red' },
         ],
       },
     ],
@@ -241,6 +242,7 @@ const routes = [
         <li><a href="/guides/emerald-kaizo">Pokemon Emerald Kaizo</a></li>
         <li><a href="/guides/blaze-black-2-volt-white-2-redux">Pokemon Blaze Black 2 &amp; Volt White 2 Redux</a></li>
         <li><a href="/guides/run-and-bun">Pokemon Run &amp; Bun</a></li>
+        <li><a href="/guides/radical-red">Pokemon Radical Red</a></li>
       </ul>`,
   },
   {
@@ -836,6 +838,39 @@ const routes = [
     staticContent: `
       <h1>Unbound Nuzlocke Guide</h1>
       <p>Complete Nuzlocke guide for Pokemon Unbound. Guaranteed encounters, gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.</p>`,
+  },
+  {
+    path: '/guides/radical-red',
+    title: 'Pokemon Radical Red Nuzlocke Guide | Nuzlify',
+    description:
+      'Nuzlocke guide for Pokemon Radical Red 4.1. Guaranteed encounters, every gym leader team in Normal and Hardcore mode, level caps, Team Rocket, the Elite Four, starters and key encounters.',
+    canonical: 'https://nuzlify.com/guides/radical-red',
+    ogType: 'article',
+    ogImage: 'https://nuzlify.com/images/games/radical-red.webp',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'Pokemon Radical Red Nuzlocke Guide',
+        description: 'Nuzlocke guide for Pokemon Radical Red with guaranteed encounters, Normal and Hardcore teams, level caps and strategies.',
+        datePublished: '2026-12-30',
+        dateModified: '2026-12-30',
+        author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+        publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nuzlify.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://nuzlify.com/guides' },
+          { '@type': 'ListItem', position: 3, name: 'Pokemon Radical Red Nuzlocke Guide', item: 'https://nuzlify.com/guides/radical-red' },
+        ],
+      },
+    ],
+    staticContent: `
+      <h1>Radical Red Nuzlocke Guide</h1>
+      <p>Nuzlocke guide for Pokemon Radical Red 4.1. Guaranteed encounters, every gym leader team in Normal and Hardcore mode, level caps, Team Rocket, the Elite Four, starters and key encounters.</p>`,
   },
   {
     path: '/guides/heart-and-soul',

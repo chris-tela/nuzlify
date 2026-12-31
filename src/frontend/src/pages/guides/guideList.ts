@@ -195,4 +195,12 @@ export const GUIDES: GuideEntry[] = [
     images: ['/images/games/run-and-bun.webp'],
     year: 2023,
   },
+  {
+    title: 'Radical Red',
+    path: '/guides/radical-red',
+    generation: 'ROM Hack',
+    region: 'Kanto',
+    images: ['/images/games/radical-red.webp'],
+    year: 2020,
+  },
 ];

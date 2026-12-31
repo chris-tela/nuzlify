@@ -18,7 +18,10 @@ import {
 import type { TypeName } from '@smogon/calc/dist/data/interface';
 import type { Pokemon } from '../types/pokemon';
 import { normalizeEVs, normalizeIVs } from './ivEvFormat';
-import { battleRulesFor, hackAbility, hackMove, type BattleRules, type HackMove } from './romhackBattle';
+import {
+  battleRulesFor, hackAbility, hackMega, hackMove, isHackMove,
+  type BattleRules, type DamageModifier, type HackMega, type HackMove,
+} from './romhackBattle';
 import { ROMHACKS } from './romhackMeta';
 import type { TrainerPokemon } from '../types/trainer';
 
@@ -489,12 +492,18 @@ function resolveItem(gen: GenerationNum, slug: string | null | undefined): strin
 /**
  * Check if an item is a mega stone for a given Pokemon.
  * Returns the Showdown mega form name (e.g. "Charizard-Mega-X") or null.
+ * A hack that lists its own Megas (battle.json) has those and no others.
  */
 export function getMegaForm(
   pokemonName: string,
   itemSlug: string | null | undefined,
   gen: GenerationNum,
+  gameName?: string,
 ): string | null {
+  if (battleRulesFor(gameName)?.megas) {
+    const mega = hackMega(gameName, pokemonName, itemSlug);
+    return mega ? toShowdownName(mega.form) : null;
+  }
   if (!itemSlug || gen < 6) return null;
   const showdownItem = toShowdownItem(itemSlug);
   const smogonGen = Generations.get(gen);
@@ -653,9 +662,12 @@ function generationFor(gen: GenerationNum, gameName: string | undefined): HackGe
 
 /** A hack's move in @smogon/calc's shape. A reworked move keeps its official flags (contact, bite, ...). */
 function hackMoveData(official: SmogonGeneration, id: string, move: HackMove): SmogonMoveData {
-  const base = official.moves.get(toID(move.calc_as ?? id));
-  const flags = base?.flags ?? (move.category === 'physical' ? { contact: 1 } : {});
+  const base = official.moves.get(toID(move.calc_as ?? move.extends ?? id));
+  const flags = { ...(base?.flags ?? (move.category === 'physical' ? { contact: 1 } : {})) } as Record<string, 0 | 1>;
+  for (const [flag, on] of Object.entries(move.flags ?? {})) flags[flag] = on ? 1 : 0;
   return {
+    // Recoil, sure crits, "uses Defense to attack": what the hack left alone.
+    ...(move.extends ? base : {}),
     kind: 'Move',
     id: base?.id ?? toID(id),
     // The calc finds fixed-damage formulas by name.
@@ -669,13 +681,18 @@ function hackMoveData(official: SmogonGeneration, id: string, move: HackMove): S
     ...(move.hits ? { multihit: move.hits[0] === move.hits[1] ? move.hits[0] : move.hits } : {}),
     ...(move.priority ? { priority: move.priority } : {}),
     ...(move.drain ? { drain: [1, 2] } : {}),
-  } as SmogonMoveData;
+  } as unknown as SmogonMoveData;
 }
 
 /** What a hack's species data replaces in the official species. */
 interface SpeciesSource {
   types?: string[] | null;
   base_stats?: Record<string, number> | null;
+}
+
+/** The hack's own data for a Mega form named by getMegaForm. */
+function hackMegaForm(gen: HackGeneration, formName: string | null | undefined): HackMega | undefined {
+  return formName ? gen.rules?.megas?.find((m) => toShowdownName(m.form) === formName) : undefined;
 }
 
 /** Overrides for a species whose types or base stats the hack changed. */
@@ -779,17 +796,18 @@ export function ownedToSmogon(
   const item = itemOverride !== undefined ? itemOverride : pokemon.held_item;
 
   const hackGen = generationFor(gen, options?.gameName);
+  const mega = hackMegaForm(hackGen, megaFormName);
   return buildPokemon(gen, name, {
     level: pokemon.level,
     nature: nature as string | undefined,
-    ability,
+    ability: mega?.ability ?? ability,
     item: resolveItem(gen, item),
     moves,
     ivs: extractIVs(pokemon, gen, useMaxIVs),
     evs: extractEVs(pokemon, gen),
     isDynamaxed: options?.isDynamaxed,
     teraType: options?.teraType as TypeName | undefined,
-    overrides: hackSpecies(hackGen, pokemon),
+    overrides: hackSpecies(hackGen, mega ?? pokemon),
   }, hackGen);
 }
 
@@ -876,17 +894,18 @@ export function trainerToSmogon(
     : { hp: ev('hp'), atk: ev('attack'), def: ev('defense'), spa: ev('sp_attack'), spd: ev('sp_defense'), spe: ev('speed') };
 
   const hackGen = generationFor(gen, options?.gameName);
+  const mega = hackMegaForm(hackGen, megaFormName);
   return buildPokemon(gen, name, {
     level: pokemon.level,
     nature,
-    ability: ability ? toShowdownAbility(ability) : undefined,
+    ability: mega?.ability ?? (ability ? toShowdownAbility(ability) : undefined),
     item: resolveItem(gen, pokemon.item),
     moves,
     ivs,
     evs,
     isDynamaxed: options?.isDynamaxed,
     teraType: options?.teraType as TypeName | undefined,
-    overrides: hackSpecies(hackGen, pokemon),
+    overrides: hackSpecies(hackGen, mega ?? pokemon),
   }, hackGen);
 }
 
@@ -991,6 +1010,45 @@ function applyHackRules(move: SmogonMove, own: HackMove | undefined, rules: Batt
   });
 }
 
+/** Moves that take a set amount of HP: no ability makes them stronger or weaker. */
+const FIXED_DAMAGE = new Set([
+  'Dragon Rage', 'Endeavor', 'Final Gambit', "Nature's Madness", 'Night Shade', 'Psywave',
+  'Ruination', 'Seismic Toss', 'Sonic Boom', 'Super Fang',
+]);
+
+/** What a hack's abilities on both sides multiply this move's damage by. */
+function hackDamageMultiplier(rules: BattleRules, move: SmogonMove, attacker: SmogonPokemon, defender: SmogonPokemon): number {
+  const type = move.type.toLowerCase();
+  const target = hackAbility(rules, defender.ability);
+  if (target?.immune_to?.includes(type)) return 0;
+  if (FIXED_DAMAGE.has(move.name)) return 1;
+  const applies = (m: DamageModifier | undefined) => !!m
+    && (!m.types || m.types.includes(type))
+    && (!m.category || m.category === move.category.toLowerCase())
+    && (!m.flag || !!(move.flags as Record<string, number | undefined>)[m.flag])
+    && (!m.moves || m.moves.some((slug) => isHackMove(slug, move.originalName)))
+    && (!m.super_effective || calcTypeEffectiveness(move.gen, move.type, defender.types) > 1);
+  const { power } = hackAbility(rules, attacker.ability) ?? {};
+  return (applies(power) ? power!.multiplier : 1) * (applies(target?.takes) ? target!.takes!.multiplier : 1);
+}
+
+type DamageRolls = ReturnType<typeof calculate>['damage'];
+
+/** Multiply every damage roll, whichever of the calc's shapes they come in. */
+function scaleDamage(damage: DamageRolls, by: number): DamageRolls {
+  const scale = (d: unknown): unknown => (Array.isArray(d) ? d.map(scale) : Math.floor((d as number) * by));
+  return scale(damage) as DamageRolls;
+}
+
+/** A Pokemon whose hack ability works like an official one, with that ability. */
+function withOfficialAbility(rules: BattleRules, pokemon: SmogonPokemon): SmogonPokemon {
+  const official = hackAbility(rules, pokemon.ability)?.calc_as;
+  if (!official) return pokemon;
+  const clone = pokemon.clone();
+  clone.ability = official as typeof clone.ability;
+  return clone;
+}
+
 /**
  * Calculate damage for a single move from attacker to defender.
  * When defenderCurrentHP is provided, KO chance is calculated against remaining health.
@@ -1079,14 +1137,34 @@ export function calcDamage(
 
   // Apply current HP to both attacker and defender so ability triggers
   // (e.g. Blaze at ≤1/3 HP) and KO chance calculations work correctly.
-  const effectiveAttacker = attackerCurrentHP != null
+  let effectiveAttacker = attackerCurrentHP != null
     ? withCurrentHP(attacker, attackerCurrentHP)
     : attacker;
-  const effectiveDefender = defenderCurrentHP != null
+  let effectiveDefender = defenderCurrentHP != null
     ? withCurrentHP(defender, defenderCurrentHP)
     : defender;
 
-  const result = calculate(rules ? hackGen : gen, effectiveAttacker, effectiveDefender, move, toSmogonField(field, rules?.doubles));
+  if (rules) {
+    effectiveAttacker = withOfficialAbility(rules, effectiveAttacker);
+    effectiveDefender = withOfficialAbility(rules, effectiveDefender);
+  }
+
+  const run = () => calculate(rules ? hackGen : gen, effectiveAttacker, effectiveDefender, move, toSmogonField(field, rules?.doubles));
+  let result = run();
+  if (ownMove?.speed_power) {
+    // The first run gives both Speeds with items, stages and Tailwind counted.
+    const ratio = Math.floor(result.attacker.stats.spe / Math.max(1, result.defender.stats.spe));
+    const power = ownMove.speed_power[Math.min(Math.max(ratio, 1), ownMove.speed_power.length) - 1];
+    move = new SmogonMove(move.gen, move.originalName, {
+      isCrit: move.isCrit,
+      overrides: { ...move.overrides, type: move.type, basePower: Math.floor(move.bp * (power / (ownMove.power ?? power))) },
+    });
+    result = run();
+  }
+  if (rules) {
+    const multiplier = hackDamageMultiplier(rules, result.move, attacker, defender);
+    if (multiplier !== 1) result.damage = scaleDamage(result.damage, multiplier);
+  }
   const [minDmg, maxDmg] = result.range();
   const maxHP = defender.maxHP();
 

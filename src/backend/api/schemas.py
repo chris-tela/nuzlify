@@ -260,6 +260,7 @@ class TrainerPokemon(BaseModel):
     poke_id: Optional[int] = None
     index: Optional[str] = None
     level: int
+    level_offset: Optional[int] = None  # from the player's highest level, for a hack's scaled trainers
     types: List[str] = []
     ability: Optional[str] = None
     item: Optional[str] = None
@@ -269,7 +270,7 @@ class TrainerPokemon(BaseModel):
     evs: Optional[Dict[str, int]] = None
     moves: List[str] = []
     stats: Optional[TrainerPokemonStats] = None
-    base_stats: Optional[Dict[str, int]] = None  # the hack's own, when it changes them
+    base_stats: Optional[Dict[str, int]] = None  # the hack's own, when it changes them or the level scales
 
     @field_validator("moves", mode="before")
     @classmethod

@@ -474,8 +474,10 @@ def trainer_pokemon(p: dict, pokemon_map: dict, overlay: dict, hack: Hack) -> di
     computed["name"] = p["name"]
     if row and row.get("types"):
         computed["types"] = row["types"]
-    if row and base:
-        # The damage calculator needs them: its own species data is the official one.
+    if p.get("level_offset") is not None:
+        computed["level_offset"] = p["level_offset"]
+    if base and (row or "level_offset" in computed):
+        # The damage calculator needs the hack's own, and a scaled level's stats are worked out in the app.
         computed["base_stats"] = {k.removeprefix("base_"): getattr(base, k) for k in STAT_KEYS}
     # Silvally's memories set its type (RKS System); all_pokemon has only the
     # Normal base form, so stats come from it and the type from the slug.
