@@ -21,6 +21,7 @@ export const changelog: ChangelogEntry[] = [
     title: 'Pokemon Radical Red, Sacred Gold and Storm Silver',
     changes: [
       'Added ROM hacks Sacred Gold, Storm Silver, & Radical Red',
+      'Reworked logo',
     ],
   },
   {
