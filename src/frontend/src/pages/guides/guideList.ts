@@ -195,4 +195,12 @@ export const GUIDES: GuideEntry[] = [
     images: ['/images/games/run-and-bun.webp'],
     year: 2023,
   },
+  {
+    title: 'Sacred Gold & Storm Silver',
+    path: '/guides/sacred-gold-storm-silver',
+    generation: 'ROM Hack',
+    region: 'Johto & Kanto',
+    images: ['/images/games/sacred-gold.webp', '/images/games/storm-silver.webp'],
+    year: 2012,
+  },
 ];

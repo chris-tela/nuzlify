@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './rbData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/red-blue';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 const coverArt = '/images/games/red.webp';
@@ -16,7 +18,7 @@ export function RBGuidePage() {
   usePageMeta({
     title: 'Pokemon Red & Blue Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Red and Blue. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Red and Blue. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your Gen 1 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/red-blue',
     ogImage: 'https://nuzlify.com/images/games/red.webp',
     jsonLd: [
@@ -24,9 +26,9 @@ export function RBGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Red & Blue Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Red and Blue with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Red and Blue with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -176,6 +178,8 @@ export function RBGuidePage() {
             </div>
           ))}
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="red-blue" />
 
         <SectionHeading id="gym-1" title="Gym 1: Brock" badge="Boulder Badge" />
         <Paragraph>

@@ -38,6 +38,8 @@ describe('rom hack generation mapping', () => {
     ['blaze-black-2-redux', 14, 8],
     ['volt-white-2-redux', 14, 8],
     ['run-and-bun', 15, 8],           // Gen 8 mechanics: Fairy, split, megas
+    ['sacred-gold', 9000, 4],         // Gen 4 with some Gen 5 move powers (battle.json)
+    ['storm-silver', 9000, 4],
     ['odyssey', 16, 9],               // Gen 9 species and moves, plus its battle.json
   ])('%s (generation_id %i) calcs as gen %i', (game, generationId, expected) => {
     expect(getGeneration(game, generationId)).toBe(expected);
@@ -336,5 +338,31 @@ describe('species newer than the game generation', () => {
   test('trainer Pokemon get the same fallback', () => {
     const mon = trainerToSmogon(trainerMon({ name: 'litten', poke_id: 725, level: 10 }), 3);
     expect(mon.types).toEqual(['Fire']);
+  });
+});
+
+// A Classic run has the official species, so its Pokemon carry no base_stats,
+// but the hack's changed moves still apply.
+describe('Sacred Gold changed moves', () => {
+  const game = { gameName: 'sacred-gold' };
+  const snorlax = (base_stats: Pokemon['base_stats']) => ownedToSmogon(
+    { name: 'snorlax', level: 50, nature: 'Hardy', types: ['normal'], moves: [], base_stats } as unknown as Pokemon,
+    4, true, undefined, null, game,
+  );
+  const stats = { hp: 160, attack: 110, defense: 65, special_attack: 65, special_defense: 110, speed: 30 };
+
+  test.each([['Complete', stats], ['Classic', null]])('Cut is Grass and Strength is Rock in %s', (_, base_stats) => {
+    const golem = trainerToSmogon(trainerMon({ name: 'golem', types: ['rock', 'ground'] } as Partial<TrainerPokemon>), 4, game);
+    const pidgeot = trainerToSmogon(trainerMon({ name: 'pidgeot', types: ['normal', 'flying'] } as Partial<TrainerPokemon>), 4, game);
+    expect(calcDamage(4, snorlax(base_stats), golem, 'Cut').typeEffectiveness).toBe(4);
+    expect(calcDamage(4, snorlax(base_stats), pidgeot, 'Strength').typeEffectiveness).toBe(2);
+  });
+
+  test('uses the Gen 4 chart: Steel resists Ghost and Dark, and Dragon hits Clefairy', () => {
+    const steelix = trainerToSmogon(trainerMon({ name: 'steelix', types: ['steel', 'ground'] } as Partial<TrainerPokemon>), 4, game);
+    const clefairy = trainerToSmogon(trainerMon({ name: 'clefairy', types: ['normal'] } as Partial<TrainerPokemon>), 4, game);
+    expect(calcDamage(4, snorlax(null), steelix, 'Shadow Ball').typeEffectiveness).toBe(0.5);
+    expect(calcDamage(4, snorlax(null), steelix, 'Crunch').typeEffectiveness).toBe(0.5);
+    expect(calcDamage(4, snorlax(null), clefairy, 'Dragon Claw').typeEffectiveness).toBe(1);
   });
 });

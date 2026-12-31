@@ -9,6 +9,8 @@ import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS } from './heartAndSoulData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/heart-and-soul';
 import { SpriteImg, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph, StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 const GAME = 'heart-and-soul';
@@ -19,7 +21,7 @@ export function HeartAndSoulGuidePage() {
   usePageMeta({
     title: 'Pokemon Heart & Soul Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Heart & Soul, the HeartGold and SoulSilver remake on GBA. All 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.',
+      'Complete Nuzlocke guide for Pokemon Heart & Soul, the HeartGold and SoulSilver remake on GBA. Guaranteed encounters, all 16 gym leader teams, Elite Four, Red, level caps, starter analysis, and Nuzlocke settings.',
     canonical: 'https://nuzlify.com/guides/heart-and-soul',
     ogImage: 'https://nuzlify.com/images/games/heart-and-soul.webp',
     jsonLd: [
@@ -27,9 +29,9 @@ export function HeartAndSoulGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Heart & Soul Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Heart & Soul with gym leader teams, level caps, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Heart & Soul with guaranteed encounters, gym leader teams, level caps, and strategies.',
         datePublished: '2026-09-26',
-        dateModified: '2026-09-26',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -214,6 +216,8 @@ export function HeartAndSoulGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="heart-and-soul" />
 
         <SectionHeading id="gym-1" title="Gym 1: Falkner (Flying)" badge="Zephyr Badge" levelCap={LEVEL_CAPS['gym-1']} />
         <Paragraph>

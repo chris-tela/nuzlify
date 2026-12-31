@@ -7,6 +7,8 @@ import { PublicNav } from '../../components/PublicNav';
 import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import { TABLE_OF_CONTENTS } from './b2w2Data';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/black-2-white-2';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 const coverArt = '/images/games/black2.webp';
@@ -15,7 +17,7 @@ export function B2W2GuidePage() {
   usePageMeta({
     title: 'Pokemon Black 2 & White 2 Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Black 2 and White 2. Gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Black 2 and White 2. Guaranteed encounters, gym leader teams, Elite Four strategies, starter recommendations, and key encounter tips for your BW2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/black-2-white-2',
     ogImage: 'https://nuzlify.com/images/games/black2.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function B2W2GuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Black 2 & White 2 Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Black 2 and White 2 with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Black 2 and White 2 with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-26',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -170,6 +172,12 @@ export function B2W2GuidePage() {
             </div>
           ))}
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="black-2-white-2">
+          <Tip>
+            <strong>Special spots:</strong> rustling grass, dust clouds, rippling water and flying shadows appear at random while you walk around. Only the encounter on that spot is guaranteed, not the ordinary grass next to it.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Cheren" badge="Basic Badge" />
         <Paragraph>

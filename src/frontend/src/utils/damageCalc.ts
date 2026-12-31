@@ -705,6 +705,7 @@ function hackSpecies(gen: HackGeneration, pokemon: SpeciesSource): SmogonPokemon
  */
 function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOptions, hackGen: HackGeneration = gens.get(gen)): SmogonPokemon {
   if (hackGen.rules && options.overrides?.baseStats) return buildHackPokemon(hackGen, name, options);
+  // Always build with hackGen: calcDamage reads the hack's moves and type chart from pokemon.gen.
   const has = (g: number, n: string) => gens.get(g as GenerationNum).species.get(toID(n));
   // A regional form keeps its own typing (Zigzagoon-Galar is Dark/Normal), so
   // look for the exact name in later gens before falling back to the base.
@@ -713,9 +714,9 @@ function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOp
     for (let g = gen; g <= 9; g++) if (has(g, n)) return { g, data: has(g, n)! };
     return null;
   }).find(Boolean);
-  if (!found) return new SmogonPokemon(gen, name, options);
+  if (!found) return new SmogonPokemon(hackGen, name, options);
   const { g, data } = found;
-  if (g === gen) return new SmogonPokemon(gen, data.name, options);
+  if (g === gen) return new SmogonPokemon(hackGen, data.name, options);
 
   const { abilities, ...rest } = data;
   const generation = gens.get(gen);
@@ -725,7 +726,7 @@ function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOp
     types: (types.length ? types : ['Normal']) as typeof data.types,
     ...(gen >= 3 ? { abilities } : {}),
   };
-  return new SmogonPokemon(gen, data.name, {
+  return new SmogonPokemon(hackGen, data.name, {
     ...options,
     ability: gen >= 3 ? options.ability : undefined,
     overrides,

@@ -8,6 +8,7 @@ export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'difficulty', title: 'Difficulty Modes' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'gym-1', title: 'Gym 1: Cheren (Normal)', badge: 'Basic Badge' },
   { id: 'gym-2', title: 'Gym 2: Roxie (Poison)', badge: 'Toxic Badge' },
   { id: 'gym-3', title: 'Gym 3: Burgh (Bug)', badge: 'Insect Badge' },

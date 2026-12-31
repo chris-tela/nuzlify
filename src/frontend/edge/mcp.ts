@@ -11,7 +11,7 @@ export const MCP_TOOLS = [
     name: 'search_site',
     title: 'Search Nuzlify',
     description:
-      'Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps), region maps and route pages listing every wild Pokémon with levels and rates, the damage calculator and the FAQ. Returns Markdown results with page URLs.',
+      'Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps, guaranteed encounters, key encounters), region maps and route pages listing every wild Pokémon with levels and rates, the damage calculator and the FAQ. Returns Markdown results with page URLs.',
     inputSchema: {
       type: 'object',
       properties: {

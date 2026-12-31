@@ -7,6 +7,7 @@ interface GuideSection {
 export const TABLE_OF_CONTENTS: GuideSection[] = [
   { id: 'overview', title: 'Overview' },
   { id: 'starters', title: 'Starter Selection' },
+  { id: 'guaranteed-encounters', title: 'Guaranteed Encounters' },
   { id: 'gym-1', title: 'Gym 1: Falkner', badge: 'Zephyr Badge' },
   { id: 'gym-2', title: 'Gym 2: Bugsy', badge: 'Hive Badge' },
   { id: 'gym-3', title: 'Gym 3: Whitney', badge: 'Plain Badge' },

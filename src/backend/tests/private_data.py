@@ -42,6 +42,9 @@ REQUIREMENTS: dict[str, list[str]] = {
     ],
     "tests/test_bb2_vw2_redux_parsers.py": [f"{_RH}/pokemon_bb2_vw2_redux/trainers/trainers.json"],
     "tests/test_odyssey_parsers.py::TestFullData": [f"{_RH}/pokemon_odyssey/trainers/trainers.json"],
+    "tests/test_sacred_gold_storm_silver_parsers.py::TestFullData": [
+        f"{_RH}/pokemon_sacred_gold_storm_silver/trainers/trainers.json",
+    ],
     # Single tests and classes
     "tests/test_emerald_kaizo_parsers.py::TestFullMastersheet": [f"{_RH}/pokemon_emerald_kaizo/source/ek-mastersheet.txt"],
     "tests/test_route_progress_inference.py::test_one_to_many_locations_are_skipped": [f"{_CW}/emerald.json"],

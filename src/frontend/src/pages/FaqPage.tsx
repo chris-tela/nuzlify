@@ -88,6 +88,16 @@ const FAQ_ITEMS = [
       'A Nuzlocke is a self-imposed challenge run for Pokemon games. The core rules are simple: any Pokemon that faints is considered dead and must be released or boxed, and you can only catch the first Pokemon you encounter on each route. Nuzlify helps you track both of those rules, and everything else about your run, in one place.',
   },
   {
+    question: 'What is the dupes clause?',
+    answer:
+      'The dupes clause is an optional rule: if the first Pokemon you meet on a route belongs to an evolution line you already caught, it doesn’t count, and you keep looking until you meet something new.',
+  },
+  {
+    question: 'What is a guaranteed encounter in a Nuzlocke?',
+    answer:
+      'A guaranteed encounter is a Pokemon you are certain to get on a route. Either it is the only Pokemon your method can find there, or the dupes clause rules out everything else because you already own it. For example, if a place only has Magikarp and Dratini and you own Magikarp, your encounter there has to be Dratini. Every Nuzlify guide lists the guaranteed encounters for its game and what to catch first.',
+  },
+  {
     question: 'How do I import my save file?',
     answer:
       'Once you’re signed in, head to your dashboard and drop in your save file (.sav, .dsv, .srm, .sa1 and other emulator saves). Nuzlify reads your team, badges, and progress automatically so you don’t have to enter anything by hand. Reads up to Gen 6 games.',
@@ -95,7 +105,7 @@ const FAQ_ITEMS = [
   {
     question: 'Which games are supported?',
     answer:
-      'Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, Brilliant Diamond, Shining Pearl, Pokemon Unbound, Pokemon Heart & Soul, Pokemon Emerald Kaizo, Pokemon Run & Bun, Pokemon Renegade Platinum, Pokemon Blaze Black 2 Redux, Pokemon Volt White 2 Redux, and Pokemon Odyssey.',
+      'Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, Brilliant Diamond, Shining Pearl, Pokemon Unbound, Pokemon Heart & Soul, Pokemon Emerald Kaizo, Pokemon Run & Bun, Pokemon Renegade Platinum, Pokemon Blaze Black 2 Redux, Pokemon Volt White 2 Redux, Pokemon Odyssey, Pokemon Sacred Gold, and Pokemon Storm Silver.',
   },
   {
     question: 'Do I need to create an account?',
@@ -124,7 +134,7 @@ export const FaqPage = () => {
   usePageMeta({
     title: 'Nuzlocke FAQ - Common Questions About Nuzlocke Runs | Nuzlify',
     description:
-      'Answers to common Nuzlocke questions. Learn what a Nuzlocke challenge is, which Pokemon games are supported, how to import save files, and how to track your Nuzlocke run.',
+      'Answers to common Nuzlocke questions. Learn what a Nuzlocke challenge is, how the dupes clause and guaranteed encounters work, which Pokemon games are supported, and how to import save files.',
     canonical: 'https://nuzlify.com/faq',
     jsonLd: {
       '@context': 'https://schema.org',

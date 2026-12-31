@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './usumData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/ultra-sun-ultra-moon';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function USUMGuidePage() {
   usePageMeta({
     title: 'Pokemon Ultra Sun & Ultra Moon Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon. Trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon. Guaranteed encounters, trial strategies, Totem Pokemon tips, Ultra Necrozma counter, Elite Four teams, and key encounter advice for your Gen 7 Alola Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/ultra-sun-ultra-moon',
     ogImage: 'https://nuzlify.com/images/games/ultra-sun.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function USUMGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Ultra Sun & Ultra Moon Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon with trial strategies, Ultra Necrozma tips, and encounter advice.',
+        description: 'Complete Nuzlocke guide for Pokemon Ultra Sun & Ultra Moon with guaranteed encounters, trial strategies, Ultra Necrozma tips, and encounter advice.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -201,6 +203,8 @@ export function USUMGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="ultra-sun-ultra-moon" />
 
         <SectionHeading id="trial-1" title="Trial 1: Ilima" badge="Normal" />
         <Paragraph>

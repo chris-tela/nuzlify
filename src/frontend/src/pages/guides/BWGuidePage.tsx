@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './bwData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/black-white';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function BWGuidePage() {
   usePageMeta({
     title: 'Pokemon Black & White Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Black & White. Gym leader teams, N & Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Black & White. Guaranteed encounters, gym leader teams, N & Ghetsis strategies, starter analysis, and key encounter advice for your Gen 5 Unova Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/black-white',
     ogImage: 'https://nuzlify.com/images/games/black.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function BWGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Black & White Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Black & White with gym leader teams, strategies, and encounter tips.',
+        description: 'Complete Nuzlocke guide for Pokemon Black & White with guaranteed encounters, gym leader teams, strategies, and encounter tips.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -204,6 +206,12 @@ export function BWGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="black-white">
+          <Tip>
+            <strong>Special spots:</strong> rustling grass, dust clouds, rippling water and flying shadows appear at random while you walk around. Only the encounter on that spot is guaranteed, not the ordinary grass next to it.
+          </Tip>
+        </GuaranteedEncounters>
 
         <SectionHeading id="gym-1" title="Gym 1: Cilan / Chili / Cress" badge="Trio Badge" />
         <Paragraph>

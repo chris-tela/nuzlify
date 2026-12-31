@@ -47,6 +47,16 @@ const GAME_TO_GUIDE: Record<string, string> = {
   'run-and-bun': 'run-and-bun',
   'blaze-black-2-redux': 'blaze-black-2-volt-white-2-redux',
   'volt-white-2-redux': 'blaze-black-2-volt-white-2-redux',
+  'sacred-gold': 'sacred-gold-storm-silver', 'storm-silver': 'sacred-gold-storm-silver',
+};
+
+// Hacks with a Complete and a Classic patch, and whose stats Classic keeps.
+const CLASSIC_STATS: Record<string, string> = {
+  'renegade-platinum': 'USUM',
+  'blaze-black-2-redux': 'Gen 8',
+  'volt-white-2-redux': 'Gen 8',
+  'sacred-gold': 'Gen 4',
+  'storm-silver': 'Gen 4',
 };
 
 // Mirrors GUEST_MAX_GAME_FILES in the backend. The API is the real gate; this
@@ -206,7 +216,7 @@ export const GameFilesPage = () => {
       if (trainerName.trim()) {
         params.set('trainerName', trainerName.trim());
       }
-      if (['renegade-platinum', 'blaze-black-2-redux', 'volt-white-2-redux'].includes(selectedGame)) {
+      if (CLASSIC_STATS[selectedGame]) {
         params.set('romhackVariant', romhackVariant);
       }
       navigate(`/starters?${params.toString()}`);
@@ -590,7 +600,7 @@ export const GameFilesPage = () => {
               )}
             </div>
 
-            {['renegade-platinum', 'blaze-black-2-redux', 'volt-white-2-redux'].includes(selectedGame) && (
+            {CLASSIC_STATS[selectedGame] && (
               <div style={{ marginBottom: '24px' }}>
                 <label
                   style={{
@@ -606,7 +616,7 @@ export const GameFilesPage = () => {
                 <div style={{ display: 'flex', gap: '12px' }}>
                   {([
                     { id: 'complete', label: 'Complete', hint: 'Custom types, BST, and abilities (default)' },
-                    { id: 'classic', label: 'Classic', hint: selectedGame === 'renegade-platinum' ? 'USUM stats and canon types' : 'Gen 8 stats and canon types' },
+                    { id: 'classic', label: 'Classic', hint: `${CLASSIC_STATS[selectedGame]} stats and canon types` },
                   ] as const).map((opt) => (
                     <button
                       key={opt.id}

@@ -8,6 +8,8 @@ import { AppFooter } from '../../components/AppFooter';
 import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { TABLE_OF_CONTENTS } from './gsData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/gold-silver';
 import { GuideRouteCard } from './GuideRouteCard';
 import { SpriteImg, TypeBadgeInline, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
@@ -15,7 +17,7 @@ export function GSGuidePage() {
   usePageMeta({
     title: 'Pokemon Gold & Silver Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Gold & Silver. All 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.',
+      'Complete Nuzlocke guide for Pokemon Gold & Silver. Guaranteed encounters, all 16 gym leaders, Elite Four strategies, Champion Lance, Pkmn Trainer Red, and key encounter advice for your Gen 2 Nuzlocke run.',
     canonical: 'https://nuzlify.com/guides/gold-silver',
     ogImage: 'https://nuzlify.com/images/games/gold.webp',
     jsonLd: [
@@ -23,9 +25,9 @@ export function GSGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Gold & Silver Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Gold & Silver with all 16 gym leaders, Elite Four, Champion Lance, and Pkmn Trainer Red strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Gold & Silver with guaranteed encounters, all 16 gym leaders, Elite Four, Champion Lance, and Pkmn Trainer Red strategies.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -189,6 +191,8 @@ export function GSGuidePage() {
         <Tip>
           <strong>Rival's starter:</strong> Your rival steals the starter that is strong against yours from Professor Elm's lab. If you pick Cyndaquil, he has Totodile.
         </Tip>
+
+        <GuaranteedEncounters data={guaranteed} slug="gold-silver" />
 
         <SectionHeading id="gym-1" title="Gym 1: Falkner" badge="Zephyr Badge" />
         <Paragraph>

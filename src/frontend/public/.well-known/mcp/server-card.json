@@ -21,7 +21,7 @@
     {
       "name": "search_site",
       "title": "Search Nuzlify",
-      "description": "Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps), region maps and route pages listing every wild Pokémon with levels and rates, the damage calculator and the FAQ. Returns Markdown results with page URLs."
+      "description": "Search Nuzlify’s public pages: Pokémon Nuzlocke guides (gym leaders, level caps, guaranteed encounters, key encounters), region maps and route pages listing every wild Pokémon with levels and rates, the damage calculator and the FAQ. Returns Markdown results with page URLs."
     },
     {
       "name": "get_page",

@@ -10,6 +10,8 @@ import { TrainerCard } from '../../components/TrainerCard';
 import type { Trainer } from '../../types/trainer';
 import { GuideRouteCard } from './GuideRouteCard';
 import { TABLE_OF_CONTENTS, LEVEL_CAPS } from './unboundData';
+import { GuaranteedEncounters } from './GuaranteedEncounters';
+import { guaranteed } from './guaranteed/unbound';
 import { SpriteImg, SectionHeading, Tip, BackToTop, BackToGuides, Paragraph , StartNuzlockeButton, RelatedLinks } from './GuideComponents';
 
 const DIFFICULTIES = ['Difficult', 'Expert', 'Insane'] as const;
@@ -21,7 +23,7 @@ export function UnboundGuidePage() {
   usePageMeta({
     title: 'Pokemon Unbound Nuzlocke Guide | Nuzlify',
     description:
-      'Complete Nuzlocke guide for Pokemon Unbound. Gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.',
+      'Complete Nuzlocke guide for Pokemon Unbound. Guaranteed encounters, gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.',
     canonical: 'https://nuzlify.com/guides/unbound',
     ogImage: 'https://nuzlify.com/images/games/unbound.webp',
     jsonLd: [
@@ -29,9 +31,9 @@ export function UnboundGuidePage() {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: 'Pokemon Unbound Nuzlocke Guide',
-        description: 'Complete Nuzlocke guide for Pokemon Unbound with gym leader teams, difficulty breakdowns, and strategies.',
+        description: 'Complete Nuzlocke guide for Pokemon Unbound with guaranteed encounters, gym leader teams, difficulty breakdowns, and strategies.',
         datePublished: '2026-08-28',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-29',
         author: {
           '@type': 'Organization',
           name: 'Nuzlify',
@@ -253,6 +255,8 @@ export function UnboundGuidePage() {
             </p>
           </div>
         </div>
+
+        <GuaranteedEncounters data={guaranteed} slug="unbound" />
 
         <SectionHeading id="gym-1" title="Gym 1: Mirskle (Grass)" levelCap={`${LEVEL_CAPS['gym-1'].vanilla}/${LEVEL_CAPS['gym-1'].difficult}`} />
         <Paragraph>

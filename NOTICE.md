@@ -52,3 +52,7 @@ Pokémon character names are trademarks of Nintendo.
   and Pokédex workbooks and the sea map its data comes from. Everyone credited
   on the hack's page is listed in
   [its README](src/data/rom_hacks/pokemon_odyssey/README.md#credits).
+- Drayano, for Pokémon Sacred Gold and Storm Silver and their documentation,
+  and the authors of [Dynamic Dex](https://ddex-chi.vercel.app/) and of the
+  community trainer sheet linked in the hack's
+  [meta.json](src/data/rom_hacks/pokemon_sacred_gold_storm_silver/meta.json).

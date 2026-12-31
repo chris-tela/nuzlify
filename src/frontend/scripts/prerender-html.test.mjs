@@ -27,6 +27,20 @@ const TEMPLATE = `<!doctype html>
 </body>
 </html>`;
 
+describe('applyRouteMeta extraJsonLd', () => {
+  it('adds blocks marked with the page they belong to, with < escaped', () => {
+    const html = applyRouteMeta(TEMPLATE, {
+      title: 'T', description: 'D', ogType: 'article',
+      canonical: 'https://nuzlify.com/guides/emerald',
+      jsonLd: { '@type': 'Article' },
+      extraJsonLd: [{ '@type': 'ItemList', name: '</script>' }],
+    });
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g)];
+    expect(blocks.map((b) => b[1])).toEqual(['', ' data-page="https://nuzlify.com/guides/emerald"']);
+    expect(JSON.parse(blocks[1][2])).toEqual({ '@type': 'ItemList', name: '</script>' });
+  });
+});
+
 describe('applyRouteMeta', () => {
   it('mirrors ogImage onto twitter:image and drops cover.png size tags', () => {
     const html = applyRouteMeta(TEMPLATE, {

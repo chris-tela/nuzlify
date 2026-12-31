@@ -45,6 +45,28 @@ describe('usePageMeta', () => {
     });
   });
 
+  it('keeps data-page JSON-LD for the page showing and drops it for any other', async () => {
+    const add = (page: string) => {
+      const el = document.createElement('script');
+      el.type = 'application/ld+json';
+      el.setAttribute('data-page', page);
+      document.head.appendChild(el);
+    };
+    add('https://nuzlify.com/guides/emerald');
+    add('https://nuzlify.com/guides/platinum');
+    const kept = () =>
+      [...document.querySelectorAll('script[data-page]')].map((el) => el.getAttribute('data-page'));
+
+    const { rerender } = renderHook(
+      ({ canonical }) => usePageMeta({ title: 'T', description: 'D', canonical }),
+      { initialProps: { canonical: 'https://nuzlify.com/guides/emerald' } },
+    );
+    await waitFor(() => expect(kept()).toEqual(['https://nuzlify.com/guides/emerald']));
+
+    rerender({ canonical: 'https://nuzlify.com/guides/yellow' });
+    await waitFor(() => expect(kept()).toEqual([]));
+  });
+
   it('removes the canonical link when canonical is omitted', async () => {
     renderHook(() =>
       usePageMeta({

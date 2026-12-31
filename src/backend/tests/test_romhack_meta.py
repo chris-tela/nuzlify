@@ -41,7 +41,7 @@ OLD_OVERLAY_FOLDERS = {
 
 
 # Hacks added through meta.json alone since then.
-NEW_HACKS = {"odyssey"}
+NEW_HACKS = {"odyssey", "sacred-gold", "storm-silver"}
 
 
 def _old(table: dict) -> dict:

@@ -68,7 +68,8 @@ def create_game_file(
     variant = (gamefile.romhack_variant or "").strip().lower() or None
     if variant and variant not in {"complete", "classic"}:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="romhack_variant must be complete or classic")
-    if game_name in {"renegade-platinum", "blaze-black-2-redux", "volt-white-2-redux"} and variant is None:
+    if game_name in {"renegade-platinum", "blaze-black-2-redux", "volt-white-2-redux",
+                     "sacred-gold", "storm-silver"} and variant is None:
         variant = "complete"
 
     new_game_file = models.GameFiles(

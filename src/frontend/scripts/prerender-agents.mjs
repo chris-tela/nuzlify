@@ -21,9 +21,9 @@ export const AGENT = {
 
 const nhm = new NodeHtmlMarkdown({ bulletMarker: '-', maxConsecutiveNewlines: 2 });
 
-/** HTML (or text with HTML entities) to Markdown. */
+/** HTML (or text with HTML entities) to Markdown. Decorative images (alt="") are left out. */
 export function htmlToMarkdown(html) {
-  return nhm.translate(html ?? '').trim();
+  return nhm.translate((html ?? '').replace(/<img\b[^>]*\salt=""[^>]*>/g, '')).trim();
 }
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', middot: '·', times: '×' };
@@ -79,8 +79,8 @@ export function routeMarkdown(route) {
   return `${frontMatter}\n\n${body || `# ${title}\n\n${description}`}\n`;
 }
 
-// Long enough for a whole guide (about 25k characters of text).
-const MAX_TEXT = 40000;
+// Long enough for the longest guide (Run & Bun, about 45k characters of text).
+const MAX_TEXT = 80000;
 
 /** One search-index entry per route. */
 export function searchEntry(route) {
@@ -90,6 +90,11 @@ export function searchEntry(route) {
     description: htmlToText(route.description),
     text: htmlToText(route.staticContent).slice(0, MAX_TEXT),
   };
+}
+
+/** The parts of a guide that get their own search result (addGuideEncounters in prerender-guides.mjs). */
+export function sectionEntries(route) {
+  return route.sections ?? [];
 }
 
 /** The homepage, read from the built index.html (its content is the #seo-fallback block). */
@@ -115,6 +120,14 @@ function section(heading, routes) {
   return `## ${heading}\n\n${lines.join('\n')}\n`;
 }
 
+function guideSections(guides) {
+  const entries = guides.flatMap(sectionEntries);
+  if (!entries.length) return '';
+  const intro =
+    'A guaranteed encounter is a Pokémon you are certain to get, either because nothing else can appear or because the dupes clause rules out everything else. Key encounters are the Pokémon to catch before a fight.';
+  return `## Guaranteed and key encounters by game\n\n${intro}\n\n${entries.map((e) => `- [${e.title}](${e.url}): ${e.description}`).join('\n')}\n`;
+}
+
 /** llms.txt: what the site is, how agents should read it, and its main pages. */
 export function llmsTxt(routes) {
   const byPath = (p) => routes.filter((r) => r.path === p);
@@ -123,12 +136,13 @@ export function llmsTxt(routes) {
   return [
     '# Nuzlify',
     '',
-    '> Nuzlify is a free Pokémon Nuzlocke tracker: route-by-route encounter logging, save file import, trainer scouting, a damage calculator, region maps with every wild Pokémon, and Nuzlocke guides for 20+ official games and ROM hacks.',
+    '> Nuzlify is a free Pokémon Nuzlocke tracker: route-by-route encounter logging, save file import, trainer scouting, a damage calculator, region maps with every wild Pokémon, and Nuzlocke guides with boss teams, guaranteed encounters and key encounters for 20+ official games and ROM hacks.',
     '',
     `Every page listed here is also served as Markdown when requested with \`Accept: text/markdown\`. To find something without crawling, use the search endpoint: \`GET ${AGENT.endpoint}\` (results in Markdown). A read-only MCP server with the same content is at \`${SITE}/mcp\` (Streamable HTTP, no auth). See ${AGENT.documentation} for details.`,
     '',
     section('Main pages', [...byPath('/'), ...byPath('/damage-calculator'), ...byPath('/guides'), ...byPath('/maps'), ...byPath('/faq'), ...byPath('/info')]),
     section('Nuzlocke guides', guides),
+    guideSections(guides),
     section('Region maps', maps),
   ].join('\n');
 }
@@ -176,7 +190,7 @@ export function writeAgentFiles(distDir, routes) {
     fs.writeFileSync(file, routeMarkdown(route));
   }
   fs.mkdirSync(path.join(distDir, 'agent'), { recursive: true });
-  fs.writeFileSync(path.join(distDir, 'agent', 'search-index.json'), JSON.stringify(indexable.map(searchEntry)));
+  fs.writeFileSync(path.join(distDir, 'agent', 'search-index.json'), JSON.stringify(indexable.flatMap((r) => [searchEntry(r), ...sectionEntries(r)])));
   fs.writeFileSync(path.join(distDir, 'llms.txt'), llmsTxt(indexable));
   const skillsIndex = buildSkillsIndex(distDir);
   if (skillsIndex) {
