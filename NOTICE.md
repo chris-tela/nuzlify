@@ -59,3 +59,7 @@ Pokémon character names are trademarks of Nintendo.
   comes from, and Apecio for [collecting the documents](https://apescasio.fr/apecio/docs/).
   The cover art is a fan edit shared on Reddit. See
   [its README](src/data/rom_hacks/pokemon_radical_red/README.md#sources).
+- Drayano, for Pokémon Sacred Gold and Storm Silver and their documentation,
+  and the authors of [Dynamic Dex](https://ddex-chi.vercel.app/) and of the
+  community trainer sheet linked in the hack's
+  [meta.json](src/data/rom_hacks/pokemon_sacred_gold_storm_silver/meta.json).

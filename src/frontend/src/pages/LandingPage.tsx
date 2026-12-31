@@ -348,6 +348,8 @@ const romHacks: [string, string][] = [
   ['volt-white-2-redux', 'Volt White 2 Redux'],
   ['odyssey', 'Odyssey'],
   ['radical-red', 'Radical Red'],
+  ['sacred-gold', 'Sacred Gold'],
+  ['storm-silver', 'Storm Silver'],
 ];
 
 const GAME_COUNT = officialGames.length + romHacks.length;
@@ -444,7 +446,7 @@ export const LandingPage = () => {
   usePageMeta({
     title: 'Nuzlocke Tracker - Pokémon Nuzlocke Run Tracker | Nuzlify',
     description:
-      'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, and Radical Red.',
+      'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, Radical Red, and Sacred Gold / Storm Silver.',
     canonical: 'https://nuzlify.com/',
     jsonLd: [
       {
@@ -453,7 +455,7 @@ export const LandingPage = () => {
         name: 'Nuzlify - Nuzlocke Tracker',
         url: 'https://nuzlify.com',
         description:
-          'Nuzlocke tracker for Pokémon. Track your Nuzlocke runs with save file import, trainer scouting, route encounters, and team management. Supports official games from Gen 1 through Gen 8 (Brilliant Diamond and Shining Pearl), and ROM hacks including Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, and Radical Red.',
+          'Nuzlocke tracker for Pokémon. Track your Nuzlocke runs with save file import, trainer scouting, route encounters, and team management. Supports official games from Gen 1 through Gen 8 (Brilliant Diamond and Shining Pearl), and ROM hacks including Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, Radical Red, and Sacred Gold / Storm Silver.',
         applicationCategory: 'GameApplication',
         operatingSystem: 'Web',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -581,7 +583,8 @@ export const LandingPage = () => {
                 White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun,
                 Ultra Moon, Brilliant Diamond, Shining Pearl, Pokémon Unbound, Pokémon Heart &amp;
                 Soul, Pokémon Emerald Kaizo, Pokémon Run & Bun, Pokémon Renegade Platinum, Pokémon Blaze Black 2 Redux,
-                Pokémon Volt White 2 Redux, Pokémon Odyssey, and Pokémon Radical Red.
+                Pokémon Volt White 2 Redux, Pokémon Odyssey, Pokémon Radical Red,
+                Pokémon Sacred Gold, and Pokémon Storm Silver.
               </p>
               <Link to="/guides/run-and-bun" className="lp-link">
                 New: the Pokémon Run &amp; Bun Nuzlocke guide, with every boss team and level cap

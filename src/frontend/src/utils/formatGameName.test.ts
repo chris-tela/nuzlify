@@ -42,6 +42,8 @@ const API_SLUGS = [
   'blaze-black-2-redux',
   'volt-white-2-redux',
   'odyssey',
+  'sacred-gold',
+  'storm-silver',
 ];
 
 describe('formatGameName', () => {

@@ -11,18 +11,15 @@ import { searchForWorkspaceRoot, type Plugin, type ProxyOptions } from 'vite'
 // there (for example after `python populate.py sprites`) and fetched from the
 // live site when it isn't, so a partial local copy never leaves gaps. Set
 // NUZLIFY_ART_URL to send every art request somewhere else instead.
-const hasFiles = (rel: string) => {
-  const dir = fileURLToPath(new URL(rel, import.meta.url))
-  return existsSync(dir) && readdirSync(dir).length > 0
-}
 const LOCAL_API = 'http://localhost:8000'
 const ART_URL = process.env.NUZLIFY_ART_URL ?? 'https://nuzlify.com'
-const GAME_ART_PROXY: Record<string, ProxyOptions> = !process.env.NUZLIFY_ART_URL && !hasFiles('./public/images/games')
+const GAME_ART_PROXY: Record<string, ProxyOptions> = !process.env.NUZLIFY_ART_URL
   ? { '/images/games': { target: ART_URL, changeOrigin: true } }
   : {}
 
 // URL prefix -> folder the API serves it from (src/backend/api/main.py).
 const LOCAL_ART_DIRS: Record<string, string> = {
+  '/images/games/': './public/images/games',
   '/assets/': '../backend/assets',
   '/data-sprites/': '../data/sprites',
   '/data-badges/': '../data/badges',

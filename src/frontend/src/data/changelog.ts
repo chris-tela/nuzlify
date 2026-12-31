@@ -18,11 +18,13 @@ export const changelog: ChangelogEntry[] = [
   {
     version: '3.5.0',
     date: '2026-12-30',
-    title: 'Pokemon Radical Red',
+    title: 'Pokemon Radical Red, Sacred Gold and Storm Silver',
     changes: [
       'Added Pokemon Radical Red (v4.1) by soupercell: its wild Pokemon, Raid Dens, gifts and trades, every trainer in Normal and Hardcore mode, and the level caps of both modes',
       'Radical Red runs use the hack\'s own base stats, types, abilities, evolutions, moves and Mega Evolutions, on Pokemon pages and in the Damage Calculator',
       'New Radical Red Nuzlocke guide with guaranteed encounters and the teams of both modes',
+      'Radical Red bosses that scale show their levels for your team\'s highest level, or for one level under the cap, on the Trainers page and in the Damage Calculator',
+      'Added Pokemon Sacred Gold and Storm Silver (v1.05) by Drayano: wild Pokemon, special encounters, the important trainers, and the hack\'s own moves in the Damage Calculator, plus a Nuzlocke guide with guaranteed encounters',
       'The Damage Calculator has a Difficulty menu for games with difficulty modes, so each fight is listed once',
     ],
   },

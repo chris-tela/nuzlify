@@ -212,6 +212,7 @@ const routes = [
           { '@type': 'ListItem', position: 22, url: 'https://nuzlify.com/guides/blaze-black-2-volt-white-2-redux' },
           { '@type': 'ListItem', position: 23, url: 'https://nuzlify.com/guides/run-and-bun' },
           { '@type': 'ListItem', position: 24, url: 'https://nuzlify.com/guides/radical-red' },
+          { '@type': 'ListItem', position: 25, url: 'https://nuzlify.com/guides/sacred-gold-storm-silver' },
         ],
       },
     ],
@@ -243,6 +244,7 @@ const routes = [
         <li><a href="/guides/blaze-black-2-volt-white-2-redux">Pokemon Blaze Black 2 &amp; Volt White 2 Redux</a></li>
         <li><a href="/guides/run-and-bun">Pokemon Run &amp; Bun</a></li>
         <li><a href="/guides/radical-red">Pokemon Radical Red</a></li>
+        <li><a href="/guides/sacred-gold-storm-silver">Pokemon Sacred Gold &amp; Storm Silver</a></li>
       </ul>`,
   },
   {
@@ -1036,6 +1038,39 @@ const routes = [
     staticContent: `
       <h1>Blaze Black 2 &amp; Volt White 2 Redux Nuzlocke Guide</h1>
       <p>Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Guaranteed encounters, gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.</p>`,
+  },
+  {
+    path: '/guides/sacred-gold-storm-silver',
+    title: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide | Nuzlify',
+    description:
+      'Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+    canonical: 'https://nuzlify.com/guides/sacred-gold-storm-silver',
+    ogType: 'article',
+    ogImage: 'https://nuzlify.com/images/games/sacred-gold.webp',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide',
+        description: 'Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+        datePublished: '2026-12-30',
+        dateModified: '2026-12-30',
+        author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+        publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nuzlify.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://nuzlify.com/guides' },
+          { '@type': 'ListItem', position: 3, name: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide', item: 'https://nuzlify.com/guides/sacred-gold-storm-silver' },
+        ],
+      },
+    ],
+    staticContent: `
+      <h1>Sacred Gold &amp; Storm Silver Nuzlocke Guide</h1>
+      <p>Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.</p>`,
   },
 ];
 

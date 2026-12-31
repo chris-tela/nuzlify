@@ -63,6 +63,7 @@ const RenegadePlatinumGuidePage = named(() => import('./pages/guides/RenegadePla
 const HeartAndSoulGuidePage = named(() => import('./pages/guides/HeartAndSoulGuidePage'), 'HeartAndSoulGuidePage');
 const EmeraldKaizoGuidePage = named(() => import('./pages/guides/EmeraldKaizoGuidePage'), 'EmeraldKaizoGuidePage');
 const RunAndBunGuidePage = named(() => import('./pages/guides/RunAndBunGuidePage'), 'RunAndBunGuidePage');
+const SGSSGuidePage = named(() => import('./pages/guides/SGSSGuidePage'), 'SGSSGuidePage');
 const BB2VW2ReduxGuidePage = named(() => import('./pages/guides/BB2VW2ReduxGuidePage'), 'BB2VW2ReduxGuidePage');
 const MapsIndexPage = named(() => import('./pages/maps/MapsIndexPage'), 'MapsIndexPage');
 const MapPage = named(() => import('./pages/maps/MapPage'), 'MapPage');
@@ -184,6 +185,7 @@ function App() {
       <Route path="/guides/run-and-bun" element={<RunAndBunGuidePage />} />
       <Route path="/guides/radical-red" element={<RadicalRedGuidePage />} />
       <Route path="/guides/blaze-black-2-volt-white-2-redux" element={<BB2VW2ReduxGuidePage />} />
+      <Route path="/guides/sacred-gold-storm-silver" element={<SGSSGuidePage />} />
       <Route path="/info" element={<><InfoPage /><AppFooter /></>} />
 
       {/* Public tool - always show navbar */}

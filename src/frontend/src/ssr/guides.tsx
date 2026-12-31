@@ -13,6 +13,7 @@ import type { Trainer } from '../types/trainer';
 import type { GuaranteedEncounterData } from '../pages/guides/guaranteedData';
 import { guaranteedFacts } from '../pages/guides/guaranteedSeo';
 import { B2W2GuidePage } from '../pages/guides/B2W2GuidePage';
+import { SGSSGuidePage } from '../pages/guides/SGSSGuidePage';
 import { BB2VW2ReduxGuidePage } from '../pages/guides/BB2VW2ReduxGuidePage';
 import { BDSPGuidePage } from '../pages/guides/BDSPGuidePage';
 import { BWGuidePage } from '../pages/guides/BWGuidePage';
@@ -79,6 +80,7 @@ export const GUIDES: Record<string, GuideEntry> = {
   '/guides/run-and-bun': { game: 'run-and-bun', Page: RunAndBunGuidePage },
   '/guides/radical-red': { game: 'radical-red', difficulty: 'Normal', Page: RadicalRedGuidePage },
   '/guides/blaze-black-2-volt-white-2-redux': { game: 'blaze-black-2-redux', difficulty: 'challenge', Page: BB2VW2ReduxGuidePage },
+  '/guides/sacred-gold-storm-silver': { game: 'sacred-gold', Page: SGSSGuidePage },
 };
 
 const guaranteedFiles = import.meta.glob<{ guaranteed: GuaranteedEncounterData }>(
