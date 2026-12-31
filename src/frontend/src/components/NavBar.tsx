@@ -1,7 +1,7 @@
 /**
  * NavBar Component
  * Persistent top navigation bar for authenticated pages
- * Responsive: stacks vertically on mobile
+ * Responsive: stacks vertically on mobile, and wherever the full menu wouldn't fit
  */
 import { useState, useEffect, type ReactNode } from 'react';
 import { useLocation, Link } from 'react-router-dom';
@@ -21,6 +21,12 @@ const NAV_ITEMS = [
   { path: '/trainers', label: 'Trainers', shortLabel: 'Train' },
   { path: '/damage-calculator', label: 'Damage Calc', shortLabel: 'Calc' },
 ];
+
+const MOBILE_WIDTH = 640;
+/** Up to here, the logo, a long game name, the menu and the fixed ThemeToggle don't fit in one row. */
+const STACKED_MENU_WIDTH = 1160;
+/** Up to here, a centered menu would reach under the fixed ThemeToggle. */
+const CROWDED_MENU_WIDTH = 1300;
 
 function SocialNavLink({ isMobile, href, title, label, hoverColor, hoverBorder, hoverBg, children }: {
   isMobile: boolean;
@@ -109,18 +115,20 @@ export const NavBar = () => {
   const location = useLocation();
   const { currentGameFile } = useGameFile();
   const { isAuthenticated } = useAuth();
-  const [isMobile, setIsMobile] = useState(
-    typeof window !== 'undefined' ? window.innerWidth <= 640 : false
+  const [width, setWidth] = useState(
+    typeof window !== 'undefined' ? window.innerWidth : CROWDED_MENU_WIDTH + 1
   );
 
   useEffect(() => {
-    const handleResize = () => setIsMobile(window.innerWidth <= 640);
+    const handleResize = () => setWidth(window.innerWidth);
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
   const isGameFilesPage = location.pathname === '/game-files';
   const showNav = currentGameFile && !isGameFilesPage;
+  const isMobile = width <= (showNav ? STACKED_MENU_WIDTH : MOBILE_WIDTH);
+  const isCrowded = showNav && width <= CROWDED_MENU_WIDTH;
 
   return (
     <nav style={{
@@ -142,7 +150,7 @@ export const NavBar = () => {
       gap: isMobile ? '0' : '24px',
       width: '100%',
       maxWidth: '1300px',
-      padding: isMobile ? '0' : '0 20px',
+      padding: isMobile ? '0' : isCrowded ? '0 165px 0 20px' : '0 20px',
     }}>
       {/* Top row: Brand + game name */}
       <div style={{
@@ -153,6 +161,8 @@ export const NavBar = () => {
         width: isMobile ? '100%' : 'auto',
         justifyContent: isMobile ? 'center' : 'flex-start',
         boxSizing: 'border-box',
+        // Tall enough for the fixed ThemeToggle, which phones don't show here.
+        minHeight: isMobile && width > MOBILE_WIDTH ? '56px' : undefined,
       }}>
         <Link
           to="/game-files"
