@@ -1,3 +1,5 @@
+import { spriteFormName, withoutAccents } from './spriteForms';
+
 const API_BASE_URL = '';
 
 function normalizeBaseUrl(url: string): string {
@@ -74,7 +76,7 @@ export const hideMissingSprite = {
 };
 
 function normalizePokemonName(name: string): string {
-  return name
+  const slug = withoutAccents(name)
     .trim()
     .toLowerCase()
     // "Kecleon (Battle Bond)" is a boss's transformed Kecleon, drawn as the species
@@ -86,9 +88,8 @@ function normalizePokemonName(name: string): string {
     .replace(/[.\s]/g, '-')
     .replace(/[^a-z0-9-]/g, '')
     .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '')
-    // Silvally's memory forms have no sprites of their own
-    .replace(/^silvally-.+$/, 'silvally');
+    .replace(/^-|-$/g, '');
+  return spriteFormName(slug);
 }
 
 export function resolvePokemonSpriteUrl(pokemonName?: string | null, pokeId?: number | null): string | null {

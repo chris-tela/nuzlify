@@ -756,6 +756,8 @@ function buildPokemon(gen: GenerationNum, name: string, options: SmogonPokemonOp
  */
 function buildHackPokemon(gen: HackGeneration, name: string, options: SmogonPokemonOptions): SmogonPokemon {
   const official = [name, name.split('-')[0]].map((n) => gen.species.get(toID(n))).find(Boolean);
+  // Gigantamax forms weigh 0 in the dex, and the calc would look up their base species, which ownGen hides.
+  const weightkg = official?.weightkg || gen.species.get(toID(name.split('-')[0]))?.weightkg || 1;
   // @smogon/calc merges overrides into the official species, list items by
   // position, each time it builds or clones a Pokemon: a pure Steel Claydol
   // would keep its official second type. With no official species to merge into,
@@ -765,7 +767,7 @@ function buildHackPokemon(gen: HackGeneration, name: string, options: SmogonPoke
   });
   return new SmogonPokemon(ownGen, official?.name ?? name, {
     ...options,
-    overrides: { weightkg: 1, ...official, ...options.overrides } as SmogonPokemonOptions['overrides'],
+    overrides: { ...official, weightkg, ...options.overrides } as SmogonPokemonOptions['overrides'],
   });
 }
 

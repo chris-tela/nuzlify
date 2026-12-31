@@ -159,6 +159,8 @@ def _nature_multiplier(nature, stat_key):
 
 
 def _calculate_stat(base, iv, level, nature_modifier=1.0, is_hp=False, ev=0):
+    if is_hp and base == 1:
+        return 1  # Shedinja, at any level
     if is_hp:
         return ((2 * base + iv + ev // 4) * level) // 100 + level + 10
     base_stat = ((2 * base + iv + ev // 4) * level) // 100 + 5

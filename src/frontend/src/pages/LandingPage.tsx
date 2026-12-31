@@ -586,8 +586,8 @@ export const LandingPage = () => {
                 Pokémon Volt White 2 Redux, Pokémon Odyssey, Pokémon Radical Red,
                 Pokémon Sacred Gold, and Pokémon Storm Silver.
               </p>
-              <Link to="/guides/run-and-bun" className="lp-link">
-                New: the Pokémon Run &amp; Bun Nuzlocke guide, with every boss team and level cap
+              <Link to="/guides" className="lp-link">
+                New: Nuzlocke guides for Pokémon Radical Red, Sacred Gold and Storm Silver
                 <ArrowIcon />
               </Link>
             </Reveal>

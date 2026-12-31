@@ -87,6 +87,8 @@ fills that slot with an ordinary Pokémon in places that have no swarm.
 
 ## Conventions
 
+* The guide's guaranteed encounters (`guaranteed/sacred-gold-storm-silver.ts`) only
+  list lines whose final evolution has a base stat total of 480 or more in Complete.
 * Game slugs `sacred-gold` and `storm-silver`. A maintainer assigns the ids.
 * Mechanics generation is **4**: no Fairy type.
 * "Meridian Sound" and "Pastoral Sound" are the Hoenn and Sinnoh Sound, and are

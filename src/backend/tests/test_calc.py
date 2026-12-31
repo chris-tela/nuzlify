@@ -477,3 +477,10 @@ class TestGen2SpecialBaseStatRegression:
         # With base 0 (the bug) no DV can produce this stat, so the range is empty.
         assert result["values"]["special"]["min"] is not None
         assert result["values"]["special"]["min"] <= 15 <= result["values"]["special"]["max"]
+
+
+def test_shedinja_always_has_one_hp():
+    from src.backend.calc import _calculate_stat
+
+    assert _calculate_stat(1, 31, 100, is_hp=True, ev=252) == 1
+    assert _calculate_stat(1, 31, 100) > 1

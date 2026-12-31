@@ -19,6 +19,8 @@ describe('scaled trainer levels', () => {
       hp: 289, attack: 278, defense: 193, special_attack: 135, special_defense: 171, speed: 171,
     });
     expect(statsAtLevel({ ...garchomp, base_stats: null }, 78)).toBeNull();
+    const shedinja = { ...garchomp, base_stats: { ...garchomp.base_stats!, hp: 1 } };
+    expect(statsAtLevel(shedinja, 78)?.hp).toBe(1);
   });
 
   it('follows the highest level of the team', () => {

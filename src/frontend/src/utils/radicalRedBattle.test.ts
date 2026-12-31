@@ -68,6 +68,17 @@ describe('Radical Red battle rules', () => {
     expect(getMegaForm('venusaur', 'leftovers', 9, gameName)).toBeNull();
   });
 
+  it('builds every Mega form, including the Gigantamax ones', () => {
+    for (const { species, item, form, base_stats } of battleRulesFor(gameName)!.megas!) {
+      const name = getMegaForm(species, item, 9, gameName);
+      const owned = { name: species, level: 50, types: ['normal'], ability: null, base_stats: STATS } as unknown as Pokemon;
+      const mega = ownedToSmogon(owned, 9, true, undefined, name, { gameName });
+      expect(mega.species.baseStats.atk, form).toBe(base_stats.attack);
+      expect(mega.weightkg, form).toBeGreaterThan(0);
+      expect(calcDamage(9, mega, mon(), 'body-slam').maxDamage, form).toBeGreaterThan(0);
+    }
+  });
+
   it('shows a fight\'s own rule in the difficulty that has it', () => {
     const effect = battleRulesFor(gameName)!.fight_effects!.find((f) => f.difficulty === 'Hardcore')!;
     expect(fightEffectFor({ game_names: [gameName], ...effect })).toBe(effect.effect);

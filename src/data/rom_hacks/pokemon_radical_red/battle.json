@@ -2350,6 +2350,10 @@
   }
  },
  "abilities": {
+  "as-one": {
+   "name": "As One",
+   "effect": "Unnerve, plus Chilling Neigh (Calyrex-Ice) or Grim Neigh (Calyrex-Shadow)."
+  },
   "bad-company": {
    "name": "Bad Company",
    "effect": "Stops self-lowering stats and prevents recoil."

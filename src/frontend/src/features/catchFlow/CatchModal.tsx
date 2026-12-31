@@ -110,9 +110,11 @@ export function CatchModal({ s }: { s: CatchFlowState }) {
                           disabled={isOwned}
                           style={isOwned ? { color: '#999', fontStyle: 'italic' } : {}}
                         >
-                          {encounter.pokemon.charAt(0).toUpperCase() + encounter.pokemon.slice(1)} (Lv.{' '}
-                          {encounter.minLevel}
-                          {encounter.maxLevel !== encounter.minLevel ? `-${encounter.maxLevel}` : ''})
+                          {encounter.pokemon.charAt(0).toUpperCase() + encounter.pokemon.slice(1)}
+                          {/* Raid dens list no level */}
+                          {encounter.minLevel > 0
+                            ? ` (Lv. ${encounter.minLevel}${encounter.maxLevel !== encounter.minLevel ? `-${encounter.maxLevel}` : ''})`
+                            : ''}
                           {isSpecial ? ' [Special]' : ''}
                           {isOwned ? ' - Already Owned' : ''}
                         </option>

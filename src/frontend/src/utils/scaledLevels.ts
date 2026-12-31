@@ -51,6 +51,7 @@ export function statsAtLevel(pokemon: TrainerPokemon, level: number): TrainerPok
   const base = pokemon.base_stats;
   if (!base) return null;
   const stat = (key: keyof TrainerPokemonStats) => {
+    if (key === 'hp' && base.hp === 1) return 1; // Shedinja
     const spread = SPREAD_KEYS[key];
     const total = 2 * base[key] + (pokemon.ivs?.[spread] ?? 0) + Math.floor((pokemon.evs?.[spread] ?? 0) / 4);
     const grown = Math.floor((total * level) / 100);

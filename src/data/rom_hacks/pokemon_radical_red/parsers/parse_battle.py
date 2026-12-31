@@ -58,8 +58,8 @@ ABILITY_RULES = {
     "water-compaction": {"takes": {"types": ["water"], "multiplier": 0.5}},
 }
 
-# Calyrex's two abilities share this name; the official texts tell them apart.
-SKIPPED_ABILITIES = {"as-one"}
+# Calyrex's two abilities share one name, so one text has to cover both.
+ABILITY_TEXTS = {"as-one": "Unnerve, plus Chilling Neigh (Calyrex-Ice) or Grim Neigh (Calyrex-Shadow)."}
 
 _MOVE_ROW = re.compile(r"\((\d+), '((?:[^']|'')*)', '([a-z]+)', (NULL|\d+), (NULL|\d+), (NULL|\d+), "
                        r"'(\w+)', (NULL|'(?:[^']|'')*'), \d+, (NULL|-?\d+)\)")
@@ -173,9 +173,9 @@ def build_abilities() -> dict[str, dict]:
         for pair in species["abilities"]:
             name = ability_name(pair)
             slug = slugify(name or "")
-            if not name or slug in out or slug in SKIPPED_ABILITIES or (slug in official and slug not in reworked | set(ABILITY_RULES)):
+            if not name or slug in out or (slug in official and slug not in reworked | set(ABILITY_RULES)):
                 continue
-            text = dex()["abilities"][str(pair[0])]["description"].strip()
+            text = ABILITY_TEXTS.get(slug) or dex()["abilities"][str(pair[0])]["description"].strip()
             out[slug] = {"name": name, "effect": text, **ABILITY_RULES.get(slug, {})}
     missing = set(ABILITY_RULES) - set(out)
     if missing:

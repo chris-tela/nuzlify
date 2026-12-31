@@ -14,7 +14,7 @@ const DESCRIPTION =
 /** Only the Guaranteed Encounters section: we don't have the hack's regular trainers. */
 export function SGSSGuidePage() {
   usePageMeta({
-    title: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide | Nuzlify',
+    title: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide & Tracker | Nuzlify',
     description: DESCRIPTION,
     canonical: `https://nuzlify.com/guides/${SLUG}`,
     ogImage: 'https://nuzlify.com/images/games/sacred-gold.webp',
@@ -128,6 +128,10 @@ export function SGSSGuidePage() {
         <StartNuzlockeButton gameVersion="sacred-gold" />
 
         <GuaranteedEncounters data={guaranteed} slug="sacred-gold-storm-silver">
+          <Paragraph>
+            Each name stands for its whole evolution line. Only lines whose final evolution has a base stat total of
+            480 or more are listed, going by the stats in the hack's Complete version.
+          </Paragraph>
           <Paragraph>
             The encounters are the same in Sacred Gold and Storm Silver. The setups come before their target in the
             order you can reach them with the rod, Surf or Rock Smash they need.

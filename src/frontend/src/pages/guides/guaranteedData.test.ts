@@ -65,8 +65,10 @@ describe.each(slugs)('guaranteed encounters: %s', (slug) => {
     expect(page, `render <GuaranteedEncounters> with guaranteed/${slug}.ts`).toContain(
       `<GuaranteedEncounters data={guaranteed} slug="${slug}"`
     );
-    const toc = page!.match(/TABLE_OF_CONTENTS.*from '(\.\/\w+)'/)![1];
-    expect(tables[`${toc}.ts`]).toContain("id: 'guaranteed-encounters'");
+    const toc = page!.match(/TABLE_OF_CONTENTS.*from '(\.\/\w+)'/)?.[1];
+    if (toc) expect(tables[`${toc}.ts`]).toContain("id: 'guaranteed-encounters'");
+    // Only a guide with no other section can go without a table of contents.
+    else expect(page).not.toContain('<SectionHeading');
   });
 
   it.each(data.chains.map((c) => [`${c.pokemon}, ${c.where}`, c] as const))(
