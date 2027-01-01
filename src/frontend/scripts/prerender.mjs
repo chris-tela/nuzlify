@@ -64,7 +64,7 @@ const routes = [
           name: 'Which games are supported?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, and Pokemon Unbound.',
+            text: 'Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, Brilliant Diamond, Shining Pearl, Pokemon Unbound, Pokemon Heart & Soul, Pokemon Emerald Kaizo, Pokemon Run & Bun, Pokemon Renegade Platinum, Pokemon Blaze Black 2 Redux, Pokemon Volt White 2 Redux, Pokemon Odyssey, Pokemon Radical Red, Pokemon Sacred Gold, and Pokemon Storm Silver.',
           },
         },
         {
@@ -110,7 +110,7 @@ const routes = [
       <h2>What is a guaranteed encounter in a Nuzlocke?</h2>
       <p>A guaranteed encounter is a Pokemon you are certain to get on a route. Either it is the only Pokemon your method can find there, or the dupes clause rules out everything else because you already own it. For example, if a place only has Magikarp and Dratini and you own Magikarp, your encounter there has to be Dratini. Every <a href="/guides">Nuzlify guide</a> lists the guaranteed encounters for its game and what to catch first.</p>
       <h2>Which games are supported?</h2>
-      <p>Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, and Pokemon Unbound.</p>
+      <p>Nuzlify supports Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun, Ultra Moon, Brilliant Diamond, Shining Pearl, Pokemon Unbound, Pokemon Heart &amp; Soul, Pokemon Emerald Kaizo, Pokemon Run &amp; Bun, Pokemon Renegade Platinum, Pokemon Blaze Black 2 Redux, Pokemon Volt White 2 Redux, Pokemon Odyssey, Pokemon Radical Red, Pokemon Sacred Gold, and Pokemon Storm Silver.</p>
       <h2>How do I import my save file?</h2>
       <p>Drop in your .sav/.dsv file on the dashboard. Nuzlify reads your team, badges, and progress automatically.</p>
       <h2>Do I need to create an account?</h2>
@@ -211,6 +211,8 @@ const routes = [
           { '@type': 'ListItem', position: 21, url: 'https://nuzlify.com/guides/emerald-kaizo' },
           { '@type': 'ListItem', position: 22, url: 'https://nuzlify.com/guides/blaze-black-2-volt-white-2-redux' },
           { '@type': 'ListItem', position: 23, url: 'https://nuzlify.com/guides/run-and-bun' },
+          { '@type': 'ListItem', position: 24, url: 'https://nuzlify.com/guides/radical-red' },
+          { '@type': 'ListItem', position: 25, url: 'https://nuzlify.com/guides/sacred-gold-storm-silver' },
         ],
       },
     ],
@@ -241,6 +243,8 @@ const routes = [
         <li><a href="/guides/emerald-kaizo">Pokemon Emerald Kaizo</a></li>
         <li><a href="/guides/blaze-black-2-volt-white-2-redux">Pokemon Blaze Black 2 &amp; Volt White 2 Redux</a></li>
         <li><a href="/guides/run-and-bun">Pokemon Run &amp; Bun</a></li>
+        <li><a href="/guides/radical-red">Pokemon Radical Red</a></li>
+        <li><a href="/guides/sacred-gold-storm-silver">Pokemon Sacred Gold &amp; Storm Silver</a></li>
       </ul>`,
   },
   {
@@ -838,6 +842,39 @@ const routes = [
       <p>Complete Nuzlocke guide for Pokemon Unbound. Guaranteed encounters, gym leader teams for Difficult, Expert, and Insane difficulties, Elite Four strategies, starter analysis, and tips for surviving the Borrius region.</p>`,
   },
   {
+    path: '/guides/radical-red',
+    title: 'Pokemon Radical Red Nuzlocke Guide & Tracker | Nuzlify',
+    description:
+      'Guaranteed encounters for a Pokemon Radical Red Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+    canonical: 'https://nuzlify.com/guides/radical-red',
+    ogType: 'article',
+    ogImage: 'https://nuzlify.com/images/games/radical-red.webp',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'Pokemon Radical Red Nuzlocke Guide',
+        description: 'Guaranteed encounters for a Pokemon Radical Red Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+        datePublished: '2026-12-30',
+        dateModified: '2026-12-30',
+        author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+        publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nuzlify.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://nuzlify.com/guides' },
+          { '@type': 'ListItem', position: 3, name: 'Pokemon Radical Red Nuzlocke Guide', item: 'https://nuzlify.com/guides/radical-red' },
+        ],
+      },
+    ],
+    staticContent: `
+      <h1>Radical Red Nuzlocke Guide</h1>
+      <p>Guaranteed encounters for a Pokemon Radical Red Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.</p>`,
+  },
+  {
     path: '/guides/heart-and-soul',
     title: 'Pokemon Heart & Soul Nuzlocke Guide | Nuzlify',
     description:
@@ -1001,6 +1038,39 @@ const routes = [
     staticContent: `
       <h1>Blaze Black 2 &amp; Volt White 2 Redux Nuzlocke Guide</h1>
       <p>Complete Nuzlocke guide for Pokemon Blaze Black 2 and Volt White 2 Redux. Guaranteed encounters, gym leader teams for Easy, Normal, and Challenge modes, level caps, Elite Four strategies, and starter analysis.</p>`,
+  },
+  {
+    path: '/guides/sacred-gold-storm-silver',
+    title: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide & Tracker | Nuzlify',
+    description:
+      'Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+    canonical: 'https://nuzlify.com/guides/sacred-gold-storm-silver',
+    ogType: 'article',
+    ogImage: 'https://nuzlify.com/images/games/sacred-gold.webp',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide',
+        description: 'Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.',
+        datePublished: '2026-12-30',
+        dateModified: '2026-12-30',
+        author: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+        publisher: { '@type': 'Organization', name: 'Nuzlify', url: 'https://nuzlify.com' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nuzlify.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://nuzlify.com/guides' },
+          { '@type': 'ListItem', position: 3, name: 'Pokemon Sacred Gold & Storm Silver Nuzlocke Guide', item: 'https://nuzlify.com/guides/sacred-gold-storm-silver' },
+        ],
+      },
+    ],
+    staticContent: `
+      <h1>Sacred Gold &amp; Storm Silver Nuzlocke Guide</h1>
+      <p>Guaranteed encounters for a Pokemon Sacred Gold or Storm Silver Nuzlocke: which Pokemon you can be certain of with the dupes clause, and what to catch first.</p>`,
   },
 ];
 

@@ -1,3 +1,5 @@
+import { spriteFormName, withoutAccents } from './spriteForms';
+
 const API_BASE_URL = '';
 
 function normalizeBaseUrl(url: string): string {
@@ -74,9 +76,11 @@ export const hideMissingSprite = {
 };
 
 function normalizePokemonName(name: string): string {
-  return name
+  const slug = withoutAccents(name)
     .trim()
     .toLowerCase()
+    // "Kecleon (Battle Bond)" is a boss's transformed Kecleon, drawn as the species
+    .replace(/\s*\([^)]*\)$/, '')
     .replace(/♀/g, '-f')
     .replace(/♂/g, '-m')
     // Farfetch'd -> farfetchd, as getPokemonSpritePath spells it
@@ -84,9 +88,8 @@ function normalizePokemonName(name: string): string {
     .replace(/[.\s]/g, '-')
     .replace(/[^a-z0-9-]/g, '')
     .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '')
-    // Silvally's memory forms have no sprites of their own
-    .replace(/^silvally-.+$/, 'silvally');
+    .replace(/^-|-$/g, '');
+  return spriteFormName(slug);
 }
 
 export function resolvePokemonSpriteUrl(pokemonName?: string | null, pokeId?: number | null): string | null {
@@ -135,7 +138,7 @@ export function resolveBadgeImageUrl(gymPath?: string | null): string | null {
 const POKEMON_TYPES = new Set([
   'normal', 'fire', 'water', 'electric', 'grass', 'ice', 'fighting', 'poison',
   'ground', 'flying', 'psychic', 'bug', 'rock', 'ghost', 'dragon', 'dark',
-  'steel', 'fairy',
+  'steel', 'fairy', 'aether',
 ]);
 
 /**
@@ -167,4 +170,9 @@ export function resolveItemSpriteUrl(itemName: string): string | null {
   if (!slug) return null;
   const base = normalizeBaseUrl(API_BASE_URL);
   return `${base}/assets/sprites/items/${slug}.webp`;
+}
+
+/** Item art doesn't exist for every hack's items: show the name alone instead of a broken image. */
+export function hideBrokenImage(event: { currentTarget: HTMLImageElement }): void {
+  event.currentTarget.style.display = 'none';
 }

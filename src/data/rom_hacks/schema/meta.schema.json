@@ -86,8 +86,19 @@
       },
       "description": "Starter slugs, offered when a run starts. Same slugs as lookup_name."
     },
+    "starter_groups": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "description": "For hacks with many starters where a rival's team depends on the kind you chose: a trainer's starter_filter -> the starters it covers, e.g. {\"a Fire starter\": [\"charmander\", \"cyndaquil\"]}."
+    },
     "difficulties": {
-      "type": "array"
+      "type": "array",
+      "description": "Difficulty modes, as in the trainers' difficulty. The first is the default; the trainer, gym and calculator pages get a picker."
     },
     "level_caps": {
       "type": "array",
@@ -142,6 +153,15 @@
                 "minimum": 1,
                 "maximum": 100,
                 "description": "Highest level allowed for this fight."
+              },
+              "cap_by_difficulty": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                "description": "The cap in the difficulties where it isn't cap, e.g. {\"Hardcore\": 16}."
               }
             }
           }
@@ -188,7 +208,11 @@
       "items": {
         "type": "string"
       },
-      "description": "lookup_name values that are not real species (props, dummy Pokémon) and that the validator should accept. They load with no stats."
+      "description": "lookup_name values that are not real species (props, dummy Pokémon) and that the validator should accept. They load with no stats, unless species/complete_overlay.json has them."
+    },
+    "trainer_notes": {
+      "type": "string",
+      "description": "What trainers.json leaves out, in a sentence or two (\"Boss fights only: ...\"). Shown above the list on the Trainers page. Leave it out when the data is complete."
     },
     "loader": {
       "type": "object",

@@ -12,6 +12,8 @@ export interface TrainerPokemon {
   poke_id: number | null;
   index?: string | null;
   level: number;
+  /** Its level minus the player's highest level, for trainers that scale (utils/scaledLevels). */
+  level_offset?: number | null;
   types?: string[] | null;
   ability?: string | null;
   item?: string | null;
@@ -21,6 +23,8 @@ export interface TrainerPokemon {
   evs?: Record<string, number> | null;
   moves: string[];
   stats: TrainerPokemonStats | null;
+  /** The rom hack's base stats, when they aren't the official ones. */
+  base_stats?: Record<string, number> | null;
   [key: string]: unknown;
 }
 

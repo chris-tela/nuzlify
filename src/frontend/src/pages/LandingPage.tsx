@@ -18,6 +18,8 @@ import trainerShotLight from '../images/landing/trainer-light.webp';
 import calculatorShotLight from '../images/landing/calculator-light.webp';
 import { DiscordCard } from '../components/DiscordCard';
 import { AppFooter } from '../components/AppFooter';
+import { romhackFor } from '../utils/romhackMeta';
+import { Wordmark } from '../components/Wordmark';
 import './LandingPage.css';
 
 /* ------------------------------------------------------------------ */
@@ -345,6 +347,10 @@ const romHacks: [string, string][] = [
   ['renegade-platinum', 'Renegade Platinum'],
   ['blaze-black-2-redux', 'Blaze Black 2 Redux'],
   ['volt-white-2-redux', 'Volt White 2 Redux'],
+  ['odyssey', 'Odyssey'],
+  ['radical-red', 'Radical Red'],
+  ['sacred-gold', 'Sacred Gold'],
+  ['storm-silver', 'Storm Silver'],
 ];
 
 const GAME_COUNT = officialGames.length + romHacks.length;
@@ -356,15 +362,20 @@ function GameWall({ label, games }: { label: string; games: [string, string][] }
       <ul className="lp-games">
         {games.map(([file, name]) => (
           <li key={file} className="lp-game">
-            <img
-              src={`/images/games/${file}.webp`}
-              alt={`Pokémon ${name}`}
-              title={`Pokémon ${name}`}
-              width={72}
-              height={72}
-              loading="lazy"
-              decoding="async"
-            />
+            {romhackFor(file) && !romhackFor(file)?.coverArt ? (
+              // No box art chosen yet: the name stands in for it.
+              <span className="lp-game-name" title={`Pokémon ${name}`}>{name}</span>
+            ) : (
+              <img
+                src={`/images/games/${file}.webp`}
+                alt={`Pokémon ${name}`}
+                title={`Pokémon ${name}`}
+                width={72}
+                height={72}
+                loading="lazy"
+                decoding="async"
+              />
+            )}
           </li>
         ))}
       </ul>
@@ -436,7 +447,7 @@ export const LandingPage = () => {
   usePageMeta({
     title: 'Nuzlocke Tracker - Pokémon Nuzlocke Run Tracker | Nuzlify',
     description:
-      'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, and Blaze Black 2 / Volt White 2 Redux.',
+      'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, Radical Red, and Sacred Gold / Storm Silver.',
     canonical: 'https://nuzlify.com/',
     jsonLd: [
       {
@@ -445,7 +456,7 @@ export const LandingPage = () => {
         name: 'Nuzlify - Nuzlocke Tracker',
         url: 'https://nuzlify.com',
         description:
-          'Nuzlocke tracker for Pokémon. Track your Nuzlocke runs with save file import, trainer scouting, route encounters, and team management. Supports official games from Gen 1 through Gen 8 (Brilliant Diamond and Shining Pearl), and ROM hacks including Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, and Blaze Black 2 / Volt White 2 Redux.',
+          'Nuzlocke tracker for Pokémon. Track your Nuzlocke runs with save file import, trainer scouting, route encounters, and team management. Supports official games from Gen 1 through Gen 8 (Brilliant Diamond and Shining Pearl), and ROM hacks including Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, Radical Red, and Sacred Gold / Storm Silver.',
         applicationCategory: 'GameApplication',
         operatingSystem: 'Web',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -467,7 +478,7 @@ export const LandingPage = () => {
         '@type': 'Organization',
         name: 'Nuzlify',
         url: 'https://nuzlify.com',
-        logo: 'https://nuzlify.com/favicon-32x32.png',
+        logo: 'https://nuzlify.com/icon-512x512.png',
         sameAs: ['https://discord.gg/6SWTENNcaM', 'https://github.com/chris-tela/nuzlify'],
       },
       {
@@ -484,8 +495,7 @@ export const LandingPage = () => {
       <div className="lp-container">
         <header className="lp-header">
           <Link to="/" className="lp-brand">
-            <img src="/icon-192x192.png" alt="" width={28} height={28} />
-            Nuzlify
+            <Wordmark width={130} />
           </Link>
           <nav className="lp-nav" aria-label="Main">
             <Link to="/maps">Route Maps</Link>
@@ -573,10 +583,11 @@ export const LandingPage = () => {
                 White, Black 2, White 2, X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun,
                 Ultra Moon, Brilliant Diamond, Shining Pearl, Pokémon Unbound, Pokémon Heart &amp;
                 Soul, Pokémon Emerald Kaizo, Pokémon Run & Bun, Pokémon Renegade Platinum, Pokémon Blaze Black 2 Redux,
-                and Pokémon Volt White 2 Redux.
+                Pokémon Volt White 2 Redux, Pokémon Odyssey, Pokémon Radical Red,
+                Pokémon Sacred Gold, and Pokémon Storm Silver.
               </p>
-              <Link to="/guides/run-and-bun" className="lp-link">
-                New: the Pokémon Run &amp; Bun Nuzlocke guide, with every boss team and level cap
+              <Link to="/guides" className="lp-link">
+                New: Nuzlocke guides for Pokémon Radical Red, Sacred Gold and Storm Silver
                 <ArrowIcon />
               </Link>
             </Reveal>

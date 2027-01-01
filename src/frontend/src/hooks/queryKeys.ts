@@ -11,7 +11,9 @@ export const queryKeys = {
   partyPokemon: (gameFileId: number) => ['pokemon', gameFileId, 'party'] as const,
   storedPokemon: (gameFileId: number) => ['pokemon', gameFileId, 'stored'] as const,
   faintedPokemon: (gameFileId: number) => ['pokemon', gameFileId, 'fainted'] as const,
-  pokemonInfo: (pokeId: number) => ['pokemon', 'info', pokeId] as const,
+  // `scope` is speciesScope(run).key: empty for official games, the game and variant for ROM hacks.
+  pokemonInfo: (pokeId: number, scope: readonly unknown[] = []) => ['pokemon', 'info', pokeId, ...scope] as const,
+  pokemonInfoByName: (name: string, scope: readonly unknown[] = []) => ['pokemon', 'info', 'name', name, ...scope] as const,
   teamSynergy: (gameFileId: number) => ['pokemon', gameFileId, 'team-synergy'] as const,
   pokemonStats: (gameFileId: number, pokemonId: number) =>
     ['pokemon', gameFileId, 'stats', pokemonId] as const,

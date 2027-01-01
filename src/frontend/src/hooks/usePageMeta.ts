@@ -71,7 +71,7 @@ function removeOgImageSizes() {
 const DEFAULTS = {
   title: 'Nuzlocke Tracker - Pokémon Nuzlocke Run Tracker | Nuzlify',
   description:
-    'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, and Blaze Black 2 / Volt White 2 Redux.',
+    'Nuzlocke tracker for Pokémon. Track encounters, manage your team, scout trainers, and import save files. Official games from Red and Blue through Brilliant Diamond and Shining Pearl, plus Unbound, Heart & Soul, Emerald Kaizo, Run & Bun, Renegade Platinum, Blaze Black 2 / Volt White 2 Redux, Odyssey, Radical Red, and Sacred Gold / Storm Silver.',
   canonical: 'https://nuzlify.com/',
   ogImage: 'https://nuzlify.com/cover.png',
 };

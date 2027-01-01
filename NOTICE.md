@@ -47,3 +47,19 @@ Pokémon character names are trademarks of Nintendo.
 - The authors of Pokémon Unbound, Heart & Soul, Emerald Kaizo, Run & Bun,
   Renegade Platinum and Blaze Black 2 / Volt White 2 Redux, for publishing
   their hacks' documentation.
+- PacoScarso and the contributors to
+  [Pokémon Odyssey](https://eeveeexpo.com/odyssey/), for the encounter, boss
+  and Pokédex workbooks and the sea map its data comes from. Everyone credited
+  on the hack's page is listed in
+  [its README](src/data/rom_hacks/pokemon_odyssey/README.md#credits).
+- soupercell and the Radical Red team for
+  [Pokémon Radical Red](https://dex.radicalred.net/) and its boss and location
+  sheets, JwowSquared for the
+  [Pokédex](https://github.com/JwowSquared/Radical-Red-Pokedex) most of its data
+  comes from, and Apecio for [collecting the documents](https://apescasio.fr/apecio/docs/).
+  The cover art is a fan edit shared on Reddit. See
+  [its README](src/data/rom_hacks/pokemon_radical_red/README.md#sources).
+- Drayano, for Pokémon Sacred Gold and Storm Silver and their documentation,
+  and the authors of [Dynamic Dex](https://ddex-chi.vercel.app/) and of the
+  community trainer sheet linked in the hack's
+  [meta.json](src/data/rom_hacks/pokemon_sacred_gold_storm_silver/meta.json).

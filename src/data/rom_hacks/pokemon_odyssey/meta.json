@@ -1,0 +1,45 @@
+{
+  "game": "Pokemon Odyssey",
+  "display_name": "Odyssey",
+  "slug": "odyssey",
+  "version": "4.1.1",
+  "base_game": "Pokemon FireRed",
+  "region": "Talrega",
+  "region_name": "talrega",
+  "generation_id": 16,
+  "region_id": 17,
+  "version_id": 107,
+  "species_generation": 9,
+  "starters": ["plusle", "minun"],
+  "variants": ["complete"],
+  "default_variant": "complete",
+  "difficulties": [],
+  "level_caps": [
+    {"boss": "Captain Karin", "trainer_name": "Captain Karin", "location": "First Stratum", "battle_order": 4, "cap": 18},
+    {"boss": "Captain Rockey", "trainer_name": "Captain Rockey", "location": "Desert of Golgonda", "battle_order": 7, "cap": 30},
+    {"boss": "Captain Manuela", "trainer_name": "Captain Manuela", "location": "Third Stratum", "battle_order": 12, "cap": 40},
+    {"boss": "Captain Cassian", "trainer_name": "Captain Cassian", "location": "Fourth Stratum", "battle_order": 17, "cap": 50},
+    {"boss": "Mathilda", "trainer_name": "Mathilda", "location": "Fifth Stratum", "battle_order": 23, "cap": 60},
+    {"boss": "Kitt", "trainer_name": "Kitt", "location": "Sixth Stratum", "battle_order": 26, "cap": 65},
+    {"boss": "Captain Gutrune", "trainer_name": "Captain Gutrune", "location": "Seventh Stratum", "battle_order": 27, "cap": 70},
+    {"boss": "Progenitor", "trainer_name": "Progenitor", "location": "Abyssal Palace", "battle_order": 31, "cap": 75}
+  ],
+  "extra_species": [
+    "gorochu", "blaziken-battle-bond", "kecleon-battle-bond", "mawile-battle-bond",
+    "narmer", "deep-maiden", "dinogator", "avid-dragon", "tlachtga", "abyss-eye", "tentacle"
+  ],
+  "trainer_notes": "Boss fights only, with their Hard Mode teams. The developer hasn't published the teams of regular trainers, so routes may have fights that aren't listed here.",
+  "loader": {"trainer_stats_generation": null, "add_trainer_locations": true},
+  "sources": {
+    "encounters_and_items": "https://docs.google.com/spreadsheets/d/1-duiiF5TXQtI3E9BdyXEViYYYVel_sUstNk1lZCqHsE",
+    "pokedex": "https://docs.google.com/spreadsheets/d/1Es1clPMUhEEqZRHW0tgAmvxqSzVXiXmD",
+    "bosses_level_caps_and_sea_map": "https://docs.google.com/spreadsheets/d/1XsXn87pb3vMSFTrtQerWnfmf1SAAMRzVoeT1wQ9uwug",
+    "teambuilding_guide": "https://docs.google.com/document/d/1QTbMWi-jTVUylUtmYsV0SM8b3B8MTBOxMm6iSdBcrGk",
+    "credits": "https://eeveeexpo.com/odyssey/",
+    "downloaded": "2026-12-22"
+  },
+  "pipeline": [
+    "parsers/parse_all.py",
+    "src/backend/populate_romhack.py"
+  ]
+}

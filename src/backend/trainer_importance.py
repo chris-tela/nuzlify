@@ -339,8 +339,9 @@ def classify_importance(
     if "mina" in location_lower and "trial" in location_lower:
         return ("minas_trial", True)
 
-    # 4c. Trial Captain (Gen 7)
-    if name_lower.startswith("captain "):
+    # 4c. Trial Captain (Gen 7). Other games have captains too (Odyssey's lead guilds).
+    is_alola = not game_names or any(g.lower().endswith(("sun", "moon")) for g in game_names)
+    if is_alola and name_lower.startswith("captain "):
         return ("trial_captain", True)
 
     # 4d. Totem/Trial Pokemon (Gen 7)

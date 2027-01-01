@@ -5,6 +5,7 @@ import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
 import { OAuthLogin } from '../components/OAuthLogin';
+import { Wordmark } from '../components/Wordmark';
 import { getErrorMessage } from '../utils/errorHandler';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { safeReturnPath } from '../utils/returnTo';
@@ -170,15 +171,8 @@ export const LoginPage = () => {
 
         {/* Pokemon Logo/Title */}
         <div style={{ marginBottom: '32px' }}>
-          <h1 style={{
-            fontFamily: 'var(--font-pokemon)',
-            fontSize: '1.3rem',
-            fontWeight: '700',
-            color: 'var(--color-pokemon-primary)',
-            marginBottom: '8px',
-            lineHeight: 1.6,
-          }}>
-            Nuzlocke Tracker
+          <h1 style={{ display: 'flex', justifyContent: 'center', margin: '0 0 16px' }}>
+            <Wordmark width={240} />
           </h1>
           <p style={{
             color: 'var(--color-text-secondary)',

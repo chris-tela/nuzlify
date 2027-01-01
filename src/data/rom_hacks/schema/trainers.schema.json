@@ -95,6 +95,11 @@
             "type": "boolean",
             "description": "A boss fight the hack's docs call out. Stored as important. Fights named in meta.json level_caps are bosses without this."
           },
+          "importance": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z]+)*$",
+            "description": "Tag for the kind of fight when the hack's docs give one, e.g. sea_boss. Stored as important, in place of the tag guessed from the name. New tags need a label in IMPORTANCE_BADGES (TrainerCard.tsx)."
+          },
           "is_rematch": {
             "type": "boolean"
           },
@@ -123,6 +128,11 @@
                   "type": "integer",
                   "minimum": 1,
                   "maximum": 100
+                },
+                "level_offset": {
+                  "type": "integer",
+                  "maximum": 0,
+                  "description": "For a Pokémon that scales: its level minus the player's highest level (-2 for \"highest level - 2\"). \"level\" is then the one for a player at the level cap. The app shows the level for the player's own team."
                 },
                 "gender": {
                   "type": [

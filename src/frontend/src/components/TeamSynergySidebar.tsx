@@ -1,5 +1,6 @@
 import type { TeamSynergySummary } from '../types/pokemon';
 import type { Pokemon } from '../types/pokemon';
+import { battleRulesFor } from '../utils/romhackBattle';
 
 const ALL_TYPES = [
   'normal', 'fire', 'water', 'electric', 'grass', 'ice',
@@ -12,10 +13,8 @@ const TYPE_ABBR: Record<string, string> = {
   grass: 'GRS', ice: 'ICE', fighting: 'FGT', poison: 'PSN',
   ground: 'GND', flying: 'FLY', psychic: 'PSY', bug: 'BUG',
   rock: 'RCK', ghost: 'GHO', dragon: 'DRG', dark: 'DRK',
-  steel: 'STL', fairy: 'FRY',
+  steel: 'STL', fairy: 'FRY', aether: 'AET',
 };
-
-type TypeName = typeof ALL_TYPES[number];
 
 // Defensive type chart: CHART[attacking][defending] = multiplier
 const CHART: Record<string, Record<string, number>> = {
@@ -39,10 +38,10 @@ const CHART: Record<string, Record<string, number>> = {
   fairy:    { fire: 0.5, poison: 0.5, fighting: 2, dragon: 2, dark: 2, steel: 0.5 },
 };
 
-function getDefensiveMultiplier(attackingType: string, defenderTypes: string[]): number {
+function getDefensiveMultiplier(chart: Record<string, Record<string, number>>, attackingType: string, defenderTypes: string[]): number {
   let mult = 1;
   for (const dt of defenderTypes) {
-    const matchups = CHART[attackingType];
+    const matchups = chart[attackingType];
     if (matchups && dt in matchups) {
       mult *= matchups[dt];
     }
@@ -71,6 +70,8 @@ interface Props {
   isError: boolean;
   synergy?: TeamSynergySummary;
   partyPokemon?: Pokemon[];
+  /** For rom hacks with their own type chart. */
+  gameName?: string | null;
 }
 
 export const TeamSynergySidebar = ({
@@ -78,21 +79,23 @@ export const TeamSynergySidebar = ({
   isError,
   synergy,
   partyPokemon = [],
+  gameName,
 }: Props) => {
   const generation = synergy?.generation ?? 9;
 
-  const typesForGen = ALL_TYPES.filter((t) => {
+  const hackChart = battleRulesFor(gameName)?.type_chart;
+  const typesForGen: readonly string[] = hackChart ? Object.keys(hackChart) : ALL_TYPES.filter((t) => {
     if (t === 'dark' || t === 'steel') return generation >= 2;
     if (t === 'fairy') return generation >= 6;
     return true;
   });
 
-  const grid: { type: TypeName; mults: number[]; score: number }[] = [];
+  const grid: { type: string; mults: number[]; score: number }[] = [];
 
   for (const atkType of typesForGen) {
     const mults = partyPokemon.map((p) => {
       const types = (p.types || []).map((t: string) => t.toLowerCase());
-      return getDefensiveMultiplier(atkType, types);
+      return getDefensiveMultiplier(hackChart ?? CHART, atkType, types);
     });
     const score = mults.reduce((acc, m) => {
       if (m > 1) return acc + 1;
@@ -174,7 +177,7 @@ export const TeamSynergySidebar = ({
                         flexShrink: 0,
                       }}
                     >
-                      {TYPE_ABBR[row.type]}
+                      {TYPE_ABBR[row.type] ?? row.type.slice(0, 3).toUpperCase()}
                     </span>
                     <span style={{ fontSize: '0.72rem', color: 'var(--color-text-secondary)' }}>
                       {weakCount} of {partyPokemon.length} take super-effective damage
@@ -208,7 +211,7 @@ export const TeamSynergySidebar = ({
                           display: 'inline-block',
                         }}
                       >
-                        {TYPE_ABBR[row.type]}
+                        {TYPE_ABBR[row.type] ?? row.type.slice(0, 3).toUpperCase()}
                       </span>
                     </td>
                     {row.mults.map((m, i) => {

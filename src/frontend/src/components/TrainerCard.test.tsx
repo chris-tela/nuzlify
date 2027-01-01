@@ -115,3 +115,11 @@ test('details list a filter only when it applies', async () => {
   expect(screen.queryByText('Starter Filter')).toBeNull();
   await waitFor(() => expect(getAbilityDescriptions).toHaveBeenCalled());
 });
+
+test("a hack's base stats are not dumped as raw data", () => {
+  const base_stats = { hp: 150, attack: 85, defense: 60, special_attack: 85, special_defense: 60, speed: 45 };
+  renderCard({ trainer: { ...trainer, pokemon: [{ ...trainer.pokemon[0], base_stats }] } });
+  fireEvent.click(screen.getByText('Brock'));
+  expect(screen.getAllByText('Geodude').length).toBeGreaterThan(0);
+  expect(screen.queryByText('Other Stored Data')).toBeNull();
+});

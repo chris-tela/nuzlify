@@ -844,6 +844,7 @@ export const TeamPage = () => {
             isError={isErrorSynergy}
             synergy={teamSynergy}
             partyPokemon={partyPokemon}
+            gameName={currentGameFile?.game_name}
           />
         </div>
       </div>
@@ -1084,6 +1085,7 @@ export const TeamPage = () => {
                     value={heldItem}
                     onChange={(slug) => setHeldItem(slug)}
                     placeholder="Search item..."
+                    gameName={currentGameFile?.game_name}
                   />
                 </div>
               </div>
@@ -1117,6 +1119,7 @@ export const TeamPage = () => {
                         setMoves(updated);
                       }}
                       generation={currentGameFile?.game_name ? getGeneration(currentGameFile.game_name) : 5}
+                      gameName={currentGameFile?.game_name}
                       placeholder={`Move ${i + 1}`}
                       excludeNames={moves.filter((m, idx) => idx !== i && m)}
                     />

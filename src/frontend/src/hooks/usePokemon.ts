@@ -18,6 +18,8 @@ import {
   getOwnedFamilyMap,
 } from '../services/pokemonService';
 import { queryKeys } from './queryKeys';
+import { useOpenRun } from '../contexts/GameFileContext';
+import { speciesScope } from '../utils/speciesScope';
 import { refreshPokemonLists, showCatch } from './pokemonLists';
 import type { PokemonCreate, PokemonUpdate } from '../services/pokemonService';
 import type { Pokemon, BasePokemon } from '../types';
@@ -94,25 +96,30 @@ export const useOwnedFamilyMap = (gameFileId: number | null) => {
 };
 
 export const usePokemonInfo = (pokeId: number | null) => {
+  const { query: gameQuery, key } = speciesScope(useOpenRun());
   return useQuery({
-    queryKey: pokeId ? queryKeys.pokemonInfo(pokeId) : ['pokemon', 'info', 'disabled'],
-    queryFn: () => getPokemonInfo(pokeId!),
+    queryKey: pokeId ? queryKeys.pokemonInfo(pokeId, key) : ['pokemon', 'info', 'disabled'],
+    queryFn: () => getPokemonInfo(pokeId!, gameQuery),
     enabled: !!pokeId,
   });
 };
 
-export const usePokemonInfoByName = (pokemonName: string | null) => {
+/** `official` ignores the open run, for pages about another game (the guides). */
+export const usePokemonInfoByName = (pokemonName: string | null, { official = false } = {}) => {
+  const run = useOpenRun();
+  const { query: gameQuery, key } = speciesScope(official ? null : run);
   return useQuery({
-    queryKey: pokemonName ? ['pokemon', 'info', 'name', pokemonName] : ['pokemon', 'info', 'name', 'disabled'],
-    queryFn: () => getPokemonInfoByName(pokemonName!),
+    queryKey: pokemonName ? queryKeys.pokemonInfoByName(pokemonName, key) : ['pokemon', 'info', 'name', 'disabled'],
+    queryFn: () => getPokemonInfoByName(pokemonName!, gameQuery),
     enabled: !!pokemonName,
   });
 };
 
 export const useSearchPokemon = (query: string | null, limit: number = 10) => {
+  const { query: gameQuery, key } = speciesScope(useOpenRun());
   return useQuery({
-    queryKey: query ? ['pokemon', 'search', query, limit] : ['pokemon', 'search', 'disabled'],
-    queryFn: () => searchPokemon(query!, limit),
+    queryKey: query ? ['pokemon', 'search', query, limit, ...key] : ['pokemon', 'search', 'disabled'],
+    queryFn: () => searchPokemon(query!, limit, gameQuery),
     enabled: !!query && query.length >= 1,
     staleTime: 30000, // Cache for 30 seconds
   });

@@ -20,7 +20,7 @@ import type { PersistedClient, Persister } from '@tanstack/react-query-persist-c
 
 // Bump when the persisted cache shape changes; also fed to PersistQueryClient's
 // `buster` so old caches are discarded on deploy.
-export const APP_CACHE_VERSION = 'v3';
+export const APP_CACHE_VERSION = 'v5';
 
 const IDB_KEY = 'nuzlocke-rq-cache';
 

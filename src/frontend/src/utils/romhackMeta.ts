@@ -15,6 +15,8 @@ export interface RomhackLevelCap {
   location: string;
   battle_order: number;
   cap: number;
+  /** The cap in the difficulties where it isn't `cap`. */
+  cap_by_difficulty?: Record<string, number>;
 }
 
 export interface RomhackMeta {
@@ -25,8 +27,12 @@ export interface RomhackMeta {
   display_names?: Record<string, string>;
   species_generation?: number;
   starters?: string[];
+  /** A trainer's starter_filter -> the starters it covers. */
+  starter_groups?: Record<string, string[]>;
+  difficulties?: unknown[];
   level_caps?: Array<[string, number] | RomhackLevelCap>;
   cover_art?: string | Record<string, string>;
+  trainer_notes?: string;
 }
 
 interface RomhackEntry {
@@ -36,10 +42,15 @@ interface RomhackEntry {
   displayName?: string;
   speciesGeneration?: number;
   starters: string[];
+  starterGroups: Record<string, string[]>;
+  /** Difficulty modes, the default first. */
+  difficulties: string[];
   /** Level caps in the object form (the [label, cap] pairs carry no fight to attach to). */
   levelCaps: RomhackLevelCap[];
   /** File name under /images/games/, or undefined for the placeholder. */
   coverArt?: string;
+  /** What the trainer data leaves out, shown on the Trainers page. */
+  trainerNotes?: string;
 }
 
 function slugsOf(meta: RomhackMeta): string[] {
@@ -61,10 +72,13 @@ export function buildRomhackRegistry(files: Record<string, RomhackMeta>): Map<st
         displayName: meta.display_names?.[slug] ?? meta.display_name,
         speciesGeneration: meta.species_generation,
         starters: meta.starters ?? [],
+        starterGroups: meta.starter_groups ?? {},
+        difficulties: (meta.difficulties ?? []).filter((d): d is string => typeof d === 'string'),
         levelCaps: (meta.level_caps ?? []).filter(
           (c): c is RomhackLevelCap => !Array.isArray(c) && typeof c === 'object',
         ),
         coverArt,
+        trainerNotes: meta.trainer_notes,
       });
     }
   }
@@ -83,9 +97,26 @@ export function romhackFor(gameName: string | null | undefined): RomhackEntry | 
   return ROMHACKS.get(gameName.trim().toLowerCase());
 }
 
-/** Trainer difficulty tiers, in the backend's spelling, for hacks that have them. */
-export const DIFFICULTY_TIERS: Record<string, string[]> = {
+/**
+ * Tiers of the older hacks, whose meta.json lists them in another order or spelling
+ * than the trainer rows. The first is the default.
+ */
+const DIFFICULTY_TIERS: Record<string, string[]> = {
   'unbound': ['Difficult', 'Expert', 'Insane'],
   'blaze-black-2-redux': ['challenge', 'normal', 'easy'],
   'volt-white-2-redux': ['challenge', 'normal', 'easy'],
 };
+
+/** The difficulty modes to offer for a game, the default first, or null when it has none. */
+export function difficultiesFor(gameName: string | null | undefined): string[] | null {
+  const tiers = DIFFICULTY_TIERS[gameName ?? ''] ?? romhackFor(gameName)?.difficulties ?? [];
+  return tiers.length > 0 ? tiers : null;
+}
+
+/** Whether a fight that depends on the starter (its starter_filter) is the one this starter gets. */
+export function isStarterFight(gameNames: string[], filter: string | null, starter: string | undefined): boolean {
+  if (!filter || !starter) return false;
+  const chosen = starter.toLowerCase();
+  if (filter.toLowerCase() === chosen) return true;
+  return gameNames.some((game) => romhackFor(game)?.starterGroups[filter]?.includes(chosen));
+}

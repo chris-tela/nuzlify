@@ -4,6 +4,7 @@ Handles pokemon CRUD operations, evolution, and status management.
 """
 import copy
 from datetime import datetime
+from types import SimpleNamespace
 from fastapi import APIRouter, HTTPException, Depends, status, Query, Header, Response
 from sqlalchemy.orm import Session
 from ..utils import verify_game_file
@@ -15,11 +16,13 @@ from ..schemas import PokemonResponse, PokemonCreate, PokemonUpdate, TeamSynergy
 from ...calc import calculate_all_iv_ranges, calculate_evs_from_stats, calculate_stat_exp_from_stats, calculate_stat_spread, stats_out_of_reach
 from ...team_synergy import summarize_team_coverage
 from ...romhack_meta import starters as romhack_starters
+from ...romhack_battle import types_for
 from ...romhack_species import (
     overlay_base_stats,
     overlay_row,
     patched_pokemon,
     resolve_abilities,
+    resolve_evolutions,
     resolve_types as resolve_hack_types,
     species_generation_for,
     variant_for,
@@ -103,7 +106,12 @@ def get_team_synergy(
             detail="Type data not available."
         )
 
-    return summarize_team_coverage(team, species_generation_for(game_file.game_name, version.generation_id), types_data)
+    return summarize_team_coverage(
+        team,
+        species_generation_for(game_file.game_name, version.generation_id),
+        types_for(game_file.game_name, types_data),
+    )
+
 @router.get("/game-files/{game_file_id}/pokemon/storage")
 def get_stored_pokemon(game_file_id: int,
     user: models.User = Depends(get_current_user),
@@ -197,8 +205,7 @@ def add_pokemon(game_file_id: int, pokemon: PokemonCreate, db: Session):
         gender = pokemon.gender,
         status = pokemon.status,
         caught_on = pokemon.caught_on,
-        # Copy: pokemon_data is a shared cached row.
-        evolution_data = copy.deepcopy(pokemon_data.evolution_data)
+        evolution_data = resolve_evolutions(pokemon_data, *_hack_run(game_file_id, db))
         )
 
     db.add(pokemon_to_db)
@@ -391,6 +398,12 @@ def _owned_list_response(
     ]
 
 
+def _hack_run(game_file_id: int, db: Session) -> tuple[str | None, str | None]:
+    """The run's game and hack variant, which decide a species' abilities and evolutions."""
+    game_file = db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first()
+    return (game_file.game_name, variant_for(game_file)) if game_file else (None, None)
+
+
 def _owned_with_overlay_types(
     owned: models.OwnedPokemon, game_file, variant, generation: int, base
 ) -> PokemonResponse:
@@ -399,11 +412,31 @@ def _owned_with_overlay_types(
     if not base:
         return resp
     types = resolve_hack_types(base, game_file.game_name, variant, generation)
-    return resp.model_copy(update={"types": types})
+    return resp.model_copy(update={
+        "types": types,
+        "base_stats": overlay_base_stats(base, game_file.game_name, variant),
+    })
+
+
+def _species_context(db: Session, game: str | None, variant: str | None, game_file_id: int | None):
+    """Whose species data a lookup wants, or None for the official data.
+
+    `game` (with `variant`) is answered from memory. `game_file_id` costs a query to find the
+    run's game; it stays for app versions that still send it.
+    """
+    if game:
+        if reference_data(db).version_by_name(game) is None:
+            return None
+        return SimpleNamespace(game_name=game, romhack_variant=variant)
+    if game_file_id:
+        return db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first()
+    return None
 
 
 def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None = None) -> dict:
     types = list(pokemon.types or [])
+    past_types = pokemon.past_types
+    evolution_data = pokemon.evolution_data
     abilities = list(pokemon.abilities or [])
     stats = {
         "base_hp": pokemon.base_hp,
@@ -416,7 +449,10 @@ def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None
     if game_file is not None and db is not None:
         gen = _mechanics_generation(game_file, db)
         types = resolve_hack_types(pokemon, game_file.game_name, variant_for(game_file), gen)
+        # Already resolved for this run; the app would apply them again over the hack's types.
+        past_types = None
         abilities = resolve_abilities(pokemon, game_file.game_name, variant_for(game_file))
+        evolution_data = resolve_evolutions(pokemon, game_file.game_name, variant_for(game_file))
         overlay_stats = overlay_base_stats(pokemon, game_file.game_name, variant_for(game_file))
         if overlay_stats:
             stats = {
@@ -432,11 +468,11 @@ def _info_payload(pokemon: models.AllPokemon, game_file=None, db: Session | None
         "poke_id": pokemon.poke_id,
         "name": pokemon.name,
         "types": types,
-        "past_types": pokemon.past_types,
+        "past_types": past_types,
         "abilities": abilities,
         "weight": pokemon.weight,
         **stats,
-        "evolution_data": pokemon.evolution_data,
+        "evolution_data": evolution_data,
         "created_at": pokemon.created_at.isoformat() if pokemon.created_at is not None else datetime.now().isoformat(),
     }
 
@@ -449,14 +485,15 @@ def evolve(current_pokemon: models.OwnedPokemon, evolved_pokemon: models.AllPoke
     current_pokemon.name = evolved_pokemon.name
     current_pokemon.poke_id = evolved_pokemon.poke_id
     current_pokemon.types = _resolve_types_for_generation(evolved_pokemon, current_pokemon.game_file_id, db)
-    # Copy: evolved_pokemon is a shared cached row.
-    current_pokemon.evolution_data = copy.deepcopy(evolved_pokemon.evolution_data)
+    run = _hack_run(current_pokemon.game_file_id, db)
+    abilities = resolve_abilities(evolved_pokemon, *run)
+    current_pokemon.evolution_data = resolve_evolutions(evolved_pokemon, *run)
     
     # Handle ability: keep if it exists in evolved form's abilities, otherwise clear it
-    if current_pokemon.ability and evolved_pokemon.abilities: # type: ignore
-        if current_pokemon.ability not in evolved_pokemon.abilities:
+    if current_pokemon.ability and abilities: # type: ignore
+        if current_pokemon.ability not in abilities:
             current_pokemon.ability = None  # type: ignore
-    elif not evolved_pokemon.abilities or len(evolved_pokemon.abilities) == 0: # type: ignore
+    elif not abilities:
         # If evolved form has no abilities, clear it
         current_pokemon.ability = None  # type: ignore
 
@@ -501,6 +538,8 @@ def search_pokemon(
     query: str,
     limit: int = 10,
     game_file_id: int | None = Query(None),
+    game: str | None = Query(None),
+    variant: str | None = Query(None),
     db: Session = Depends(get_db)
 ):
     """Search Pokemon by partial name match. Returns list of Pokemon matching the query."""
@@ -512,7 +551,7 @@ def search_pokemon(
         limit = 10
     
     pokemon_list = search_pokemon_by_forms(db, query, limit)
-    game_file = db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first() if game_file_id else None
+    game_file = _species_context(db, game, variant, game_file_id)
     return [_info_payload(pokemon, game_file, db) for pokemon in pokemon_list]
 
 
@@ -520,6 +559,8 @@ def search_pokemon(
 def get_pokemon_info_by_name(
     pokemon_name: str,
     game_file_id: int | None = Query(None),
+    game: str | None = Query(None),
+    variant: str | None = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get base pokemon information by name."""
@@ -530,7 +571,7 @@ def get_pokemon_info_by_name(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=f"Pokemon with name '{pokemon_name}' not found in database!"
         )
-    game_file = db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first() if game_file_id else None
+    game_file = _species_context(db, game, variant, game_file_id)
     return _info_payload(pokemon, game_file, db)
 
 @router.get("/game-files/{game_file_id}/owned-evolution-families")
@@ -564,6 +605,8 @@ def get_owned_evolution_families(
 def get_pokemon_info(
     poke_id: int,
     game_file_id: int | None = Query(None),
+    game: str | None = Query(None),
+    variant: str | None = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get base pokemon information by poke_id."""
@@ -574,7 +617,7 @@ def get_pokemon_info(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=f"Pokemon with poke_id {poke_id} not found in database!"
         )
-    game_file = db.query(models.GameFiles).filter(models.GameFiles.id == game_file_id).first() if game_file_id else None
+    game_file = _species_context(db, game, variant, game_file_id)
     return _info_payload(pokemon, game_file, db)
 
 

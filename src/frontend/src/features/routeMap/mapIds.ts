@@ -34,6 +34,7 @@ const VERSION_TO_MAP: Record<string, string> = {
   'volt-white-2-redux': 'bb2-vw2-redux',
   unbound: 'unbound',
   'run-and-bun': 'run-and-bun',
+  odyssey: 'odyssey',
 };
 
 /** The route map file for a game version, or null when the game has no map. */

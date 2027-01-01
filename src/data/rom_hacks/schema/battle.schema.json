@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nuzlify.com/schema/romhack/battle.schema.json",
+  "title": "Rom hack battle rules (battle.json)",
+  "description": "Optional and public; lives next to meta.json. Only for hacks that change the type chart, moves or abilities. The damage calculator and move details (src/frontend/src/utils/romhackBattle.ts) and team synergy (src/backend/romhack_battle.py) read it. Move and ability keys are kebab-case names.",
+  "type": "object",
+  "required": ["replaces_type", "type_chart", "moves", "abilities"],
+  "additionalProperties": false,
+  "properties": {
+    "note": {"type": "string"},
+    "doubles": {
+      "type": "boolean",
+      "description": "Every battle is a double battle, so spread moves and screens are weaker."
+    },
+    "replaces_type": {
+      "type": "object",
+      "additionalProperties": {"type": "string"},
+      "description": "Official type -> the hack's type in its place, e.g. {\"fairy\": \"aether\"}. Use {} for none."
+    },
+    "type_chart": {
+      "type": "object",
+      "description": "Every type the hack has -> defending type -> multiplier. Leave out neutral matchups.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {"enum": [0, 0.5, 2]}
+      }
+    },
+    "moves": {
+      "type": "object",
+      "description": "Moves the hack adds or changes.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "type", "category", "power", "accuracy", "pp", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"type": "string"},
+          "category": {"enum": ["physical", "special", "status"]},
+          "power": {
+            "type": ["integer", "null"],
+            "description": "Null for status moves, and when the hack's docs give no number."
+          },
+          "accuracy": {"type": ["integer", "null"]},
+          "pp": {"type": ["integer", "null"]},
+          "effect": {"type": "string"},
+          "hits": {
+            "type": "array", "items": {"type": "integer"}, "minItems": 2, "maxItems": 2,
+            "description": "Fewest and most hits of a multi-hit move."
+          },
+          "spread": {"type": "boolean", "description": "Hits both opponents."},
+          "priority": {"type": "integer"},
+          "drain": {"type": "boolean"},
+          "doubles_on_status": {"type": "boolean", "description": "Double power against a target with a status condition."},
+          "calc_as": {"type": "string", "description": "Official move whose damage formula it uses, e.g. \"Night Shade\"."},
+          "extends": {
+            "type": "string",
+            "description": "Official move this one is a change of. What isn't given here (drain, recoil, number of hits, always a critical hit, ...) stays as in that move."
+          },
+          "flags": {
+            "type": "object",
+            "additionalProperties": {"type": "boolean"},
+            "description": "Move flags the hack sets or clears, by their @smogon/calc names: contact, punch, bite, slicing, sound, pulse, bullet, wind."
+          },
+          "speed_power": {
+            "type": "array", "items": {"type": "integer"}, "minItems": 1,
+            "description": "Power when the user's Speed is less than 2x the target's, at least 2x, at least 3x, and so on."
+          }
+        }
+      }
+    },
+    "abilities": {
+      "type": "object",
+      "description": "Abilities the hack adds or changes.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "effect": {"type": "string"},
+          "boost": {
+            "type": "object",
+            "required": ["types", "multiplier"],
+            "properties": {
+              "types": {"type": "array", "items": {"type": "string"}},
+              "multiplier": {"type": "number"}
+            }
+          },
+          "converts": {
+            "type": "object",
+            "required": ["from", "to", "multiplier"],
+            "properties": {
+              "from": {"type": "string"},
+              "to": {"type": "string"},
+              "multiplier": {"type": "number"}
+            }
+          },
+          "calc_as": {"type": "string", "description": "Official ability it works like in the damage calculator, e.g. \"Multiscale\"."},
+          "power": {"$ref": "#/$defs/modifier", "description": "Multiplies the damage this Pokémon deals with the moves that match."},
+          "takes": {"$ref": "#/$defs/modifier", "description": "Multiplies the damage this Pokémon takes from the moves that match."},
+          "immune_to": {"type": "array", "items": {"type": "string"}, "description": "Move types that don't affect it."}
+        }
+      }
+    },
+    "items": {
+      "type": "object",
+      "description": "Held items the app's list lacks, or that the hack changes.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "effect": {"type": "string"}
+        }
+      }
+    },
+    "megas": {
+      "type": "array",
+      "description": "Forms a held item gives in battle, when the hack adds Mega Evolutions or changes their stats.",
+      "items": {
+        "type": "object",
+        "required": ["item", "species", "form", "types", "ability", "base_stats"],
+        "additionalProperties": false,
+        "properties": {
+          "item": {"type": "string", "description": "Item slug, e.g. \"venusaurite\"."},
+          "species": {"type": "string", "description": "Slug of the Pokémon that holds it."},
+          "form": {"type": "string", "description": "Slug of the form it turns into."},
+          "types": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 2},
+          "ability": {"type": "string"},
+          "base_stats": {
+            "type": "object",
+            "required": ["hp", "attack", "defense", "special_attack", "special_defense", "speed"],
+            "additionalProperties": {"type": "integer"}
+          }
+        }
+      }
+    },
+    "fight_effects": {
+      "type": "array",
+      "description": "Rules of single fights (\"Permanent sandstorm\"), shown on the trainer's card.",
+      "items": {
+        "type": "object",
+        "required": ["battle_order", "effect"],
+        "additionalProperties": false,
+        "properties": {
+          "battle_order": {"type": "integer", "minimum": 0, "description": "battle_order of the fight in trainers.json."},
+          "difficulty": {"type": "string", "description": "Only in this difficulty."},
+          "effect": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "modifier": {
+      "type": "object",
+      "required": ["multiplier"],
+      "additionalProperties": false,
+      "description": "A multiplier and the moves it is for: those that meet every condition given.",
+      "properties": {
+        "multiplier": {"type": "number"},
+        "types": {"type": "array", "items": {"type": "string"}},
+        "category": {"enum": ["physical", "special"]},
+        "super_effective": {"type": "boolean"},
+        "flag": {"type": "string", "description": "A move flag, as in a move's flags."},
+        "moves": {"type": "array", "items": {"type": "string"}, "description": "Move slugs."}
+      }
+    }
+  }
+}

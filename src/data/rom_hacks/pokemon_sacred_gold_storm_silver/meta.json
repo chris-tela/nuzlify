@@ -1,0 +1,30 @@
+{
+  "game": "Pokemon Sacred Gold / Storm Silver",
+  "slugs": ["sacred-gold", "storm-silver"],
+  "cover_art": {
+    "sacred-gold": "sacred-gold.webp",
+    "storm-silver": "storm-silver.webp"
+  },
+  "version": "1.05",
+  "base_game": "Pokemon HeartGold / SoulSilver",
+  "region": "Johto & Kanto",
+  "region_name": "johto",
+  "species_generation": 4,
+  "starters": ["chikorita", "cyndaquil", "totodile"],
+  "variants": ["complete", "classic"],
+  "default_variant": "complete",
+  "difficulties": [],
+  "trainer_notes": "Trainer documentation is limited to important fights only in this game.",
+  "loader": {"default_nature": "Hardy", "trainer_stats_generation": 4, "add_trainer_locations": true},
+  "sources": {
+    "species_moves_and_encounters": "https://ddex-chi.vercel.app/data/overrides/sacredgoldstormsilver.js",
+    "encounters_pdf": "https://drive.google.com/file/d/1rC5eabzUupVCeHACo8L0f9dWSO_x8Js2/view",
+    "trainers": "https://docs.google.com/spreadsheets/d/18MIFbAkrqFfUrXruB_J2IBhQ_1Aj_cGwZ1mPlzSYcxg",
+    "special_events": "https://www.emulatorhacks.com/2021/08/sacred-gold-and-storm-silver-special-events-legendaries.html",
+    "downloaded": "2026-12-30"
+  },
+  "pipeline": [
+    "parsers/parse_all.py",
+    "src/backend/populate_romhack.py"
+  ]
+}

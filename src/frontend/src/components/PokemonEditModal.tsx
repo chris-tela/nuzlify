@@ -168,7 +168,7 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
               </Field>
               )}
               <Field title="Held Item">
-                <ItemSearchInput value={heldItem} onChange={setHeldItem} placeholder="Search item..." />
+                <ItemSearchInput value={heldItem} onChange={setHeldItem} placeholder="Search item..." gameName={gameName} />
               </Field>
             </div>
 
@@ -181,6 +181,7 @@ export const PokemonEditModal = ({ pokemon, gameFileId, gameName, onClose }: Pok
                     value={moves[i] ?? ''}
                     onChange={(slug) => setMoves(prev => prev.map((m, idx) => (idx === i ? slug : m)))}
                     generation={generation}
+                    gameName={gameName}
                     placeholder={`Move ${i + 1}`}
                     excludeNames={moves.filter((m, idx) => idx !== i && m)}
                   />

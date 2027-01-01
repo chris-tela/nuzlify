@@ -16,6 +16,8 @@ import { getErrorStatus } from '../utils/errorHandler';
 import type { PokemonCreate } from '../services/pokemonService';
 import type { Pokemon, BasePokemon } from '../types';
 import { useVersion } from './useVersions';
+import { useOpenRun } from '../contexts/GameFileContext';
+import { speciesScope } from '../utils/speciesScope';
 import { runOfflineCapable } from '../offline/offlineCapable';
 import { enqueue } from '../offline/db';
 import { nextTempId } from '../offline/idMap';
@@ -168,6 +170,7 @@ export const useAddRouteProgress = (gameFileId: number | null) => {
 
 export const useAddPokemonFromRoute = (gameFileId: number | null) => {
   const queryClient = useQueryClient();
+  const species = speciesScope(useOpenRun());
 
   return useMutation({
     // pokemonName is UI-only: it lets the offline optimistic card render a
@@ -192,7 +195,7 @@ export const useAddPokemonFromRoute = (gameFileId: number | null) => {
           // id. Types come from the pokédex-by-name cache when it's warm.
           const displayName = (pokemonName ?? '').toLowerCase();
           const info = displayName
-            ? queryClient.getQueryData<BasePokemon>(['pokemon', 'info', 'name', displayName])
+            ? queryClient.getQueryData<BasePokemon>(queryKeys.pokemonInfoByName(displayName, species.key))
             : undefined;
           const optimistic = {
             id: tempId,

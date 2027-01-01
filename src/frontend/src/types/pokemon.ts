@@ -23,6 +23,8 @@ export interface Pokemon {
   held_item?: string | null;
   past_types?: { generation: string | number; past_types: string[] } | null;
   created_at?: string | null;
+  /** The rom hack's base stats, when they aren't the official ones. */
+  base_stats?: Record<string, number> | null;
 }
 
 export interface EvolutionData {

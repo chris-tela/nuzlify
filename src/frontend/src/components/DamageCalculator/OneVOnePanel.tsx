@@ -7,7 +7,7 @@ import { FieldSettingsModal, getActiveFieldTags } from './FieldSettingsModal';
 import { StatStagesModal, getActiveBoostTags } from './StatStagesModal';
 import { PencilIcon } from '../PencilIcon';
 import { PokemonTypeBadge } from '../PokemonTypeBadge';
-import { resolvePokemonSpriteUrl, resolveItemSpriteUrl } from '../../utils/spriteResolvers';
+import { hideMissingSprite, resolvePokemonSpriteUrl, resolveItemSpriteUrl, hideBrokenImage } from '../../utils/spriteResolvers';
 import { getTrainerMoveDetails, getAbilityDescriptions, getItemDescriptions } from '../../services/trainerService';
 import type { Pokemon } from '../../types/pokemon';
 import type { TrainerPokemon, TrainerPokemonStats, TrainerMoveDetail } from '../../types/trainer';
@@ -153,12 +153,12 @@ export function OneVOnePanel({
   const [megaEvolve, setMegaEvolve] = useState(false);
   const [oppMegaEvolve, setOppMegaEvolve] = useState(false);
   const userMegaForm = useMemo(
-    () => getMegaForm(userPokemon?.name ?? '', userPokemon?.held_item, gen),
-    [userPokemon?.name, userPokemon?.held_item, gen],
+    () => getMegaForm(userPokemon?.name ?? '', userPokemon?.held_item, gen, gameName),
+    [userPokemon?.name, userPokemon?.held_item, gen, gameName],
   );
   const oppMegaForm = useMemo(
-    () => getMegaForm(trainerPokemon?.name ?? '', trainerPokemon?.item, gen),
-    [trainerPokemon?.name, trainerPokemon?.item, gen],
+    () => getMegaForm(trainerPokemon?.name ?? '', trainerPokemon?.item, gen, gameName),
+    [trainerPokemon?.name, trainerPokemon?.item, gen, gameName],
   );
   if (useKeyChange(userPokemon?.id)) setMegaEvolve(false);
   if (useKeyChange(trainerPokemon?.name)) setOppMegaEvolve(false);
@@ -212,7 +212,7 @@ export function OneVOnePanel({
     if (missing.length === 0) return;
 
     let cancelled = false;
-    getTrainerMoveDetails(missing).then(details => {
+    getTrainerMoveDetails(missing, gameName).then(details => {
       if (cancelled) return;
       setMoveDetailsByName(prev => {
         const next = { ...prev };
@@ -221,7 +221,7 @@ export function OneVOnePanel({
       });
     }).catch(() => {});
     return () => { cancelled = true; };
-  }, [allMoveNames.join(',')]);
+  }, [allMoveNames.join(','), gameName]);
 
   // Rom hacks list mega abilities as "base → mega"; show whichever is active
   const oppAbility = resolveTrainerAbility(trainerPokemon?.ability, oppMegaEvolve && !!oppMegaForm);
@@ -239,7 +239,7 @@ export function OneVOnePanel({
     if (missing.length === 0) return;
 
     let cancelled = false;
-    getAbilityDescriptions(missing).then(results => {
+    getAbilityDescriptions(missing, gameName).then(results => {
       if (cancelled) return;
       setAbilityDescs(prev => {
         const next = { ...prev };
@@ -248,7 +248,7 @@ export function OneVOnePanel({
       });
     }).catch(() => {});
     return () => { cancelled = true; };
-  }, [abilityNames.join(',')]);
+  }, [abilityNames.join(','), gameName]);
 
   const itemNames = useMemo(() => {
     const names: string[] = [];
@@ -263,7 +263,7 @@ export function OneVOnePanel({
     if (missing.length === 0) return;
 
     let cancelled = false;
-    getItemDescriptions(missing).then(results => {
+    getItemDescriptions(missing, gameName).then(results => {
       if (cancelled) return;
       setItemDescs(prev => {
         const next = { ...prev };
@@ -281,9 +281,11 @@ export function OneVOnePanel({
       const attacker = ownedToSmogon(effectiveUserPokemon, gen, true, undefined, megaEvolve ? userMegaForm : null, {
         isDynamaxed: showDynamax && userDynamaxed ? true : undefined,
         teraType: showTera && userTeraType ? userTeraType : undefined,
+        gameName,
       });
       const defender = trainerToSmogon(trainerPokemon, gen, {
         isDynamaxed: showDynamax && oppDynamaxed ? true : undefined,
+        gameName,
       }, oppMegaEvolve ? oppMegaForm : null);
 
       const userStats = smogonStatsToDisplay(attacker.stats);
@@ -329,7 +331,7 @@ export function OneVOnePanel({
     } catch {
       return null;
     }
-  }, [userPokemon, trainerPokemon, effectiveUserPokemon, gen, userCurrentHP, oppCurrentHP, isCrit, field, attackerBoosts, defenderBoosts, attackerStatus, defenderStatus, workingMoves, megaEvolve, userMegaForm, oppMegaEvolve, oppMegaForm, useUserZMove, useOppZMove, userDynamaxed, oppDynamaxed, userTeraType, showUserZMove, showOppZMove, showDynamax, showTera]);
+  }, [userPokemon, trainerPokemon, effectiveUserPokemon, gen, gameName, userCurrentHP, oppCurrentHP, isCrit, field, attackerBoosts, defenderBoosts, attackerStatus, defenderStatus, workingMoves, megaEvolve, userMegaForm, oppMegaEvolve, oppMegaForm, useUserZMove, useOppZMove, userDynamaxed, oppDynamaxed, userTeraType, showUserZMove, showOppZMove, showDynamax, showTera]);
 
   // Reset HP to max when pokemon change
   if (useKeyChange(JSON.stringify([userPokemon?.id, userPokemon?.name, computed?.userStats?.hp]), { onMount: true })) {
@@ -558,6 +560,7 @@ export function OneVOnePanel({
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
           {spriteUrl ? (
             <img
+              {...hideMissingSprite}
               src={spriteUrl}
               alt={name}
               style={{
@@ -762,7 +765,7 @@ export function OneVOnePanel({
               >
                 <span style={{ fontSize: '0.7rem', fontWeight: 700, color: textSecondary }}>Item </span>
                 {itemSprite && (
-                  <img src={itemSprite} alt="" width={14} height={14} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
+                  <img src={itemSprite} alt="" onError={hideBrokenImage} width={14} height={14} style={{ imageRendering: 'pixelated', flexShrink: 0 }} />
                 )}
                 <span style={{
                   cursor: itemDesc ? 'help' : 'default',
@@ -790,7 +793,7 @@ export function OneVOnePanel({
                     pointerEvents: 'none',
                   }}>
                     {itemSprite && (
-                      <img src={itemSprite} alt="" width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
+                      <img src={itemSprite} alt="" onError={hideBrokenImage} width={24} height={24} style={{ imageRendering: 'pixelated', display: 'block', marginBottom: 4 }} />
                     )}
                     {itemDesc}
                   </div>
@@ -1114,7 +1117,7 @@ export function OneVOnePanel({
 
   const modals = (
     <>
-      <MovePickerModal open={pickerOpen} onClose={() => setPickerOpen(false)} onPick={handleAddMove} generation={gen} excludeNames={workingMoves} />
+      <MovePickerModal open={pickerOpen} onClose={() => setPickerOpen(false)} onPick={handleAddMove} generation={gen} gameName={gameName} excludeNames={workingMoves} />
       <FieldSettingsModal open={fieldModalOpen} onClose={() => setFieldModalOpen(false)} field={field} onApply={setField} gen={gen} />
       <StatStagesModal open={stagesModalOpen} onClose={() => setStagesModalOpen(false)} attackerBoosts={attackerBoosts} defenderBoosts={defenderBoosts} onApply={(a, d) => { setAttackerBoosts(a); setDefenderBoosts(d); }} />
     </>

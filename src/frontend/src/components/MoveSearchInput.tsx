@@ -9,6 +9,8 @@ interface MoveSearchInputProps {
   value: string;
   onChange: (slug: string) => void;
   generation: number;
+  /** Adds a rom hack's own moves to the results. */
+  gameName?: string | null;
   placeholder?: string;
   excludeNames?: string[];
 }
@@ -21,6 +23,7 @@ export function MoveSearchInput({
   value,
   onChange,
   generation,
+  gameName,
   placeholder = 'Search move...',
   excludeNames = [],
 }: MoveSearchInputProps) {
@@ -40,10 +43,10 @@ export function MoveSearchInput({
   }, [q]);
 
   const { results, loading } = useAsyncSearch(
-    `${generation}\x1f${excludeSig}\x1f${debouncedQ}`,
+    `${generation}\x1f${gameName ?? ''}\x1f${excludeSig}\x1f${debouncedQ}`,
     focused,
     async () => {
-      const rows = await searchTrainerMoves(debouncedQ, generation);
+      const rows = await searchTrainerMoves(debouncedQ, generation, undefined, gameName);
       const ex = new Set(excludeSig.split('\x1e').map(n => n.trim().toLowerCase()).filter(Boolean));
       return rows.filter(r => !ex.has(r.name.toLowerCase()));
     },

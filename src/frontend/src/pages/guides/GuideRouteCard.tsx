@@ -41,7 +41,7 @@ const getConditionIcon = (condition: string): string | null => {
 };
 
 const GuideEncounterCard = memo(({ encounter, generation }: { encounter: ParsedEncounter; generation: number }) => {
-  const { data: pokemonInfo } = usePokemonInfoByName(encounter.pokemon.toLowerCase());
+  const { data: pokemonInfo } = usePokemonInfoByName(encounter.pokemon.toLowerCase(), { official: true });
 
   const normalMethods = encounter.methods?.filter(m => !m.special) ?? [];
 

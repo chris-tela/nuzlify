@@ -74,6 +74,7 @@ VERSION_TO_MAP: dict[str, str] = {
     "volt-white-2-redux": "bb2-vw2-redux",
     "unbound": "unbound",
     "run-and-bun": "run-and-bun",
+    "odyssey": "odyssey",
 }
 
 # Group labels as GuidesIndexPage.tsx shows them; index order follows this list.
@@ -85,10 +86,13 @@ GROUPS: list[tuple[str, list[str]]] = [
     ("Gen V", ["black-white", "black-2-white-2"]),
     ("Gen VI", ["x-y", "omega-ruby-alpha-sapphire"]),
     ("Gen VII", ["sun-moon", "ultra-sun-ultra-moon"]),
-    ("ROM Hack", ["unbound", "heart-and-soul", "renegade-platinum", "emerald-kaizo", "bb2-vw2-redux", "run-and-bun"]),
+    ("ROM Hack", ["unbound", "heart-and-soul", "renegade-platinum", "emerald-kaizo", "bb2-vw2-redux", "run-and-bun",
+                  "odyssey"]),
 ]
 # Guide pages whose path isn't /guides/<mapId>.
 GUIDE_PATHS = {"bb2-vw2-redux": "/guides/blaze-black-2-volt-white-2-redux"}
+# Maps with no guide page.
+NO_GUIDE = {"odyssey"}
 # The map file's name splits "Blaze Black 2 / Volt White 2 Redux" into labels that drop "Redux" from the first.
 VERSION_LABEL_OVERRIDES = {"bb2-vw2-redux": ["Blaze Black 2 Redux", "Volt White 2 Redux"]}
 
@@ -124,7 +128,7 @@ def _build_maps() -> dict[str, dict]:
                 "title": map_title(rm),
                 "versions": list(zip(names, labels)),
                 "group": group_of[map_id],
-                "guide": GUIDE_PATHS.get(map_id, f"/guides/{map_id}"),
+                "guide": None if map_id in NO_GUIDE else GUIDE_PATHS.get(map_id, f"/guides/{map_id}"),
             }
     return maps
 

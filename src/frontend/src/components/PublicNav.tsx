@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Wordmark } from './Wordmark';
 
 export function PublicNav() {
   return (
@@ -12,16 +13,8 @@ export function PublicNav() {
         margin: '0 auto',
       }}
     >
-      <Link
-        to="/"
-        style={{
-          fontFamily: 'var(--font-pokemon)',
-          fontSize: '0.9rem',
-          color: 'var(--color-text-primary)',
-          textDecoration: 'none',
-        }}
-      >
-        Nuzlocke Tracker
+      <Link to="/">
+        <Wordmark width={140} />
       </Link>
     </nav>
   );

@@ -8,14 +8,21 @@
 //   - a name lookup (`match`) from normalised location names/slugs to node keys. The app matches the game file's
 //     live locations_ordered against it, so list differences between repo, local DB and prod don't matter.
 //
-// Usage: node scripts/route_map/build.js   (after python scripts/route_map/dump_location_lists.py)
+// Usage: node scripts/route_map/build.js [mapId ...]   (after python scripts/route_map/dump_location_lists.py)
+// With map ids it builds only those.
+//
+// Hacks with a world of their own have a layout in layouts/, which this adds to the mock's. Their location list is
+// the hack's own locations_ordered.json, so they need no dump_location_lists.py run.
 const fs = require("fs");
 const path = require("path");
 const loadResolver = require("./mock/resolver.js");
 const { normKey } = require("./normKey.js");
 
 const OUT = path.join(__dirname, "..", "..", "src", "frontend", "public", "route-maps");
-const LOC = require("./location_lists.json");
+const HACKS = path.join(__dirname, "..", "..", "src", "data", "rom_hacks");
+const LISTS_FILE = path.join(__dirname, "location_lists.json");
+const LOC = fs.existsSync(LISTS_FILE) ? require(LISTS_FILE) : {};
+const OWN_LAYOUTS = fs.readdirSync(path.join(__dirname, "layouts")).filter((f) => f.endsWith(".js")).map((f) => require("./layouts/" + f));
 
 // Records what the mock's drawing code would have put in the DOM.
 class Shape {
@@ -33,6 +40,14 @@ const el = (tag, attrs = {}, parent) => { const s = new Shape(tag, attrs); if (p
 // the resolver reads lists by its own game table's list key (RED_BLUE, ...); fill them in once it's loaded
 const LISTS = {};
 const R = loadResolver(LISTS, el);
+for (const { id, hackFolder, game, layouts } of OWN_LAYOUTS) {
+  R.GAMES[id] = game;
+  Object.assign(R.LAYOUTS, layouts);
+  const file = path.join(HACKS, hackFolder, "locations", "locations_ordered.json");
+  if (!fs.existsSync(file)) { console.warn(`${id}: skipped, run the hack's parsers first (${file} is missing)`); delete LOC[id]; continue; }
+  const list = JSON.parse(fs.readFileSync(file, "utf8")).locations.map((l) => l.name);
+  LOC[id] = { list, slugs: list };
+}
 for (const [id, v] of Object.entries(LOC)) LISTS[R.GAMES[id].list] = v.list;
 
 function staticLayers(L, RR, G) {
@@ -149,7 +164,11 @@ function buildMatch(RR, rawToSlugs) {
 }
 
 fs.mkdirSync(OUT, { recursive: true });
+const only = process.argv.slice(2);
+const unknown = only.filter((id) => !LOC[id]);
+if (unknown.length) throw new Error(`no location list for: ${unknown.join(", ")}`);
 for (const [id, { list, slugs }] of Object.entries(LOC)) {
+  if (only.length && !only.includes(id)) continue;
   R.setActiveGame(id);
   const G = R.resolveGame(id);
   R.setG(G);

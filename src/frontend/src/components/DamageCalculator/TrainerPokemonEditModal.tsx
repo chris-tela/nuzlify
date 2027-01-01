@@ -13,6 +13,7 @@ interface TrainerPokemonEditModalProps {
   /** The pokemon with the user's current edits applied. */
   current: TrainerPokemon;
   gen: GenerationNum;
+  gameName: string;
   onSave: (edited: TrainerPokemon) => void;
   onReset: () => void;
   onClose: () => void;
@@ -48,7 +49,7 @@ function fillStats(
   return out;
 }
 
-export function TrainerPokemonEditModal({ original, current, gen, onSave, onReset, onClose }: TrainerPokemonEditModalProps) {
+export function TrainerPokemonEditModal({ original, current, gen, gameName, onSave, onReset, onClose }: TrainerPokemonEditModalProps) {
   const statKeys = gen <= 2 ? STATS_GEN12 : STATS_MODERN;
   const ivMax = gen <= 2 ? 15 : 31;
   const evMax = gen <= 2 ? 65535 : 252;
@@ -202,7 +203,7 @@ export function TrainerPokemonEditModal({ original, current, gen, onSave, onRese
           {gen >= 2 && (
             <div>
               <label style={labelStyle}>Held Item</label>
-              <ItemSearchInput value={item} onChange={setItem} placeholder="Search item..." />
+              <ItemSearchInput value={item} onChange={setItem} placeholder="Search item..." gameName={gameName} />
             </div>
           )}
         </div>
@@ -216,6 +217,7 @@ export function TrainerPokemonEditModal({ original, current, gen, onSave, onRese
                 value={moves[i] ?? ''}
                 onChange={slug => setMoves(prev => { const next = [...prev]; next[i] = slug; return next; })}
                 generation={gen}
+                gameName={gameName}
                 placeholder={`Move ${i + 1}`}
                 excludeNames={moves.filter((m, idx) => idx !== i && m)}
               />

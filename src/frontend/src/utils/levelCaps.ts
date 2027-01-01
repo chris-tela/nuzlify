@@ -19,6 +19,7 @@ interface BossCap {
   location: string;
   upTo: number;
   cap: number;
+  capByDifficulty?: Record<string, number>;
 }
 
 /** A hack's caps from its meta.json "level_caps" (the object form), in story order. */
@@ -29,6 +30,7 @@ function capsFromMeta(caps: RomhackLevelCap[]): BossCap[] {
     location: c.location,
     upTo: c.battle_order,
     cap: c.cap,
+    ...(c.cap_by_difficulty ? { capByDifficulty: c.cap_by_difficulty } : {}),
   }));
 }
 
@@ -48,14 +50,16 @@ export const RUN_AND_BUN_CAPS: BossCap[] = CAPS_BY_GAME['run-and-bun'] ?? [];
  * and leaves out bosses with no cap of their own (Maxie & Tabitha).
  */
 export function levelCapFor(
-  trainer: Pick<Trainer, 'game_names' | 'battle_order' | 'location'> & { is_boss?: boolean },
+  trainer: Pick<Trainer, 'game_names' | 'battle_order' | 'location'> & { is_boss?: boolean; difficulty?: string | null },
 ): BossCap | null {
   if (!trainer.is_boss || trainer.battle_order == null) return null;
   for (const game of trainer.game_names ?? []) {
     const caps = CAPS_BY_GAME[game];
     if (!caps) continue;
     const entry = caps.find((c) => trainer.battle_order <= c.upTo);
-    return entry && entry.location === trainer.location ? entry : null;
+    if (!entry || entry.location !== trainer.location) return null;
+    const own = entry.capByDifficulty?.[trainer.difficulty ?? ''];
+    return own ? { ...entry, cap: own } : entry;
   }
   return null;
 }

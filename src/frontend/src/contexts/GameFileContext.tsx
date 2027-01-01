@@ -24,6 +24,9 @@ export const useGameFile = () => {
   return context;
 };
 
+/** The open run, or null when there is none or the page is outside the provider. */
+export const useOpenRun = (): GameFile | null => useContext(GameFileContext)?.currentGameFile ?? null;
+
 interface GameFileProviderProps {
   children: ReactNode;
 }

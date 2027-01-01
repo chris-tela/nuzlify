@@ -40,19 +40,7 @@
 }
 
 .lp-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-pokemon);
-  font-size: 0.8rem;
-  color: var(--color-text-primary);
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.lp-brand img {
-  width: 28px;
-  height: 28px;
+  justify-self: start;
 }
 
 .lp-nav {
@@ -561,6 +549,23 @@
   transition: transform 200ms var(--lp-ease-out);
 }
 
+.lp-game-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 72px;
+  height: 72px;
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--lp-hairline);
+  background-color: var(--color-bg-card);
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .lp-game img:hover {
     transform: translateY(-3px);
@@ -568,7 +573,8 @@
 }
 
 @media (max-width: 560px) {
-  .lp-game img {
+  .lp-game img,
+  .lp-game-name {
     width: 60px;
     height: 60px;
   }

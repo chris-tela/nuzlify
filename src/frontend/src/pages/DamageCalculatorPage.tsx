@@ -19,7 +19,7 @@ import EVCalculatorTab from '../components/EVCalculatorTab';
 import StatsTab from '../components/StatsTab';
 import { MoveSearchInput } from '../components/MoveSearchInput';
 import { Nature, Status, type NatureValue, type StatusValue } from '../types/enums';
-import { resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '../utils/spriteResolvers';
+import { hideMissingSprite, resolvePokemonSpriteUrl, resolveTrainerSpriteUrl } from '../utils/spriteResolvers';
 import { handleTrainerSpriteError } from '../utils/trainerSpriteFallback';
 import { getGeneration } from '../utils/damageCalc';
 import { resolveTypes } from '../utils/typeUtils';
@@ -27,6 +27,10 @@ import type { Pokemon } from '../types/pokemon';
 import type { Trainer, TrainerPokemon } from '../types/trainer';
 import type { GenerationNum } from '@smogon/calc';
 import { formatGameName } from '../utils/formatGameName';
+import { difficultiesFor } from '../utils/romhackMeta';
+import { ScaledLevelSwitch } from '../components/ScaledLevelSwitch';
+import { useScaledLevels } from '../hooks/useScaledLevels';
+import { hasScaledLevels, scaleTrainer } from '../utils/scaledLevels';
 import {
   applyTrainerOverride,
   buildTrainerOverride,
@@ -95,7 +99,7 @@ export function DamageCalculatorPage() {
     return () => document.removeEventListener('mousedown', handler);
   }, [trainerDropdownOpen]);
 
-  const [selectedTrainer, setSelectedTrainer] = useState<Trainer | null>(null);
+  const [pickedTrainer, setSelectedTrainer] = useState<Trainer | null>(null);
   const [selectedUserIdx, setSelectedUserIdx] = useState(0);
   const [selectedOpponentIdx, setSelectedOpponentIdx] = useState(0);
   const [showGrid, setShowGrid] = useState(false);
@@ -134,11 +138,17 @@ export function DamageCalculatorPage() {
   const { data: versionData } = useVersion(gameName || null);
   const gen: GenerationNum = getGeneration(
     gameName,
-    selectedTrainer?.generation ?? versionData?.generation_id,
+    pickedTrainer?.generation ?? versionData?.generation_id,
   );
 
   const { data: partyPokemon } = usePartyPokemon(gameFileId);
-  const { data: trainers, isLoading: trainersLoading } = useTrainersByGame(gameName || null);
+  // Hacks with difficulty modes have a team per mode for the same fight; the picker keeps one.
+  const availableDifficulties = difficultiesFor(gameName);
+  const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(searchParams.get('difficulty'));
+  const activeDifficulty = availableDifficulties
+    ? availableDifficulties.find((d) => d === selectedDifficulty) ?? availableDifficulties[0]
+    : undefined;
+  const { data: trainers, isLoading: trainersLoading } = useTrainersByGame(gameName || null, activeDifficulty);
   const updatePokemonMutation = useUpdatePokemonInGameFile();
   const addPokemonMutation = useAddPokemon(gameFileId);
   const { data: basePokemonInfo } = usePokemonInfo(editingPokemon?.poke_id ?? null);
@@ -295,6 +305,9 @@ export function DamageCalculatorPage() {
   }, [versions]);
 
   const party: Pokemon[] = gameFileId ? (partyPokemon ?? []) : scratchTeam;
+  const scaled = useMemo(() => hasScaledLevels(trainers ?? []), [trainers]);
+  const { basis, setBasis, teamLevel, highest } = useScaledLevels(party);
+  const selectedTrainer = useMemo(() => pickedTrainer && scaleTrainer(pickedTrainer, highest), [pickedTrainer, highest]);
 
   const handleCellClick = useCallback((userIdx: number, opponentIdx: number) => {
     setSelectedUserIdx(userIdx);
@@ -434,6 +447,31 @@ export function DamageCalculatorPage() {
                 </select>
               </div>
             </div>
+
+            {availableDifficulties && (
+              <label style={{ display: 'flex', flexDirection: 'column', gap: '3px', marginBottom: '10px' }}>
+                <span style={{ fontSize: '0.68rem', fontWeight: 600, color: 'var(--color-text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Difficulty</span>
+                <select
+                  value={activeDifficulty}
+                  onChange={(e) => {
+                    setSelectedDifficulty(e.target.value);
+                    setSelectedTrainer(null);
+                  }}
+                  className="input"
+                  style={{ padding: '6px 8px', fontSize: '0.8rem' }}
+                >
+                  {availableDifficulties.map((d) => (
+                    <option key={d} value={d}>{d}</option>
+                  ))}
+                </select>
+              </label>
+            )}
+
+            {scaled && (
+              <div style={{ marginBottom: '10px' }}>
+                <ScaledLevelSwitch basis={basis} teamLevel={teamLevel} onChange={setBasis} />
+              </div>
+            )}
 
             {/* Selected trainer chip */}
             {selectedTrainer && (() => {
@@ -633,6 +671,7 @@ export function DamageCalculatorPage() {
                     >
                       {spriteUrl && (
                         <img
+                          {...hideMissingSprite}
                           src={spriteUrl}
                           alt={pkmn.name}
                           style={{
@@ -822,6 +861,7 @@ export function DamageCalculatorPage() {
                     >
                       {oppSprite && (
                         <img
+                          {...hideMissingSprite}
                           src={oppSprite}
                           alt={pkmn.name}
                           style={{
@@ -897,6 +937,7 @@ export function DamageCalculatorPage() {
                   party={party}
                   opponents={opponentTeam}
                   gen={gen}
+                  gameName={gameName}
                   selectedUserIdx={selectedUserIdx}
                   selectedOpponentIdx={selectedOpponentIdx}
                   onCellClick={handleCellClick}
@@ -1057,6 +1098,7 @@ export function DamageCalculatorPage() {
                         value={editMoves[i] ?? ''}
                         onChange={slug => { const u = [...editMoves]; u[i] = slug; setEditMoves(u); }}
                         generation={gen}
+                        gameName={gameName}
                         placeholder={`Move ${i + 1}`}
                         excludeNames={editMoves.filter((m, idx) => idx !== i && m)}
                       />
@@ -1084,6 +1126,7 @@ export function DamageCalculatorPage() {
           original={selectedTrainer.pokemon[editingOpponentIdx]}
           current={opponentTeam[editingOpponentIdx]}
           gen={gen}
+          gameName={gameName}
           onSave={(edited) => { setOpponentOverride(editingOpponentIdx, edited); setEditingOpponentIdx(null); }}
           onReset={() => { setOpponentOverride(editingOpponentIdx, null); setEditingOpponentIdx(null); }}
           onClose={() => setEditingOpponentIdx(null)}

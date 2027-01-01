@@ -41,8 +41,10 @@ const GAME_TO_GUIDE: Record<string, string> = {
   'renegade-platinum': 'renegade-platinum',
   'emerald-kaizo': 'emerald-kaizo',
   'run-and-bun': 'run-and-bun',
+  'radical-red': 'radical-red',
   'blaze-black-2-redux': 'blaze-black-2-volt-white-2-redux',
   'volt-white-2-redux': 'blaze-black-2-volt-white-2-redux',
+  'sacred-gold': 'sacred-gold-storm-silver', 'storm-silver': 'sacred-gold-storm-silver',
 };
 
 export const DashboardPage = () => {
