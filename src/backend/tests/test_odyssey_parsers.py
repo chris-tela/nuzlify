@@ -197,6 +197,8 @@ def test_overlay_only_species_gets_stats_but_no_dex_number():
     assert populate_romhack._overlay_only_species({"slug": "prop"}, {}) is None
 
 
+# Odyssey is not released yet, so nuzlify-data does not hold its data.
+@pytest.mark.skipif(not (_HACK_DIR / "trainers" / "trainers.json").exists(), reason="Odyssey's private data is not in this checkout")
 class TestFullData:
     @pytest.fixture(scope="class")
     def data(self):
