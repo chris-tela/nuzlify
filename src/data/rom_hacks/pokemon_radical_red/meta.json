@@ -7,6 +7,9 @@
   "base_game": "Pokemon FireRed",
   "region": "Kanto",
   "region_name": "kanto",
+  "generation_id": 17,
+  "region_id": 18,
+  "version_id": 108,
   "species_generation": 9,
   "starters": [
     "bulbasaur",
